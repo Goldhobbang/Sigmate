@@ -1,0 +1,32 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+*.egg-info/
+**/*.egg-info/
+
+# Pose models, training artifacts, and raw data stay out of git
+*.task
+ai/sigmate-ai-demo/models/
+ai/sigmate-ai-demo/checkpoints/
+ai/sigmate-ai-demo/outputs/
+ai/sigmate-ai-demo/data/
+
+# Editor and OS
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Local databases and logs
+*.log
+*.sqlite
+*.sqlite3

@@ -1,0 +1,33 @@
+{
+  "model_version": "tcn-squat-v1",
+  "status": "untrained",
+  "checkpoint": null,
+  "exercise": "squat",
+  "task": "phase_classification",
+  "label_scope": "sequence",
+  "labels": ["extended", "flexed", "transition"],
+  "label_note": "시퀀스 단위 단계 라벨이다. 정상/비정상 이진 라벨이 아니며 관절별 오류 위치를 나타내지 않는다.",
+  "window": 32,
+  "stride": 8,
+  "design_fps_assumption": 30,
+  "design_fps_note": "학습 데이터 수집 전에 정한 설계값이다. 측정된 FPS가 아니다.",
+  "kernel_size": 3,
+  "dropout": 0.1,
+  "channels": [64, 64, 64],
+  "coordinate_space": "world_meters_hip_centered_torso_scaled",
+  "joint_order": [
+    "nose", "left_eye_inner", "left_eye", "left_eye_outer", "right_eye_inner", "right_eye", "right_eye_outer",
+    "left_ear", "right_ear", "mouth_left", "mouth_right", "left_shoulder", "right_shoulder", "left_elbow",
+    "right_elbow", "left_wrist", "right_wrist", "left_pinky", "right_pinky", "left_index", "right_index",
+    "left_thumb", "right_thumb", "left_hip", "right_hip", "left_knee", "right_knee", "left_ankle",
+    "right_ankle", "left_heel", "right_heel", "left_foot_index", "right_foot_index"
+  ],
+  "feature_joints": ["left_shoulder", "right_shoulder", "left_hip", "right_hip", "left_knee", "right_knee", "left_ankle", "right_ankle"],
+  "angles": [
+    {"name": "left_knee", "points": ["left_hip", "left_knee", "left_ankle"]},
+    {"name": "right_knee", "points": ["right_hip", "right_knee", "right_ankle"]},
+    {"name": "left_hip", "points": ["left_shoulder", "left_hip", "left_knee"]},
+    {"name": "right_hip", "points": ["right_shoulder", "right_hip", "right_knee"]}
+  ],
+  "split": {"unit": "participant", "train": 0.7, "validation": 0.15, "test": 0.15}
+}
