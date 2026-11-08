@@ -1,0 +1,71 @@
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'package:sigmate/core/format.dart';
+import 'package:sigmate/state/app_controller.dart';
+import 'package:sigmate/ui/session_screen.dart';
+import 'package:sigmate/ui/widgets.dart';
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final controller = context.watch<AppController>();
+    final latest = controller.sessions.isEmpty ? null : controller.sessions.first;
+    return Scaffold(
+      appBar: const SigmateAppBar(title: 'Sigmate'),
+      body: MobileFrame(
+        child: ListView(
+          padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+          children: [
+            const NoticeBanner(
+              message: '온디바이스 자세 분석은 이 빌드에 연결되어 있지 않습니다. 운동 횟수는 직접 입력한 값만 저장합니다.',
+            ),
+            const SizedBox(height: 16),
+            SectionCard(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('서버', style: Theme.of(context).textTheme.titleMedium),
+                  const SizedBox(height: 8),
+                  Text(controller.checkingApi ? '연결을 확인하는 중입니다.' : (controller.apiMessage ?? '아직 확인하지 않았습니다.')),
+                  const SizedBox(height: 8),
+                  Text('인증: 구현되지 않음', style: Theme.of(context).textTheme.bodySmall),
+                ],
+              ),
+            ),
+            const SizedBox(height: 12),
+            FilledButton(
+              onPressed: () => _openSession(context, 'push_up'),
+              child: const Text('푸시업 기록 시작'),
+            ),
+            const SizedBox(height: 8),
+            OutlinedButton(
+              onPressed: () => _openSession(context, 'squat'),
+              child: const Text('스쿼트 기록 시작'),
+            ),
+            const SizedBox(height: 16),
+            SectionCard(
+              child: latest == null
+                  ? const Text('저장된 운동 세션이 없습니다.')
+                  : Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('최근 세션', style: Theme.of(context).textTheme.titleMedium),
+                        const SizedBox(height: 8),
+                        Text('${exerciseLabel(latest.exercise)} · ${latest.repetitionCount ?? '-'}회 · ${sourceLabel(latest.repetitionCountSource)}'),
+                        const SizedBox(height: 4),
+                        Text(formatLocal(latest.startedAt), style: Theme.of(context).textTheme.bodySmall),
+                      ],
+                    ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  void _openSession(BuildContext context, String exercise) {
+    Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => SessionScreen(exercise: exercise)));
+  }
+}

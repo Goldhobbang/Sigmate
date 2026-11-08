@@ -1,0 +1,19 @@
+{
+  "model_filename": "pose_landmarker_lite.task",
+  "model_url": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task",
+  "model_bytes": 5777746,
+  "model_md5": "04a75ddf7c811ac7a1a4523266dd7d88",
+  "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+  "num_poses": 1,
+  "min_pose_detection_confidence": 0.5,
+  "min_pose_presence_confidence": 0.5,
+  "min_tracking_confidence": 0.5,
+  "min_landmark_visibility": 0.5,
+  "min_landmark_presence": 0.5,
+  "confirm_frames": 4,
+  "angle_disagreement_degrees": 35.0,
+  "push_up": {"flexed_below": 95.0, "extended_above": 155.0},
+  "squat": {"flexed_below": 100.0, "extended_above": 160.0},
+  "body_line_note_below_degrees": 150.0,
+  "notes": "임계값은 검증되지 않은 규칙 기반 시작값이다. 임상 기준도 아니고 TCN 출력도 아니다. MediaPipe 기본 신뢰도 0.5는 2026-11-08에 확인한 Pose Landmarker 문서의 기본값이다."
+}
