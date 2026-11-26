@@ -1,0 +1,9 @@
+# This reviewed Jupyter package includes its checksum-pinned pose model.
+!pose_landmarker_lite.task
+
+# Uploaded videos and new inference outputs remain local.
+**/uploads/
+**/inference/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]

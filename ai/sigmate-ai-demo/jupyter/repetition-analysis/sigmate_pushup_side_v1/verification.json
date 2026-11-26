@@ -1,0 +1,67 @@
+{
+  "cold_model_reload": true,
+  "test_prediction_parity": 8,
+  "feature_order_clips_checked": 48,
+  "horizontal_mirror_invariance": true,
+  "non_side_input_refused": true,
+  "side_confirmation_required": true,
+  "missing_pose_abstention": true,
+  "operational_test_predictions": [
+    {
+      "video": "push_up/bad/side/subject_005_push_up_bad_side.mp4",
+      "actual": 0,
+      "label": "bad",
+      "status": "needs_correction",
+      "score_good": 0.3479679737468302
+    },
+    {
+      "video": "push_up/bad/side/subject_011_push_up_bad_side.mp4",
+      "actual": 0,
+      "label": "bad",
+      "status": "unable_to_assess",
+      "score_good": 0.43918964894978596
+    },
+    {
+      "video": "push_up/bad/side/subject_013_push_up_bad_side.mp4",
+      "actual": 0,
+      "label": "good",
+      "status": "correct",
+      "score_good": 0.7165873338332301
+    },
+    {
+      "video": "push_up/bad/side/subject_021_push_up_bad_side.mp4",
+      "actual": 0,
+      "label": "good",
+      "status": "unable_to_assess",
+      "score_good": 0.5165568301897369
+    },
+    {
+      "video": "push_up/good/side/subject_005_push_up_good_side.mp4",
+      "actual": 1,
+      "label": "good",
+      "status": "unable_to_assess",
+      "score_good": 0.5980302799601536
+    },
+    {
+      "video": "push_up/good/side/subject_011_push_up_good_side.mp4",
+      "actual": 1,
+      "label": "bad",
+      "status": "unable_to_assess",
+      "score_good": 0.44760948160276814
+    },
+    {
+      "video": "push_up/good/side/subject_013_push_up_good_side.mp4",
+      "actual": 1,
+      "label": "good",
+      "status": "correct",
+      "score_good": 0.7310788361888603
+    },
+    {
+      "video": "push_up/good/side/subject_021_push_up_good_side.mp4",
+      "actual": 1,
+      "label": "good",
+      "status": "correct",
+      "score_good": 0.6641592588110388
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "development_videos": 40,
+  "development_subjects": 20,
+  "trained_videos": 40,
+  "selection": {
+    "config": {
+      "source": "lite",
+      "features": "mixed",
+      "kind": "svm",
+      "name": "lite_mixed_svm"
+    },
+    "oof": {
+      "count": 40,
+      "classified": 40,
+      "unavailable": 0,
+      "accuracy": 0.75,
+      "macro_f1": 0.7493734335839599,
+      "bad_recall": 0.8,
+      "good_recall": 0.7,
+      "confusion_matrix": [
+        [
+          16,
+          4
+        ],
+        [
+          6,
+          14
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "unavailable_by_label": [
+        0,
+        0
+      ]
+    }
+  },
+  "nested_cv": {
+    "count": 40,
+    "classified": 40,
+    "unavailable": 0,
+    "accuracy": 0.75,
+    "macro_f1": 0.7493734335839599,
+    "bad_recall": 0.7,
+    "good_recall": 0.8,
+    "confusion_matrix": [
+      [
+        14,
+        6
+      ],
+      [
+        4,
+        16
+      ]
+    ],
+    "label_order": [
+      "bad",
+      "good"
+    ],
+    "unavailable_by_label": [
+      0,
+      0
+    ]
+  },
+  "nested_choices": [
+    {
+      "source": "lite",
+      "features": "mixed",
+      "kind": "svm",
+      "name": "lite_mixed_svm"
+    },
+    {
+      "source": "lite",
+      "features": "image",
+      "kind": "forest",
+      "name": "lite_image_forest"
+    },
+    {
+      "source": "lite",
+      "features": "mixed",
+      "kind": "forest",
+      "name": "lite_mixed_forest"
+    }
+  ],
+  "test_cohort_reused": true,
+  "test": {
+    "count": 8,
+    "classified": 8,
+    "unavailable": 0,
+    "accuracy": 0.625,
+    "macro_f1": 0.6190476190476191,
+    "bad_recall": 0.5,
+    "good_recall": 0.75,
+    "confusion_matrix": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "label_order": [
+      "bad",
+      "good"
+    ],
+    "unavailable_by_label": [
+      0,
+      0
+    ]
+  },
+  "baseline_same_side_test": {
+    "count": 8,
+    "classified": 7,
+    "unavailable": 1,
+    "accuracy": 0.5,
+    "macro_f1": 0.5,
+    "bad_recall": 0.25,
+    "good_recall": 0.75,
+    "confusion_matrix": [
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "label_order": [
+      "bad",
+      "good"
+    ],
+    "unavailable_by_label": [
+      0,
+      1
+    ]
+  },
+  "test_subjects": [
+    "005",
+    "011",
+    "013",
+    "021"
+  ],
+  "test_videos": 8,
+  "common_old_eligible_comparison": {
+    "count": 7,
+    "baseline": {
+      "count": 7,
+      "classified": 7,
+      "unavailable": 0,
+      "accuracy": 0.5714285714285714,
+      "macro_f1": 0.5333333333333333,
+      "bad_recall": 0.25,
+      "good_recall": 1.0,
+      "confusion_matrix": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "unavailable_by_label": [
+        0,
+        0
+      ]
+    },
+    "new": {
+      "count": 7,
+      "classified": 7,
+      "unavailable": 0,
+      "accuracy": 0.7142857142857143,
+      "macro_f1": 0.7083333333333333,
+      "bad_recall": 0.5,
+      "good_recall": 1.0,
+      "confusion_matrix": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "unavailable_by_label": [
+        0,
+        0
+      ]
+    }
+  },
+  "seconds": 38.429932832717896
+}

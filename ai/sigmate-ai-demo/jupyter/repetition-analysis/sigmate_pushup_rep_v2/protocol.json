@@ -1,0 +1,101 @@
+{
+  "configs": [
+    {
+      "source": "lite",
+      "kind": "svm",
+      "name": "lite_svm"
+    },
+    {
+      "source": "lite",
+      "kind": "logistic",
+      "name": "lite_logistic"
+    },
+    {
+      "source": "lite",
+      "kind": "mil_0.03",
+      "name": "lite_mil_0.03"
+    },
+    {
+      "source": "lite",
+      "kind": "mil_0.3",
+      "name": "lite_mil_0.3"
+    },
+    {
+      "source": "full",
+      "kind": "svm",
+      "name": "full_svm"
+    },
+    {
+      "source": "full",
+      "kind": "logistic",
+      "name": "full_logistic"
+    },
+    {
+      "source": "full",
+      "kind": "mil_0.03",
+      "name": "full_mil_0.03"
+    },
+    {
+      "source": "full",
+      "kind": "mil_0.3",
+      "name": "full_mil_0.3"
+    }
+  ],
+  "segmentation": {
+    "fps": 15,
+    "confidence": 0.5,
+    "maximum_interpolated_gap": 3,
+    "minimum_peak_prominence_deg": 8,
+    "minimum_peak_distance_frames": 10,
+    "minimum_cycle_frames": 8,
+    "maximum_cycle_frames": 150,
+    "minimum_observed_cycle_fraction": 0.65,
+    "maximum_torso_tilt_from_horizontal_deg": 65
+  },
+  "rep_feature_names": [
+    "elbow_bottom_deg",
+    "elbow_top_deg",
+    "elbow_range_deg",
+    "shoulder_height_bottom",
+    "shoulder_travel",
+    "hip_sag_bottom",
+    "hip_sag_high",
+    "hip_pike_high",
+    "body_bend_bottom_deg",
+    "body_bend_high_deg",
+    "knee_bottom_deg",
+    "body_tilt_change_deg",
+    "shoulder_hip_travel_difference",
+    "body_bend_change_deg"
+  ],
+  "labels": "original video labels; no repetition labels invented",
+  "participant_folds": {
+    "009": 0,
+    "024": 1,
+    "020": 2,
+    "018": 0,
+    "015": 1,
+    "017": 2,
+    "026": 0,
+    "008": 1,
+    "022": 2,
+    "023": 0,
+    "019": 1,
+    "010": 2,
+    "001": 0,
+    "012": 1,
+    "007": 2,
+    "004": 0,
+    "003": 1,
+    "002": 2,
+    "016": 0,
+    "006": 1,
+    "014": 2
+  },
+  "development_clips": 40,
+  "test_clips": 8,
+  "selection": "participant grouped development macro F1",
+  "threshold": 0.5,
+  "test_cohort_reused": true,
+  "per_rep_form_accuracy_not_measured": true
+}

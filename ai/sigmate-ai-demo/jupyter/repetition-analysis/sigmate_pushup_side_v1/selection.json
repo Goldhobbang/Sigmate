@@ -1,0 +1,319 @@
+{
+  "selected": {
+    "config": {
+      "source": "lite",
+      "features": "mixed",
+      "kind": "svm",
+      "name": "lite_mixed_svm"
+    },
+    "oof": {
+      "count": 40,
+      "classified": 40,
+      "unavailable": 0,
+      "accuracy": 0.75,
+      "macro_f1": 0.7493734335839599,
+      "bad_recall": 0.8,
+      "good_recall": 0.7,
+      "confusion_matrix": [
+        [
+          16,
+          4
+        ],
+        [
+          6,
+          14
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "unavailable_by_label": [
+        0,
+        0
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "config": {
+        "source": "lite",
+        "features": "image",
+        "kind": "svm",
+        "name": "lite_image_svm"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.725,
+        "macro_f1": 0.7234443746071653,
+        "bad_recall": 0.8,
+        "good_recall": 0.65,
+        "confusion_matrix": [
+          [
+            16,
+            4
+          ],
+          [
+            7,
+            13
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "lite",
+        "features": "image",
+        "kind": "forest",
+        "name": "lite_image_forest"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.7,
+        "macro_f1": 0.6992481203007519,
+        "bad_recall": 0.65,
+        "good_recall": 0.75,
+        "confusion_matrix": [
+          [
+            13,
+            7
+          ],
+          [
+            5,
+            15
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "lite",
+        "features": "mixed",
+        "kind": "svm",
+        "name": "lite_mixed_svm"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.75,
+        "macro_f1": 0.7493734335839599,
+        "bad_recall": 0.8,
+        "good_recall": 0.7,
+        "confusion_matrix": [
+          [
+            16,
+            4
+          ],
+          [
+            6,
+            14
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "lite",
+        "features": "mixed",
+        "kind": "forest",
+        "name": "lite_mixed_forest"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.725,
+        "macro_f1": 0.7248280175109443,
+        "bad_recall": 0.7,
+        "good_recall": 0.75,
+        "confusion_matrix": [
+          [
+            14,
+            6
+          ],
+          [
+            5,
+            15
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "full",
+        "features": "image",
+        "kind": "svm",
+        "name": "full_image_svm"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.7,
+        "macro_f1": 0.6992481203007519,
+        "bad_recall": 0.75,
+        "good_recall": 0.65,
+        "confusion_matrix": [
+          [
+            15,
+            5
+          ],
+          [
+            7,
+            13
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "full",
+        "features": "image",
+        "kind": "forest",
+        "name": "full_image_forest"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.675,
+        "macro_f1": 0.6731615336266499,
+        "bad_recall": 0.6,
+        "good_recall": 0.75,
+        "confusion_matrix": [
+          [
+            12,
+            8
+          ],
+          [
+            5,
+            15
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "full",
+        "features": "mixed",
+        "kind": "svm",
+        "name": "full_mixed_svm"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.725,
+        "macro_f1": 0.7234443746071653,
+        "bad_recall": 0.8,
+        "good_recall": 0.65,
+        "confusion_matrix": [
+          [
+            16,
+            4
+          ],
+          [
+            7,
+            13
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "full",
+        "features": "mixed",
+        "kind": "forest",
+        "name": "full_mixed_forest"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.7,
+        "macro_f1": 0.7,
+        "bad_recall": 0.7,
+        "good_recall": 0.7,
+        "confusion_matrix": [
+          [
+            14,
+            6
+          ],
+          [
+            6,
+            14
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "video": "push_up/bad/side/subject_001_push_up_bad_side.mp4",
+  "result": {
+    "exercise": "push_up",
+    "view": "side",
+    "status": "needs_correction",
+    "label": "bad",
+    "score_good": 0.26895762779162774,
+    "score_kind": "sigmoid_svm_margin",
+    "score_is_calibrated": false,
+    "decision_threshold": 0.5,
+    "feedback": "교정이 필요한 자세로 분류했습니다.",
+    "reason": "model_prediction",
+    "quality": {
+      "reliable_frames": 378,
+      "source_frames": 378,
+      "dominant_side": "left",
+      "pose_coverage": 1.0
+    },
+    "label_scope": "clip",
+    "specific_error_types": [],
+    "model_version": "push-up-side-v1",
+    "pose_archive": "/workspace/sigmate_pushup_side_v1/inference/866fc37abd5046daa36f5c9fe175fdc7.npz"
+  },
+  "archive_replay_identical": true,
+  "accuracy_claim": false
+}

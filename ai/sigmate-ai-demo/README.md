@@ -16,3 +16,6 @@ python webcam_demo.py --exercise push_up --camera 0
 `q` 또는 Esc는 종료, `r`은 횟수 초기화, `1`은 푸시업, `2`는 스쿼트다. 검출이 불안정하면 횟수와 피드백을 보류한다. 화면에 나오는 FPS는 그 실행에서 측정한 값이다.
 
 모델 파일은 `models/`에 받으며 Git에 커밋하지 않는다. `data/`, `checkpoints/`, `outputs/`도 커밋하지 않는다. 라벨 매니페스트 없이 `src/sigmate_ai/tcn/train.py`를 실행하면 체크포인트를 만들지 않는다.
+## 주피터 반복 분석 실험
+
+영상 업로드로 실행하는 푸시업 측면 모델과 반복 측정 도구는 [주피터 반복 분석 안내](jupyter/repetition-analysis/README.ko.md)에 있습니다. 기존 측면 모델을 기본 판정으로 유지하고, 성능 향상을 확인하지 못한 반복 분류기는 실험으로 기록했습니다. 기존 운동 단계 TCN·웹캠 데모와 별도로 실행합니다.

@@ -1,0 +1,54 @@
+{
+  "video": "/workspace/Sigmate-data/Dataset Exercise Quality-wise/push_up/good/side/subject_001_push_up_good_side.mp4",
+  "repetitions": 14,
+  "quality": {
+    "feature_names": [
+      "elbow_bottom_deg",
+      "elbow_top_deg",
+      "elbow_range_deg",
+      "shoulder_height_bottom",
+      "shoulder_travel",
+      "hip_sag_bottom",
+      "hip_sag_high",
+      "hip_pike_high",
+      "body_bend_bottom_deg",
+      "body_bend_high_deg",
+      "knee_bottom_deg",
+      "body_tilt_change_deg",
+      "shoulder_hip_travel_difference",
+      "body_bend_change_deg"
+    ],
+    "dominant_side": "left",
+    "source_frames": 434,
+    "observed_core_frames": 286,
+    "observed_core_fraction": 0.6589861751152074,
+    "repetition_coverage": 0.5990783410138248,
+    "alignment_measured_reps": 14,
+    "rep_labels_available": false,
+    "segmentation_is_estimated": true,
+    "repetition_count": 14
+  },
+  "experimental_score_good": 0.617384268470355,
+  "primary_result": {
+    "exercise": "push_up",
+    "view": "side",
+    "status": "correct",
+    "label": "good",
+    "score_good": 0.6775129738669979,
+    "score_kind": "sigmoid_svm_margin",
+    "score_is_calibrated": false,
+    "decision_threshold": 0.5,
+    "feedback": "올바른 자세로 분류했습니다.",
+    "reason": "model_prediction",
+    "quality": {
+      "reliable_frames": 383,
+      "source_frames": 434,
+      "dominant_side": "left",
+      "pose_coverage": 0.8824884792626728
+    },
+    "label_scope": "clip",
+    "specific_error_types": [],
+    "model_version": "push-up-side-v1"
+  },
+  "preview": "/workspace/sigmate_pushup_rep_v2/inference/a1ac1ac375754b35a70272314f8141a4.jpg"
+}

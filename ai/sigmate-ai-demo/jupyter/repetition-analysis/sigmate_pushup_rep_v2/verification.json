@@ -1,0 +1,58 @@
+{
+  "cold_reload": true,
+  "repetition_prediction_parity": 8,
+  "primary_model_prediction_parity": 8,
+  "non_side_refused": true,
+  "missing_pose_abstention": true,
+  "pose_checksum_guard": true,
+  "experimental_operational_predictions": [
+    {
+      "video": "push_up/bad/side/subject_005_push_up_bad_side.mp4",
+      "status": "needs_correction",
+      "label": "bad",
+      "actual": 0
+    },
+    {
+      "video": "push_up/bad/side/subject_011_push_up_bad_side.mp4",
+      "status": "needs_correction",
+      "label": "bad",
+      "actual": 0
+    },
+    {
+      "video": "push_up/bad/side/subject_013_push_up_bad_side.mp4",
+      "status": "correct",
+      "label": "good",
+      "actual": 0
+    },
+    {
+      "video": "push_up/bad/side/subject_021_push_up_bad_side.mp4",
+      "status": "correct",
+      "label": "good",
+      "actual": 0
+    },
+    {
+      "video": "push_up/good/side/subject_005_push_up_good_side.mp4",
+      "status": "correct",
+      "label": "good",
+      "actual": 1
+    },
+    {
+      "video": "push_up/good/side/subject_011_push_up_good_side.mp4",
+      "status": "needs_correction",
+      "label": "bad",
+      "actual": 1
+    },
+    {
+      "video": "push_up/good/side/subject_013_push_up_good_side.mp4",
+      "status": "correct",
+      "label": "good",
+      "actual": 1
+    },
+    {
+      "video": "push_up/good/side/subject_021_push_up_good_side.mp4",
+      "status": "correct",
+      "label": "good",
+      "actual": 1
+    }
+  ]
+}

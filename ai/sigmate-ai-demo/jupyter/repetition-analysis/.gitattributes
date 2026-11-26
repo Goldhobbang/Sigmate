@@ -1,0 +1,2 @@
+# Preserve exported bytes covered by the artifact SHA-256 manifest on every OS.
+* -text

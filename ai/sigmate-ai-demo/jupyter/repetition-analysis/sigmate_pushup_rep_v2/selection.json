@@ -1,0 +1,292 @@
+{
+  "selected": {
+    "config": {
+      "source": "lite",
+      "kind": "logistic",
+      "name": "lite_logistic"
+    },
+    "oof": {
+      "count": 40,
+      "classified": 40,
+      "unavailable": 0,
+      "accuracy": 0.65,
+      "macro_f1": 0.65,
+      "confusion_matrix": [
+        [
+          13,
+          7
+        ],
+        [
+          7,
+          13
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "unavailable_by_label": [
+        0,
+        0
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "config": {
+        "source": "lite",
+        "kind": "svm",
+        "name": "lite_svm"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.55,
+        "macro_f1": 0.5488721804511278,
+        "confusion_matrix": [
+          [
+            12,
+            8
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "lite",
+        "kind": "logistic",
+        "name": "lite_logistic"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.65,
+        "macro_f1": 0.65,
+        "confusion_matrix": [
+          [
+            13,
+            7
+          ],
+          [
+            7,
+            13
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "lite",
+        "kind": "mil_0.03",
+        "name": "lite_mil_0.03"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.525,
+        "macro_f1": 0.5247029393370857,
+        "confusion_matrix": [
+          [
+            10,
+            10
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "lite",
+        "kind": "mil_0.3",
+        "name": "lite_mil_0.3"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.55,
+        "macro_f1": 0.5488721804511278,
+        "confusion_matrix": [
+          [
+            10,
+            10
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "full",
+        "kind": "svm",
+        "name": "full_svm"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.6,
+        "macro_f1": 0.6,
+        "confusion_matrix": [
+          [
+            12,
+            8
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "full",
+        "kind": "logistic",
+        "name": "full_logistic"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.55,
+        "macro_f1": 0.5488721804511278,
+        "confusion_matrix": [
+          [
+            10,
+            10
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "full",
+        "kind": "mil_0.03",
+        "name": "full_mil_0.03"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.65,
+        "macro_f1": 0.6491228070175439,
+        "confusion_matrix": [
+          [
+            12,
+            8
+          ],
+          [
+            6,
+            14
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "config": {
+        "source": "full",
+        "kind": "mil_0.3",
+        "name": "full_mil_0.3"
+      },
+      "oof": {
+        "count": 40,
+        "classified": 40,
+        "unavailable": 0,
+        "accuracy": 0.625,
+        "macro_f1": 0.6247654784240151,
+        "confusion_matrix": [
+          [
+            12,
+            8
+          ],
+          [
+            7,
+            13
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "unavailable_by_label": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

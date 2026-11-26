@@ -1,0 +1,282 @@
+[
+  {
+    "video": "push_up/bad/side/subject_001_push_up_bad_side.mp4",
+    "subject_id": "001",
+    "actual": 0,
+    "score_good": 0.36219040029075233,
+    "nested_score_good": 0.36219040029075233
+  },
+  {
+    "video": "push_up/bad/side/subject_002_push_up_bad_side.mp4",
+    "subject_id": "002",
+    "actual": 0,
+    "score_good": 0.4551254506971616,
+    "nested_score_good": 0.512411644345238
+  },
+  {
+    "video": "push_up/bad/side/subject_003_push_up_bad_side.mp4",
+    "subject_id": "003",
+    "actual": 0,
+    "score_good": 0.3904712509317918,
+    "nested_score_good": 0.2639939812791374
+  },
+  {
+    "video": "push_up/bad/side/subject_004_push_up_bad_side.mp4",
+    "subject_id": "004",
+    "actual": 0,
+    "score_good": 0.4393358757383151,
+    "nested_score_good": 0.4393358757383151
+  },
+  {
+    "video": "push_up/bad/side/subject_006_push_up_bad_side.mp4",
+    "subject_id": "006",
+    "actual": 0,
+    "score_good": 0.4234910747271159,
+    "nested_score_good": 0.39636417185245304
+  },
+  {
+    "video": "push_up/bad/side/subject_007_push_up_bad_side.mp4",
+    "subject_id": "007",
+    "actual": 0,
+    "score_good": 0.3554119537705117,
+    "nested_score_good": 0.38771158854166665
+  },
+  {
+    "video": "push_up/bad/side/subject_008_push_up_bad_side.mp4",
+    "subject_id": "008",
+    "actual": 0,
+    "score_good": 0.6408109362823554,
+    "nested_score_good": 0.5814826937385532
+  },
+  {
+    "video": "push_up/bad/side/subject_009_push_up_bad_side.mp4",
+    "subject_id": "009",
+    "actual": 0,
+    "score_good": 0.4143991627272996,
+    "nested_score_good": 0.4143991627272996
+  },
+  {
+    "video": "push_up/bad/side/subject_010_push_up_bad_side.mp4",
+    "subject_id": "010",
+    "actual": 0,
+    "score_good": 0.6301751328392526,
+    "nested_score_good": 0.8363606770833334
+  },
+  {
+    "video": "push_up/bad/side/subject_012_push_up_bad_side.mp4",
+    "subject_id": "012",
+    "actual": 0,
+    "score_good": 0.4284906161429092,
+    "nested_score_good": 0.4395393289436258
+  },
+  {
+    "video": "push_up/bad/side/subject_014_push_up_bad_side.mp4",
+    "subject_id": "014",
+    "actual": 0,
+    "score_good": 0.4861767538673972,
+    "nested_score_good": 0.4992350260416665
+  },
+  {
+    "video": "push_up/bad/side/subject_015_push_up_bad_side.mp4",
+    "subject_id": "015",
+    "actual": 0,
+    "score_good": 0.2517985345536404,
+    "nested_score_good": 0.10048038983585861
+  },
+  {
+    "video": "push_up/bad/side/subject_016_push_up_bad_side.mp4",
+    "subject_id": "016",
+    "actual": 0,
+    "score_good": 0.4427735536272068,
+    "nested_score_good": 0.4427735536272068
+  },
+  {
+    "video": "push_up/bad/side/subject_017_push_up_bad_side.mp4",
+    "subject_id": "017",
+    "actual": 0,
+    "score_good": 0.6908687991427418,
+    "nested_score_good": 0.7641151329139612
+  },
+  {
+    "video": "push_up/bad/side/subject_018_push_up_bad_side.mp4",
+    "subject_id": "018",
+    "actual": 0,
+    "score_good": 0.41747152904466756,
+    "nested_score_good": 0.41747152904466756
+  },
+  {
+    "video": "push_up/bad/side/subject_019_push_up_bad_side.mp4",
+    "subject_id": "019",
+    "actual": 0,
+    "score_good": 0.4735139861991692,
+    "nested_score_good": 0.7353271186279002
+  },
+  {
+    "video": "push_up/bad/side/subject_020_push_up_bad_side.mp4",
+    "subject_id": "020",
+    "actual": 0,
+    "score_good": 0.4861767538673972,
+    "nested_score_good": 0.4992350260416665
+  },
+  {
+    "video": "push_up/bad/side/subject_022_push_up_bad_side.mp4",
+    "subject_id": "022",
+    "actual": 0,
+    "score_good": 0.45490951551319947,
+    "nested_score_good": 0.30996093750000003
+  },
+  {
+    "video": "push_up/bad/side/subject_023_push_up_bad_side.mp4",
+    "subject_id": "023",
+    "actual": 0,
+    "score_good": 0.40557598423300184,
+    "nested_score_good": 0.40557598423300184
+  },
+  {
+    "video": "push_up/bad/side/subject_024_push_up_bad_side.mp4",
+    "subject_id": "024",
+    "actual": 0,
+    "score_good": 0.6324377865272143,
+    "nested_score_good": 0.8325681208981998
+  },
+  {
+    "video": "push_up/good/side/subject_001_push_up_good_side.mp4",
+    "subject_id": "001",
+    "actual": 1,
+    "score_good": 0.4640358973532346,
+    "nested_score_good": 0.4640358973532346
+  },
+  {
+    "video": "push_up/good/side/subject_002_push_up_good_side.mp4",
+    "subject_id": "002",
+    "actual": 1,
+    "score_good": 0.7256609232365405,
+    "nested_score_good": 0.7555571056547618
+  },
+  {
+    "video": "push_up/good/side/subject_003_push_up_good_side.mp4",
+    "subject_id": "003",
+    "actual": 1,
+    "score_good": 0.5673744603847805,
+    "nested_score_good": 0.6469456650120713
+  },
+  {
+    "video": "push_up/good/side/subject_004_push_up_good_side.mp4",
+    "subject_id": "004",
+    "actual": 1,
+    "score_good": 0.5073530838753734,
+    "nested_score_good": 0.5073530838753734
+  },
+  {
+    "video": "push_up/good/side/subject_006_push_up_good_side.mp4",
+    "subject_id": "006",
+    "actual": 1,
+    "score_good": 0.7070681296244595,
+    "nested_score_good": 0.7426247797341552
+  },
+  {
+    "video": "push_up/good/side/subject_007_push_up_good_side.mp4",
+    "subject_id": "007",
+    "actual": 1,
+    "score_good": 0.5031283343220544,
+    "nested_score_good": 0.8658194669913419
+  },
+  {
+    "video": "push_up/good/side/subject_008_push_up_good_side.mp4",
+    "subject_id": "008",
+    "actual": 1,
+    "score_good": 0.6285680213959146,
+    "nested_score_good": 0.7995174692928606
+  },
+  {
+    "video": "push_up/good/side/subject_009_push_up_good_side.mp4",
+    "subject_id": "009",
+    "actual": 1,
+    "score_good": 0.6201992786806209,
+    "nested_score_good": 0.6201992786806209
+  },
+  {
+    "video": "push_up/good/side/subject_010_push_up_good_side.mp4",
+    "subject_id": "010",
+    "actual": 1,
+    "score_good": 0.7067716070492783,
+    "nested_score_good": 0.6275088355654762
+  },
+  {
+    "video": "push_up/good/side/subject_012_push_up_good_side.mp4",
+    "subject_id": "012",
+    "actual": 1,
+    "score_good": 0.5513909789705892,
+    "nested_score_good": 0.791055629483364
+  },
+  {
+    "video": "push_up/good/side/subject_014_push_up_good_side.mp4",
+    "subject_id": "014",
+    "actual": 1,
+    "score_good": 0.41184884768913177,
+    "nested_score_good": 0.3767267400568183
+  },
+  {
+    "video": "push_up/good/side/subject_015_push_up_good_side.mp4",
+    "subject_id": "015",
+    "actual": 1,
+    "score_good": 0.5725976240085673,
+    "nested_score_good": 0.6246843759539071
+  },
+  {
+    "video": "push_up/good/side/subject_016_push_up_good_side.mp4",
+    "subject_id": "016",
+    "actual": 1,
+    "score_good": 0.4734786928802708,
+    "nested_score_good": 0.4734786928802708
+  },
+  {
+    "video": "push_up/good/side/subject_017_push_up_good_side.mp4",
+    "subject_id": "017",
+    "actual": 1,
+    "score_good": 0.6624150752681633,
+    "nested_score_good": 0.8643182663690478
+  },
+  {
+    "video": "push_up/good/side/subject_018_push_up_good_side.mp4",
+    "subject_id": "018",
+    "actual": 1,
+    "score_good": 0.6104418571072806,
+    "nested_score_good": 0.6104418571072806
+  },
+  {
+    "video": "push_up/good/side/subject_019_push_up_good_side.mp4",
+    "subject_id": "019",
+    "actual": 1,
+    "score_good": 0.4735139861991692,
+    "nested_score_good": 0.7353271186279002
+  },
+  {
+    "video": "push_up/good/side/subject_020_push_up_good_side.mp4",
+    "subject_id": "020",
+    "actual": 1,
+    "score_good": 0.4709983955428995,
+    "nested_score_good": 0.7460022236877706
+  },
+  {
+    "video": "push_up/good/side/subject_022_push_up_good_side.mp4",
+    "subject_id": "022",
+    "actual": 1,
+    "score_good": 0.6522657881772291,
+    "nested_score_good": 0.6089425223214286
+  },
+  {
+    "video": "push_up/good/side/subject_023_push_up_good_side.mp4",
+    "subject_id": "023",
+    "actual": 1,
+    "score_good": 0.4302194513864281,
+    "nested_score_good": 0.4302194513864281
+  },
+  {
+    "video": "push_up/good/side/subject_024_push_up_good_side.mp4",
+    "subject_id": "024",
+    "actual": 1,
+    "score_good": 0.7057393393352106,
+    "nested_score_good": 0.8043260179490654
+  }
+]

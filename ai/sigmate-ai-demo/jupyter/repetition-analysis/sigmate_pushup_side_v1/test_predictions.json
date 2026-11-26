@@ -1,0 +1,90 @@
+[
+  {
+    "video": "push_up/bad/side/subject_005_push_up_bad_side.mp4",
+    "subject_id": "005",
+    "actual": 0,
+    "label": "bad",
+    "score_good": 0.3479679737468302,
+    "predicted": 0,
+    "legacy_label": "bad",
+    "legacy_score": 0.13118886947631836,
+    "array_path": "/workspace/sigmate_pushup_side_v1/poses/lite/subject_005_push_up_bad_side.npz"
+  },
+  {
+    "video": "push_up/bad/side/subject_011_push_up_bad_side.mp4",
+    "subject_id": "011",
+    "actual": 0,
+    "label": "bad",
+    "score_good": 0.43918964894978596,
+    "predicted": 0,
+    "legacy_label": "good",
+    "legacy_score": 0.6184039115905762,
+    "array_path": "/workspace/sigmate_pushup_side_v1/poses/lite/subject_011_push_up_bad_side.npz"
+  },
+  {
+    "video": "push_up/bad/side/subject_013_push_up_bad_side.mp4",
+    "subject_id": "013",
+    "actual": 0,
+    "label": "bad",
+    "score_good": 0.7165873338332301,
+    "predicted": 1,
+    "legacy_label": "good",
+    "legacy_score": 0.6258386373519897,
+    "array_path": "/workspace/sigmate_pushup_side_v1/poses/lite/subject_013_push_up_bad_side.npz"
+  },
+  {
+    "video": "push_up/bad/side/subject_021_push_up_bad_side.mp4",
+    "subject_id": "021",
+    "actual": 0,
+    "label": "bad",
+    "score_good": 0.5165568301897369,
+    "predicted": 1,
+    "legacy_label": "good",
+    "legacy_score": 0.8096839189529419,
+    "array_path": "/workspace/sigmate_pushup_side_v1/poses/lite/subject_021_push_up_bad_side.npz"
+  },
+  {
+    "video": "push_up/good/side/subject_005_push_up_good_side.mp4",
+    "subject_id": "005",
+    "actual": 1,
+    "label": "good",
+    "score_good": 0.5980302799601536,
+    "predicted": 1,
+    "legacy_label": "good",
+    "legacy_score": 0.6933112740516663,
+    "array_path": "/workspace/sigmate_pushup_side_v1/poses/lite/subject_005_push_up_good_side.npz"
+  },
+  {
+    "video": "push_up/good/side/subject_011_push_up_good_side.mp4",
+    "subject_id": "011",
+    "actual": 1,
+    "label": "good",
+    "score_good": 0.44760948160276814,
+    "predicted": 0,
+    "legacy_label": null,
+    "legacy_score": null,
+    "array_path": "/workspace/sigmate_pushup_side_v1/poses/lite/subject_011_push_up_good_side.npz"
+  },
+  {
+    "video": "push_up/good/side/subject_013_push_up_good_side.mp4",
+    "subject_id": "013",
+    "actual": 1,
+    "label": "good",
+    "score_good": 0.7310788361888603,
+    "predicted": 1,
+    "legacy_label": "good",
+    "legacy_score": 0.8759914040565491,
+    "array_path": "/workspace/sigmate_pushup_side_v1/poses/lite/subject_013_push_up_good_side.npz"
+  },
+  {
+    "video": "push_up/good/side/subject_021_push_up_good_side.mp4",
+    "subject_id": "021",
+    "actual": 1,
+    "label": "good",
+    "score_good": 0.6641592588110388,
+    "predicted": 1,
+    "legacy_label": "good",
+    "legacy_score": 0.8482183218002319,
+    "array_path": "/workspace/sigmate_pushup_side_v1/poses/lite/subject_021_push_up_good_side.npz"
+  }
+]

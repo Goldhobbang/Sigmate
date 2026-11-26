@@ -1,0 +1,10 @@
+{
+  "promoted": false,
+  "primary_model": "sigmate_pushup_side_v1",
+  "experimental_model": "sigmate_pushup_rep_v2",
+  "reason": "same comparison accuracy, lower participant-separated nested CV",
+  "test_accuracy_previous": 0.625,
+  "test_accuracy_experimental": 0.625,
+  "nested_cv_previous": 0.75,
+  "nested_cv_experimental": 0.45
+}

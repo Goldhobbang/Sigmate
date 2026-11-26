@@ -1,0 +1,78 @@
+{
+  "exercise": "push_up",
+  "view": "side",
+  "configs": [
+    {
+      "source": "lite",
+      "features": "image",
+      "kind": "svm",
+      "name": "lite_image_svm"
+    },
+    {
+      "source": "lite",
+      "features": "image",
+      "kind": "forest",
+      "name": "lite_image_forest"
+    },
+    {
+      "source": "lite",
+      "features": "mixed",
+      "kind": "svm",
+      "name": "lite_mixed_svm"
+    },
+    {
+      "source": "lite",
+      "features": "mixed",
+      "kind": "forest",
+      "name": "lite_mixed_forest"
+    },
+    {
+      "source": "full",
+      "features": "image",
+      "kind": "svm",
+      "name": "full_image_svm"
+    },
+    {
+      "source": "full",
+      "features": "image",
+      "kind": "forest",
+      "name": "full_image_forest"
+    },
+    {
+      "source": "full",
+      "features": "mixed",
+      "kind": "svm",
+      "name": "full_mixed_svm"
+    },
+    {
+      "source": "full",
+      "features": "mixed",
+      "kind": "forest",
+      "name": "full_mixed_forest"
+    }
+  ],
+  "threshold": 0.5,
+  "seed": 41,
+  "outer_folds": "original development participant split",
+  "inner_folds": 3,
+  "selection_metric": "development pooled macro F1; then accuracy; simpler image-only then lite on exact ties",
+  "test_subjects": [
+    "005",
+    "011",
+    "013",
+    "021",
+    "005",
+    "011",
+    "013",
+    "021"
+  ],
+  "test_cohort_reused": true,
+  "labels": "original supplied clip good/bad labels",
+  "frame_error_labels_inferred": false,
+  "minimum_core_frames": 29,
+  "no_motion_span_filter": true,
+  "no_identity_or_label_features": true,
+  "original_inputs_unmodified": true,
+  "development_clips": 40,
+  "test_clips": 8
+}

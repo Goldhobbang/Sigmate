@@ -1,0 +1,132 @@
+{
+  "development_videos": 40,
+  "development_subjects": 20,
+  "selected": {
+    "config": {
+      "source": "lite",
+      "kind": "logistic",
+      "name": "lite_logistic"
+    },
+    "oof": {
+      "count": 40,
+      "classified": 40,
+      "unavailable": 0,
+      "accuracy": 0.65,
+      "macro_f1": 0.65,
+      "confusion_matrix": [
+        [
+          13,
+          7
+        ],
+        [
+          7,
+          13
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "unavailable_by_label": [
+        0,
+        0
+      ]
+    }
+  },
+  "nested_cv": {
+    "count": 40,
+    "classified": 40,
+    "unavailable": 0,
+    "accuracy": 0.45,
+    "macro_f1": 0.44862155388471175,
+    "confusion_matrix": [
+      [
+        8,
+        12
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "label_order": [
+      "bad",
+      "good"
+    ],
+    "unavailable_by_label": [
+      0,
+      0
+    ]
+  },
+  "nested_choices": [
+    {
+      "source": "lite",
+      "kind": "logistic",
+      "name": "lite_logistic"
+    },
+    {
+      "source": "lite",
+      "kind": "mil_0.03",
+      "name": "lite_mil_0.03"
+    },
+    {
+      "source": "full",
+      "kind": "logistic",
+      "name": "full_logistic"
+    }
+  ],
+  "test": {
+    "count": 8,
+    "classified": 8,
+    "unavailable": 0,
+    "accuracy": 0.625,
+    "macro_f1": 0.6190476190476191,
+    "confusion_matrix": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "label_order": [
+      "bad",
+      "good"
+    ],
+    "unavailable_by_label": [
+      0,
+      0
+    ]
+  },
+  "previous_side_test": {
+    "count": 8,
+    "classified": 8,
+    "unavailable": 0,
+    "accuracy": 0.625,
+    "macro_f1": 0.6190476190476191,
+    "bad_recall": 0.5,
+    "good_recall": 0.75,
+    "confusion_matrix": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "label_order": [
+      "bad",
+      "good"
+    ],
+    "unavailable_by_label": [
+      0,
+      0
+    ]
+  },
+  "test_cohort_reused": true,
+  "seconds": 8.303508758544922
+}
