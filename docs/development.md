@@ -82,25 +82,39 @@ flutter run -d chrome
 
 ### 앱에서 영상 자세 평가
 
-API 가상 환경에 자세 평가 의존성을 추가하고 API를 다시 시작한다.
+`codex/sigmate-pose-scoring` 브랜치의 저장소 루트에서 시작한다. Python 3.12와
+Flutter 3.47.9가 필요하다. 터미널 두 개에서 서버와 앱을 각각 실행한다.
+
+**터미널 1 · 분석 API**
 
 ```powershell
-cd services\api
-python -m pip install -e ".[pose]"
+cd services/api
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[pose]"
+.\.venv\Scripts\python.exe -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
 Linux에서는 MediaPipe 실행에 OpenGL ES 런타임(`libGLESv2.so.2`, Debian/Ubuntu의 `libgles2`)이 필요하다.
+자세 평가만 확인할 때는 PostgreSQL 없이 실행할 수 있다. 운동 기록도 저장하려면 위
+데이터베이스 절차에 따라 PostgreSQL을 띄우고 Alembic 마이그레이션을 실행한다.
 
-앱에서 운동을 시작하고 종료한 뒤 세션 결과의 **영상 자세 평가**에서 전신이
-보이는 3~20초 영상(MP4·MOV·WebM, 20 MB 이하, 15 FPS 이상)을 선택한다.
-푸시업은 측면 촬영 확인이 필요하다. 자세 모델이 판정을 보류하면 점수를
-표시하지 않는다. 점수는 영상 전체의 good 분류 출력을 0~100으로 변환한 값이다.
+**터미널 2 · 앱**
 
-푸시업은 저장소의 측면 모델과 Pose Landmarker lite를 사용한다. 스쿼트는
-`sigmate-quality-v2` 형식의 `squat_contract.json`과 계약이 가리키는 TorchScript
-가중치를 서버에 설치해야 활성화된다. 패키지 학습 환경과 호환되는 PyTorch를
-API 환경에 설치한 뒤, `SIGMATE_SQUAT_MODEL_DIR`에 패키지 경로를 설정하고 서버를
-다시 시작한다. 스쿼트 가중치는 현재 저장소에 포함되어 있지 않다.
+```powershell
+cd apps/mobile
+flutter pub get
+flutter run -d chrome
+```
+
+기본 API 주소는 `http://127.0.0.1:8000`이다. 운동을 시작하고 종료한 뒤
+**세션 결과 → 영상 자세 평가 → 영상 선택 및 분석**으로 이동한다. 운동자 한 명의
+전신과 동작이 보이는 3~20초 영상(MP4·MOV·WebM, 20 MB 이하, 15 FPS 이상)을 선택한다.
+시연 영상은 완전한 운동 동작이 담기도록 잘라 둔다.
+
+푸시업 TorchScript와 스쿼트 ExtraTrees 모델은 둘 다 저장소의
+`ai/sigmate-ai-demo/jupyter/improved-models/`에서 읽는다. 점수는 영상 전체의 good
+분류 출력을 0~100으로 변환한 값이다. 자세 모델이 판정을 보류하면 점수를 표시하지 않는다.
 
 ### Python 데모
 

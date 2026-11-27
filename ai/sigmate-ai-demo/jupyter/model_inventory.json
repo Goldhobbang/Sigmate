@@ -1,0 +1,53 @@
+{
+  "scope": "Models in locally retained delivery ZIP packages; not every intermediate RunPod checkpoint",
+  "model_files": [
+    {
+      "path": "improved-models/sigmate_models_improved_v1/push_up.torchscript.pt",
+      "bytes": 893875,
+      "sha256": "5476ed443dfec7c03fdd77fc80380b02d3e3e5ca5ac723f9f369d0bb2f0ff853"
+    },
+    {
+      "path": "improved-models/sigmate_models_improved_v1/squat.joblib",
+      "bytes": 1843186,
+      "sha256": "28e9ca33c9cf8099d4d70e67a60009512ce679bebf81453060e22a8f09f77689"
+    },
+    {
+      "path": "repetition-analysis/sigmate_pushup_rep_v2/pushup_repetitions.joblib",
+      "bytes": 3379,
+      "sha256": "3ab1ea6607ae9177fb0694890698420874ea170466b04ee380579537479cf4c9"
+    },
+    {
+      "path": "repetition-analysis/sigmate_pushup_side_v1/push_up_side.joblib",
+      "bytes": 64509,
+      "sha256": "b8b0b9bd8009eac2d28059c978522ec0a5e0198ad1df537880d11c4f92abf34c"
+    },
+    {
+      "path": "trained-models-v2/sigmate_models_v2/push_up.torchscript.pt",
+      "bytes": 893875,
+      "sha256": "5476ed443dfec7c03fdd77fc80380b02d3e3e5ca5ac723f9f369d0bb2f0ff853"
+    },
+    {
+      "path": "trained-models-v2/sigmate_models_v2/squat.torchscript.pt",
+      "bytes": 975541,
+      "sha256": "3400542c480103a90a4981ab90810e457fce178bfb4cb92b6e0370afbc1f87a7"
+    }
+  ],
+  "distinct_model_sha256_count": 5,
+  "pose_assets": [
+    {
+      "path": "improved-models/pose_landmarker_lite.task",
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    },
+    {
+      "path": "repetition-analysis/pose_landmarker_lite.task",
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    },
+    {
+      "path": "trained-models-v2/pose_landmarker_lite.task",
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    }
+  ]
+}

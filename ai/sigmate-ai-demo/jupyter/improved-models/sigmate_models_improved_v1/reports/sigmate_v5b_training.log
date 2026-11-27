@@ -1,0 +1,10 @@
+TEMPORAL_FOLD 0 SEED 17
+TEMPORAL_FOLD 0 SEED 29
+TEMPORAL_FOLD 1 SEED 17
+TEMPORAL_FOLD 1 SEED 29
+TEMPORAL_FOLD 2 SEED 17
+TEMPORAL_FOLD 2 SEED 29
+TEMPORAL_CV {"20": {"count": 119, "accuracy": 0.6134453781512605, "macro_f1": 0.6101139601139601, "balanced_accuracy": 0.6142655367231639, "confusion_matrix": [[42, 17], [29, 31]], "bad_to_good_rate": 0.288135593220339}, "40": {"count": 119, "accuracy": 0.6386554621848739, "macro_f1": 0.6370149677236292, "balanced_accuracy": 0.6392655367231639, "confusion_matrix": [[42, 17], [26, 34]], "bad_to_good_rate": 0.288135593220339}, "60": {"count": 119, "accuracy": 0.5966386554621849, "macro_f1": 0.5966101694915253, "balanced_accuracy": 0.5967514124293786, "confusion_matrix": [[36, 23], [25, 35]], "bad_to_good_rate": 0.3898305084745763}}
+TEMPORAL_FINAL_FIT 17
+TEMPORAL_FINAL_FIT 29
+TEMPORAL_FINAL {"development_clips": 119, "selected_epoch": 40, "oof": {"count": 119, "accuracy": 0.6386554621848739, "macro_f1": 0.6370149677236292, "balanced_accuracy": 0.6392655367231639, "confusion_matrix": [[42, 17], [26, 34]], "bad_to_good_rate": 0.288135593220339}, "test_common": {"count": 14, "accuracy": 0.5, "macro_f1": 0.49743589743589745, "balanced_accuracy": 0.5222222222222221, "confusion_matrix": [[4, 5], [2, 3]], "bad_to_good_rate": 0.5555555555555556}, "test_all_eligible": {"count": 24, "accuracy": 0.5, "macro_f1": 0.49650349650349646, "balanced_accuracy": 0.5, "confusion_matrix": [[7, 5], [7, 5]], "bad_to_good_rate": 0.4166666666666667}, "test_cohort_reused": true}

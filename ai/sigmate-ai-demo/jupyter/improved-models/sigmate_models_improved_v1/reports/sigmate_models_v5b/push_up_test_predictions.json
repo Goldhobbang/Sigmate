@@ -1,0 +1,242 @@
+[
+  {
+    "video": "push_up/bad/diagonal/subject_005_push_up_bad_diagonal.mp4",
+    "subject_id": "005",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 0,
+    "probability_good": 0.008390607312321663,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/diagonal/subject_005_push_up_bad_diagonal.npz"
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_011_push_up_bad_diagonal.mp4",
+    "subject_id": "011",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 1,
+    "probability_good": 0.8444992303848267,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/diagonal/subject_011_push_up_bad_diagonal.npz"
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_013_push_up_bad_diagonal.mp4",
+    "subject_id": "013",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 1,
+    "probability_good": 0.9123668670654297,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/diagonal/subject_013_push_up_bad_diagonal.npz"
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_021_push_up_bad_diagonal.mp4",
+    "subject_id": "021",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 1,
+    "probability_good": 0.9383979439735413,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/diagonal/subject_021_push_up_bad_diagonal.npz"
+  },
+  {
+    "video": "push_up/bad/front/subject_005_push_up_bad_front.mp4",
+    "subject_id": "005",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 0,
+    "probability_good": 0.3641560673713684,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/front/subject_005_push_up_bad_front.npz"
+  },
+  {
+    "video": "push_up/bad/front/subject_011_push_up_bad_front.mp4",
+    "subject_id": "011",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 0,
+    "probability_good": 0.35414695739746094,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/front/subject_011_push_up_bad_front.npz"
+  },
+  {
+    "video": "push_up/bad/front/subject_013_push_up_bad_front.mp4",
+    "subject_id": "013",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 0,
+    "probability_good": 0.1044028252363205,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/front/subject_013_push_up_bad_front.npz"
+  },
+  {
+    "video": "push_up/bad/front/subject_021_push_up_bad_front.mp4",
+    "subject_id": "021",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 0,
+    "probability_good": 0.3058639168739319,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/front/subject_021_push_up_bad_front.npz"
+  },
+  {
+    "video": "push_up/bad/side/subject_005_push_up_bad_side.mp4",
+    "subject_id": "005",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 0,
+    "probability_good": 0.0015391665510833263,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/side/subject_005_push_up_bad_side.npz"
+  },
+  {
+    "video": "push_up/bad/side/subject_011_push_up_bad_side.mp4",
+    "subject_id": "011",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 0,
+    "probability_good": 0.00984230637550354,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/side/subject_011_push_up_bad_side.npz"
+  },
+  {
+    "video": "push_up/bad/side/subject_013_push_up_bad_side.mp4",
+    "subject_id": "013",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 1,
+    "probability_good": 0.8905194401741028,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/side/subject_013_push_up_bad_side.npz"
+  },
+  {
+    "video": "push_up/bad/side/subject_021_push_up_bad_side.mp4",
+    "subject_id": "021",
+    "label": "bad",
+    "actual": 0,
+    "predicted": 1,
+    "probability_good": 0.9715907573699951,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/bad/side/subject_021_push_up_bad_side.npz"
+  },
+  {
+    "video": "push_up/good/diagonal/subject_005_push_up_good_diagonal.mp4",
+    "subject_id": "005",
+    "label": "good",
+    "actual": 1,
+    "predicted": 0,
+    "probability_good": 0.04795697703957558,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/diagonal/subject_005_push_up_good_diagonal.npz"
+  },
+  {
+    "video": "push_up/good/diagonal/subject_011_push_up_good_diagonal.mp4",
+    "subject_id": "011",
+    "label": "good",
+    "actual": 1,
+    "predicted": 0,
+    "probability_good": 0.0040864781476557255,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/diagonal/subject_011_push_up_good_diagonal.npz"
+  },
+  {
+    "video": "push_up/good/diagonal/subject_013_push_up_good_diagonal.mp4",
+    "subject_id": "013",
+    "label": "good",
+    "actual": 1,
+    "predicted": 1,
+    "probability_good": 0.8031078577041626,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/diagonal/subject_013_push_up_good_diagonal.npz"
+  },
+  {
+    "video": "push_up/good/diagonal/subject_021_push_up_good_diagonal.mp4",
+    "subject_id": "021",
+    "label": "good",
+    "actual": 1,
+    "predicted": 1,
+    "probability_good": 0.9790112972259521,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/diagonal/subject_021_push_up_good_diagonal.npz"
+  },
+  {
+    "video": "push_up/good/front/subject_005_push_up_good_front.mp4",
+    "subject_id": "005",
+    "label": "good",
+    "actual": 1,
+    "predicted": 1,
+    "probability_good": 0.5281368494033813,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/front/subject_005_push_up_good_front.npz"
+  },
+  {
+    "video": "push_up/good/front/subject_011_push_up_good_front.mp4",
+    "subject_id": "011",
+    "label": "good",
+    "actual": 1,
+    "predicted": 0,
+    "probability_good": 0.08802652359008789,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/front/subject_011_push_up_good_front.npz"
+  },
+  {
+    "video": "push_up/good/front/subject_013_push_up_good_front.mp4",
+    "subject_id": "013",
+    "label": "good",
+    "actual": 1,
+    "predicted": 0,
+    "probability_good": 0.10129281878471375,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/front/subject_013_push_up_good_front.npz"
+  },
+  {
+    "video": "push_up/good/front/subject_021_push_up_good_front.mp4",
+    "subject_id": "021",
+    "label": "good",
+    "actual": 1,
+    "predicted": 0,
+    "probability_good": 0.14366385340690613,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/front/subject_021_push_up_good_front.npz"
+  },
+  {
+    "video": "push_up/good/side/subject_005_push_up_good_side.mp4",
+    "subject_id": "005",
+    "label": "good",
+    "actual": 1,
+    "predicted": 0,
+    "probability_good": 0.003238638397306204,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/side/subject_005_push_up_good_side.npz"
+  },
+  {
+    "video": "push_up/good/side/subject_011_push_up_good_side.mp4",
+    "subject_id": "011",
+    "label": "good",
+    "actual": 1,
+    "predicted": 0,
+    "probability_good": 0.05584826320409775,
+    "common_cohort": false,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/side/subject_011_push_up_good_side.npz"
+  },
+  {
+    "video": "push_up/good/side/subject_013_push_up_good_side.mp4",
+    "subject_id": "013",
+    "label": "good",
+    "actual": 1,
+    "predicted": 1,
+    "probability_good": 0.9637002348899841,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/side/subject_013_push_up_good_side.npz"
+  },
+  {
+    "video": "push_up/good/side/subject_021_push_up_good_side.mp4",
+    "subject_id": "021",
+    "label": "good",
+    "actual": 1,
+    "predicted": 1,
+    "probability_good": 0.9794524908065796,
+    "common_cohort": true,
+    "array_path": "/workspace/sigmate_preprocessed_v4/landmarks/push_up/good/side/subject_021_push_up_good_side.npz"
+  }
+]

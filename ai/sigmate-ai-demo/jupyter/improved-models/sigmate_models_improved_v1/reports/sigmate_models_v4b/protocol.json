@@ -1,0 +1,70 @@
+{
+  "configs": [
+    {
+      "name": "phase_rbf_1",
+      "kind": "rbf",
+      "subset": "phase",
+      "setting": 1
+    },
+    {
+      "name": "phase_rbf_10",
+      "kind": "rbf",
+      "subset": "phase",
+      "setting": 10
+    },
+    {
+      "name": "full_rbf_1",
+      "kind": "rbf",
+      "subset": "full",
+      "setting": 1
+    },
+    {
+      "name": "phase_linear",
+      "kind": "linear",
+      "subset": "phase",
+      "setting": 0.1
+    },
+    {
+      "name": "full_logistic",
+      "kind": "logistic",
+      "subset": "full",
+      "setting": 0.1
+    },
+    {
+      "name": "phase_forest",
+      "kind": "forest",
+      "subset": "phase",
+      "setting": 8
+    },
+    {
+      "name": "full_forest",
+      "kind": "forest",
+      "subset": "full",
+      "setting": 12
+    },
+    {
+      "name": "phase_boost",
+      "kind": "boost",
+      "subset": "phase",
+      "setting": 3
+    },
+    {
+      "name": "legacy_forest",
+      "kind": "forest",
+      "subset": "legacy",
+      "setting": 8
+    },
+    {
+      "name": "legacy_rbf",
+      "kind": "rbf",
+      "subset": "legacy",
+      "setting": 1
+    }
+  ],
+  "threshold": 0.5,
+  "selection": "participant grouped development macro F1",
+  "test_cohort_reused": true,
+  "preprocessing": "full-exercise-actor-v4",
+  "data_cohort": "All original pushup videos with >=29 reliable core frames; no range of motion gate",
+  "labels_unmodified": true
+}

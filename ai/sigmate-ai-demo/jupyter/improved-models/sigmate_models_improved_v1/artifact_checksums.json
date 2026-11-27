@@ -1,0 +1,22 @@
+{
+  "sigmate_pose_features_v2.py": "cb58d89774ebf9cf1f847c60af4627b89deaff9ab226f30b7f819d77686db0a8",
+  "sigmate_pose_features_v3.py": "15c5d7cae1641e17f8e61b5f0dbdfcaba139d11770c19f2162ce7c76b3b3eb6f",
+  "sigmate_pose_features_v4.py": "d5d637b543aec91792e1cdaf664eaa629ac51dac5b6977c24db9f5b2637efa6c",
+  "sigmate_quality_runtime_v2.py": "b49238cce02b14f245e80362f3e03f5f011ef9d7b005dbd3fd1bbb8f020228a8",
+  "sigmate_extract_v4.py": "a8be176742e4917f6f488ca3a54f89e72ed7a272d872a5c0255ad82b7aa965a0",
+  "sigmate_quality_runtime_improved.py": "2b9fba402ee2d7076ff73f385242391ca0fc84361ebc25326962f147ba3d31b5",
+  "sigmate_model_app_improved.py": "43070517be41581283961b668260880a48c67bbb30428c0939647085a411e013",
+  "requirements-improved.txt": "b5035ea2d37a45af2c465f813335140d631404b5a54823e2a735a0cc81e97f8d",
+  "Sigmate_Improved_Model.ipynb": "d878bd98e7064881940ee80a4ad8709c4423cf2a3f6891c879e40fe365daead9",
+  "pose_landmarker_lite.task": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+  "sigmate_models_improved_v1/MODEL_CARD.md": "4640adc82e55703d525e5537897467319452fa47ab2ec411ad31bc6b0edafa87",
+  "sigmate_models_improved_v1/verification.json": "818ad8a21363944184026a6d31870f8c5afd2ccd93d2a2d6a679b4eae4f1adc9",
+  "sigmate_models_improved_v1/original_data_integrity.json": "c4546f79c65de39984d1aa70f84c660da4a7d6a6e5059e6ca9c24ebe7e84bf73",
+  "sigmate_models_improved_v1/results.json": "189efcfe93129330ec2ae30b909cd29cda762c1969764afa643900e6bb0cbd8a",
+  "sigmate_models_improved_v1/squat_reference_predictions.json": "6168380e781c5cf2ffec76f7d12f72e6916e1d3cf844d9d3295f85f9edff3ed4",
+  "sigmate_models_improved_v1/squat_contract.json": "5d447857ee854fd41106c301cb551197fe8c15855e6f2f57cdf9118210dc30c0",
+  "sigmate_models_improved_v1/squat.joblib": "28e9ca33c9cf8099d4d70e67a60009512ce679bebf81453060e22a8f09f77689",
+  "sigmate_models_improved_v1/push_up_reference_predictions.json": "4a1513a8c01a57c27482d8be366dd3886567a53384dd2af2c181d9be5cf6aa47",
+  "sigmate_models_improved_v1/push_up_contract.json": "278b67eff6c5ed8e8c59ce131a23443b51102602271be638c2c935f80959b330",
+  "sigmate_models_improved_v1/push_up.torchscript.pt": "5476ed443dfec7c03fdd77fc80380b02d3e3e5ca5ac723f9f369d0bb2f0ff853"
+}

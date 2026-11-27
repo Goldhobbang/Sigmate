@@ -1,0 +1,8 @@
+{
+  "sigmate_pose_features_v2.py": "cb58d89774ebf9cf1f847c60af4627b89deaff9ab226f30b7f819d77686db0a8",
+  "sigmate_quality_runtime_v2.py": "b49238cce02b14f245e80362f3e03f5f011ef9d7b005dbd3fd1bbb8f020228a8",
+  "sigmate_model_app_v2.py": "34a192568ac749eb12f8cb7885349660328e962740c501a3df2e7a03fe862811",
+  "sigmate_model_api_v2.py": "cedfcf18a5ac484556ae5ef06dec65f9ab246c051cca5d0abc4f5eb6a23d921d",
+  "squat.torchscript.pt": "3400542c480103a90a4981ab90810e457fce178bfb4cb92b6e0370afbc1f87a7",
+  "push_up.torchscript.pt": "5476ed443dfec7c03fdd77fc80380b02d3e3e5ca5ac723f9f369d0bb2f0ff853"
+}

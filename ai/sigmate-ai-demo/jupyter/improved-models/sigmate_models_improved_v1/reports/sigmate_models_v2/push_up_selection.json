@@ -1,0 +1,475 @@
+{
+  "selected": {
+    "config": {
+      "name": "mixed_depth8",
+      "variant": "mixed",
+      "depth": 8
+    },
+    "threshold": 0.5,
+    "pooled_oof": {
+      "count": 103,
+      "accuracy": 0.6893203883495146,
+      "macro_f1": 0.6869300911854104,
+      "balanced_accuracy": 0.6866969009826153,
+      "confusion_matrix": [
+        [
+          40,
+          14
+        ],
+        [
+          18,
+          31
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "bad_to_good_rate": 0.25925925925925924
+    },
+    "folds": [
+      {
+        "count": 32,
+        "accuracy": 0.625,
+        "macro_f1": 0.5844155844155844,
+        "balanced_accuracy": 0.6078431372549019,
+        "confusion_matrix": [
+          [
+            15,
+            2
+          ],
+          [
+            10,
+            5
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "bad_to_good_rate": 0.11764705882352941
+      },
+      {
+        "count": 35,
+        "accuracy": 0.7142857142857143,
+        "macro_f1": 0.7140522875816994,
+        "balanced_accuracy": 0.7156862745098038,
+        "confusion_matrix": [
+          [
+            13,
+            4
+          ],
+          [
+            6,
+            12
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "bad_to_good_rate": 0.23529411764705882
+      },
+      {
+        "count": 36,
+        "accuracy": 0.7222222222222222,
+        "macro_f1": 0.7213622291021672,
+        "balanced_accuracy": 0.7375,
+        "confusion_matrix": [
+          [
+            12,
+            8
+          ],
+          [
+            2,
+            14
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "bad_to_good_rate": 0.4
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "config": {
+        "name": "geometry_depth4",
+        "variant": "geometry",
+        "depth": 4
+      },
+      "threshold": 0.5,
+      "pooled_oof": {
+        "count": 103,
+        "accuracy": 0.6601941747572816,
+        "macro_f1": 0.6596809213631644,
+        "balanced_accuracy": 0.6598639455782312,
+        "confusion_matrix": [
+          [
+            36,
+            18
+          ],
+          [
+            17,
+            32
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "bad_to_good_rate": 0.3333333333333333
+      },
+      "folds": [
+        {
+          "count": 32,
+          "accuracy": 0.59375,
+          "macro_f1": 0.5588547189819725,
+          "balanced_accuracy": 0.5784313725490196,
+          "confusion_matrix": [
+            [
+              14,
+              3
+            ],
+            [
+              10,
+              5
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.17647058823529413
+        },
+        {
+          "count": 35,
+          "accuracy": 0.6857142857142857,
+          "macro_f1": 0.6846846846846847,
+          "balanced_accuracy": 0.684640522875817,
+          "confusion_matrix": [
+            [
+              11,
+              6
+            ],
+            [
+              5,
+              13
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.35294117647058826
+        },
+        {
+          "count": 36,
+          "accuracy": 0.6944444444444444,
+          "macro_f1": 0.6923076923076923,
+          "balanced_accuracy": 0.7125,
+          "confusion_matrix": [
+            [
+              11,
+              9
+            ],
+            [
+              2,
+              14
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.45
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "geometry_depth8",
+        "variant": "geometry",
+        "depth": 8
+      },
+      "threshold": 0.35,
+      "pooled_oof": {
+        "count": 103,
+        "accuracy": 0.6796116504854369,
+        "macro_f1": 0.671689365401333,
+        "balanced_accuracy": 0.6887755102040816,
+        "confusion_matrix": [
+          [
+            27,
+            27
+          ],
+          [
+            6,
+            43
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "bad_to_good_rate": 0.5
+      },
+      "folds": [
+        {
+          "count": 32,
+          "accuracy": 0.59375,
+          "macro_f1": 0.5588547189819725,
+          "balanced_accuracy": 0.5784313725490196,
+          "confusion_matrix": [
+            [
+              14,
+              3
+            ],
+            [
+              10,
+              5
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.17647058823529413
+        },
+        {
+          "count": 35,
+          "accuracy": 0.6857142857142857,
+          "macro_f1": 0.6846846846846847,
+          "balanced_accuracy": 0.684640522875817,
+          "confusion_matrix": [
+            [
+              11,
+              6
+            ],
+            [
+              5,
+              13
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.35294117647058826
+        },
+        {
+          "count": 36,
+          "accuracy": 0.6111111111111112,
+          "macro_f1": 0.6,
+          "balanced_accuracy": 0.6375,
+          "confusion_matrix": [
+            [
+              8,
+              12
+            ],
+            [
+              2,
+              14
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.6
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "mixed_depth4",
+        "variant": "mixed",
+        "depth": 4
+      },
+      "threshold": 0.5,
+      "pooled_oof": {
+        "count": 103,
+        "accuracy": 0.6699029126213593,
+        "macro_f1": 0.6673632218844985,
+        "balanced_accuracy": 0.6672335600907029,
+        "confusion_matrix": [
+          [
+            39,
+            15
+          ],
+          [
+            19,
+            30
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "bad_to_good_rate": 0.2777777777777778
+      },
+      "folds": [
+        {
+          "count": 32,
+          "accuracy": 0.625,
+          "macro_f1": 0.5844155844155844,
+          "balanced_accuracy": 0.6078431372549019,
+          "confusion_matrix": [
+            [
+              15,
+              2
+            ],
+            [
+              10,
+              5
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.11764705882352941
+        },
+        {
+          "count": 35,
+          "accuracy": 0.6571428571428571,
+          "macro_f1": 0.6568627450980392,
+          "balanced_accuracy": 0.6584967320261439,
+          "confusion_matrix": [
+            [
+              12,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.29411764705882354
+        },
+        {
+          "count": 36,
+          "accuracy": 0.7222222222222222,
+          "macro_f1": 0.7213622291021672,
+          "balanced_accuracy": 0.7375,
+          "confusion_matrix": [
+            [
+              12,
+              8
+            ],
+            [
+              2,
+              14
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.4
+        }
+      ]
+    },
+    {
+      "config": {
+        "name": "mixed_depth8",
+        "variant": "mixed",
+        "depth": 8
+      },
+      "threshold": 0.5,
+      "pooled_oof": {
+        "count": 103,
+        "accuracy": 0.6893203883495146,
+        "macro_f1": 0.6869300911854104,
+        "balanced_accuracy": 0.6866969009826153,
+        "confusion_matrix": [
+          [
+            40,
+            14
+          ],
+          [
+            18,
+            31
+          ]
+        ],
+        "label_order": [
+          "bad",
+          "good"
+        ],
+        "bad_to_good_rate": 0.25925925925925924
+      },
+      "folds": [
+        {
+          "count": 32,
+          "accuracy": 0.625,
+          "macro_f1": 0.5844155844155844,
+          "balanced_accuracy": 0.6078431372549019,
+          "confusion_matrix": [
+            [
+              15,
+              2
+            ],
+            [
+              10,
+              5
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.11764705882352941
+        },
+        {
+          "count": 35,
+          "accuracy": 0.7142857142857143,
+          "macro_f1": 0.7140522875816994,
+          "balanced_accuracy": 0.7156862745098038,
+          "confusion_matrix": [
+            [
+              13,
+              4
+            ],
+            [
+              6,
+              12
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.23529411764705882
+        },
+        {
+          "count": 36,
+          "accuracy": 0.7222222222222222,
+          "macro_f1": 0.7213622291021672,
+          "balanced_accuracy": 0.7375,
+          "confusion_matrix": [
+            [
+              12,
+              8
+            ],
+            [
+              2,
+              14
+            ]
+          ],
+          "label_order": [
+            "bad",
+            "good"
+          ],
+          "bad_to_good_rate": 0.4
+        }
+      ]
+    }
+  ],
+  "selected_before_test_inference": true
+}

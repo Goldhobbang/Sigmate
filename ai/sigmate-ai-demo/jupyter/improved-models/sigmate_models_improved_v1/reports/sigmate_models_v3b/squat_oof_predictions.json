@@ -1,0 +1,1122 @@
+[
+  {
+    "video": "squat/bad/diagonal/subject_002_squat_bad_diagonal.mp4",
+    "subject_id": "002",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_002_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.2971065889367358,
+    "nested_probability_good": 0.012549061328172684
+  },
+  {
+    "video": "squat/bad/diagonal/subject_003_squat_bad_diagonal.mp4",
+    "subject_id": "003",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_003_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.4365234375,
+    "nested_probability_good": 0.7948986887931824
+  },
+  {
+    "video": "squat/bad/diagonal/subject_004_squat_bad_diagonal.mp4",
+    "subject_id": "004",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_004_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.49333658442635914,
+    "nested_probability_good": 0.38033713534405766
+  },
+  {
+    "video": "squat/bad/diagonal/subject_006_squat_bad_diagonal.mp4",
+    "subject_id": "006",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_006_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.6988932291666666,
+    "nested_probability_good": 0.9237940311431885
+  },
+  {
+    "video": "squat/bad/diagonal/subject_007_squat_bad_diagonal.mp4",
+    "subject_id": "007",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_007_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.6797482707477347,
+    "nested_probability_good": 0.9945928454399109
+  },
+  {
+    "video": "squat/bad/diagonal/subject_008_squat_bad_diagonal.mp4",
+    "subject_id": "008",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_008_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.2942708333333333,
+    "nested_probability_good": 0.0349385142326355
+  },
+  {
+    "video": "squat/bad/diagonal/subject_009_squat_bad_diagonal.mp4",
+    "subject_id": "009",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_009_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.2979831124236201,
+    "nested_probability_good": 0.4092180334266641
+  },
+  {
+    "video": "squat/bad/diagonal/subject_010_squat_bad_diagonal.mp4",
+    "subject_id": "010",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_010_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.4583303950036871,
+    "nested_probability_good": 0.6003338098526001
+  },
+  {
+    "video": "squat/bad/diagonal/subject_012_squat_bad_diagonal.mp4",
+    "subject_id": "012",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_012_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.1591796875,
+    "nested_probability_good": 0.8615119457244873
+  },
+  {
+    "video": "squat/bad/diagonal/subject_014_squat_bad_diagonal.mp4",
+    "subject_id": "014",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_014_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.6118170317767592,
+    "nested_probability_good": 0.2714264392852783
+  },
+  {
+    "video": "squat/bad/diagonal/subject_015_squat_bad_diagonal.mp4",
+    "subject_id": "015",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_015_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.2809244791666667,
+    "nested_probability_good": 0.04434289038181305
+  },
+  {
+    "video": "squat/bad/diagonal/subject_016_squat_bad_diagonal.mp4",
+    "subject_id": "016",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_016_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.3262183738608831,
+    "nested_probability_good": 0.6729748526835209
+  },
+  {
+    "video": "squat/bad/diagonal/subject_017_squat_bad_diagonal.mp4",
+    "subject_id": "017",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_017_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.20034701920037903,
+    "nested_probability_good": 0.0038744208868592978
+  },
+  {
+    "video": "squat/bad/diagonal/subject_018_squat_bad_diagonal.mp4",
+    "subject_id": "018",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_018_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.2211426275086917,
+    "nested_probability_good": 0.30357583958232015
+  },
+  {
+    "video": "squat/bad/diagonal/subject_019_squat_bad_diagonal.mp4",
+    "subject_id": "019",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_019_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.4589843750000001,
+    "nested_probability_good": 0.5173462629318237
+  },
+  {
+    "video": "squat/bad/diagonal/subject_020_squat_bad_diagonal.mp4",
+    "subject_id": "020",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_020_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.4766873378568794,
+    "nested_probability_good": 0.8837606310844421
+  },
+  {
+    "video": "squat/bad/diagonal/subject_022_squat_bad_diagonal.mp4",
+    "subject_id": "022",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_022_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.20947845060313916,
+    "nested_probability_good": 0.0016201933613047004
+  },
+  {
+    "video": "squat/bad/diagonal/subject_023_squat_bad_diagonal.mp4",
+    "subject_id": "023",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_023_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.7522511514630743,
+    "nested_probability_good": 0.5506102471119818
+  },
+  {
+    "video": "squat/bad/diagonal/subject_024_squat_bad_diagonal.mp4",
+    "subject_id": "024",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_024_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.39257812500000006,
+    "nested_probability_good": 0.037387412041425705
+  },
+  {
+    "video": "squat/bad/diagonal/subject_026_squat_bad_diagonal.mp4",
+    "subject_id": "026",
+    "view": "diagonal",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/diagonal/subject_026_squat_bad_diagonal.npz",
+    "actual": 0,
+    "probability_good": 0.5129198642606935,
+    "nested_probability_good": 0.5355585293611188
+  },
+  {
+    "video": "squat/bad/front/subject_001_squat_bad_front.mp4",
+    "subject_id": "001",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_001_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.5837963959781923,
+    "nested_probability_good": 0.5946952173896961
+  },
+  {
+    "video": "squat/bad/front/subject_002_squat_bad_front.mp4",
+    "subject_id": "002",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_002_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.375688507427307,
+    "nested_probability_good": 0.066102996468544
+  },
+  {
+    "video": "squat/bad/front/subject_003_squat_bad_front.mp4",
+    "subject_id": "003",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_003_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.3994140625,
+    "nested_probability_good": 0.026575658470392227
+  },
+  {
+    "video": "squat/bad/front/subject_004_squat_bad_front.mp4",
+    "subject_id": "004",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_004_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.48796890226638234,
+    "nested_probability_good": 0.5023666432202432
+  },
+  {
+    "video": "squat/bad/front/subject_006_squat_bad_front.mp4",
+    "subject_id": "006",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_006_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.6845703125,
+    "nested_probability_good": 0.8489205241203308
+  },
+  {
+    "video": "squat/bad/front/subject_007_squat_bad_front.mp4",
+    "subject_id": "007",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_007_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.7452113333925934,
+    "nested_probability_good": 0.9881855249404907
+  },
+  {
+    "video": "squat/bad/front/subject_008_squat_bad_front.mp4",
+    "subject_id": "008",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_008_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.24674479166666666,
+    "nested_probability_good": 0.10218233615159988
+  },
+  {
+    "video": "squat/bad/front/subject_009_squat_bad_front.mp4",
+    "subject_id": "009",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_009_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.32905340517014353,
+    "nested_probability_good": 0.4958754918194553
+  },
+  {
+    "video": "squat/bad/front/subject_010_squat_bad_front.mp4",
+    "subject_id": "010",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_010_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.6361690395530444,
+    "nested_probability_good": 0.9196392297744751
+  },
+  {
+    "video": "squat/bad/front/subject_012_squat_bad_front.mp4",
+    "subject_id": "012",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_012_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.1279296875,
+    "nested_probability_good": 0.9448562860488892
+  },
+  {
+    "video": "squat/bad/front/subject_014_squat_bad_front.mp4",
+    "subject_id": "014",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_014_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.5446929815897595,
+    "nested_probability_good": 0.9993938207626343
+  },
+  {
+    "video": "squat/bad/front/subject_015_squat_bad_front.mp4",
+    "subject_id": "015",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_015_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.29427083333333337,
+    "nested_probability_good": 0.058782532811164856
+  },
+  {
+    "video": "squat/bad/front/subject_016_squat_bad_front.mp4",
+    "subject_id": "016",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_016_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.6658710501277394,
+    "nested_probability_good": 0.6655500095636703
+  },
+  {
+    "video": "squat/bad/front/subject_017_squat_bad_front.mp4",
+    "subject_id": "017",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_017_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.12625263791218921,
+    "nested_probability_good": 0.014698260463774204
+  },
+  {
+    "video": "squat/bad/front/subject_018_squat_bad_front.mp4",
+    "subject_id": "018",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_018_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.29544813230878675,
+    "nested_probability_good": 0.3758747110066785
+  },
+  {
+    "video": "squat/bad/front/subject_019_squat_bad_front.mp4",
+    "subject_id": "019",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_019_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.390625,
+    "nested_probability_good": 0.06182748079299927
+  },
+  {
+    "video": "squat/bad/front/subject_020_squat_bad_front.mp4",
+    "subject_id": "020",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_020_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.7893546456884741,
+    "nested_probability_good": 0.9414800405502319
+  },
+  {
+    "video": "squat/bad/front/subject_023_squat_bad_front.mp4",
+    "subject_id": "023",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_023_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.42844033956226324,
+    "nested_probability_good": 0.5073626182685536
+  },
+  {
+    "video": "squat/bad/front/subject_026_squat_bad_front.mp4",
+    "subject_id": "026",
+    "view": "front",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/front/subject_026_squat_bad_front.npz",
+    "actual": 0,
+    "probability_good": 0.4600719232314056,
+    "nested_probability_good": 0.6333239596020804
+  },
+  {
+    "video": "squat/bad/side/subject_003_squat_bad_side.mp4",
+    "subject_id": "003",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_003_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.6383463541666666,
+    "nested_probability_good": 0.9996610879898071
+  },
+  {
+    "video": "squat/bad/side/subject_004_squat_bad_side.mp4",
+    "subject_id": "004",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_004_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.5976183727085969,
+    "nested_probability_good": 0.633794055686675
+  },
+  {
+    "video": "squat/bad/side/subject_006_squat_bad_side.mp4",
+    "subject_id": "006",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_006_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.5660807291666667,
+    "nested_probability_good": 0.9970842003822327
+  },
+  {
+    "video": "squat/bad/side/subject_009_squat_bad_side.mp4",
+    "subject_id": "009",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_009_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.32821712527654906,
+    "nested_probability_good": 0.3114654208457896
+  },
+  {
+    "video": "squat/bad/side/subject_010_squat_bad_side.mp4",
+    "subject_id": "010",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_010_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.5207698917509477,
+    "nested_probability_good": 0.7035570740699768
+  },
+  {
+    "video": "squat/bad/side/subject_012_squat_bad_side.mp4",
+    "subject_id": "012",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_012_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.4514973958333333,
+    "nested_probability_good": 0.3098010718822479
+  },
+  {
+    "video": "squat/bad/side/subject_014_squat_bad_side.mp4",
+    "subject_id": "014",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_014_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.5547076608920666,
+    "nested_probability_good": 0.1230863705277443
+  },
+  {
+    "video": "squat/bad/side/subject_015_squat_bad_side.mp4",
+    "subject_id": "015",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_015_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.3746744791666667,
+    "nested_probability_good": 0.1922111213207245
+  },
+  {
+    "video": "squat/bad/side/subject_016_squat_bad_side.mp4",
+    "subject_id": "016",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_016_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.2873870471515488,
+    "nested_probability_good": 0.23048654625869303
+  },
+  {
+    "video": "squat/bad/side/subject_017_squat_bad_side.mp4",
+    "subject_id": "017",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_017_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.4300722401100924,
+    "nested_probability_good": 0.4732244908809662
+  },
+  {
+    "video": "squat/bad/side/subject_018_squat_bad_side.mp4",
+    "subject_id": "018",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_018_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.49400756887378866,
+    "nested_probability_good": 0.5031490804972212
+  },
+  {
+    "video": "squat/bad/side/subject_019_squat_bad_side.mp4",
+    "subject_id": "019",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_019_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.43945312499999994,
+    "nested_probability_good": 0.24318882822990417
+  },
+  {
+    "video": "squat/bad/side/subject_020_squat_bad_side.mp4",
+    "subject_id": "020",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_020_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.46818261842209213,
+    "nested_probability_good": 0.9089028239250183
+  },
+  {
+    "video": "squat/bad/side/subject_022_squat_bad_side.mp4",
+    "subject_id": "022",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_022_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.4083386132730193,
+    "nested_probability_good": 0.09493761509656906
+  },
+  {
+    "video": "squat/bad/side/subject_023_squat_bad_side.mp4",
+    "subject_id": "023",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_023_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.7709464878318587,
+    "nested_probability_good": 0.7215753907765358
+  },
+  {
+    "video": "squat/bad/side/subject_024_squat_bad_side.mp4",
+    "subject_id": "024",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_024_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.3740234375,
+    "nested_probability_good": 0.09120502322912216
+  },
+  {
+    "video": "squat/bad/side/subject_026_squat_bad_side.mp4",
+    "subject_id": "026",
+    "view": "side",
+    "label": "bad",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/bad/side/subject_026_squat_bad_side.npz",
+    "actual": 0,
+    "probability_good": 0.9845110973385484,
+    "nested_probability_good": 0.8353139235135149
+  },
+  {
+    "video": "squat/good/diagonal/subject_002_squat_good_diagonal.mp4",
+    "subject_id": "002",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_002_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.44369534048409154,
+    "nested_probability_good": 0.5962314605712891
+  },
+  {
+    "video": "squat/good/diagonal/subject_003_squat_good_diagonal.mp4",
+    "subject_id": "003",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_003_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.4365234375,
+    "nested_probability_good": 0.7948986291885376
+  },
+  {
+    "video": "squat/good/diagonal/subject_004_squat_good_diagonal.mp4",
+    "subject_id": "004",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_004_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.5721732322284557,
+    "nested_probability_good": 0.5368290175730799
+  },
+  {
+    "video": "squat/good/diagonal/subject_006_squat_good_diagonal.mp4",
+    "subject_id": "006",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_006_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.5436197916666664,
+    "nested_probability_good": 0.7371397018432617
+  },
+  {
+    "video": "squat/good/diagonal/subject_008_squat_good_diagonal.mp4",
+    "subject_id": "008",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_008_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.5319010416666667,
+    "nested_probability_good": 0.6662225127220154
+  },
+  {
+    "video": "squat/good/diagonal/subject_009_squat_good_diagonal.mp4",
+    "subject_id": "009",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_009_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.3532143350979775,
+    "nested_probability_good": 0.47962697690853656
+  },
+  {
+    "video": "squat/good/diagonal/subject_010_squat_good_diagonal.mp4",
+    "subject_id": "010",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_010_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.5812337280736406,
+    "nested_probability_good": 0.7581123113632202
+  },
+  {
+    "video": "squat/good/diagonal/subject_012_squat_good_diagonal.mp4",
+    "subject_id": "012",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_012_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.546875,
+    "nested_probability_good": 0.978461742401123
+  },
+  {
+    "video": "squat/good/diagonal/subject_014_squat_good_diagonal.mp4",
+    "subject_id": "014",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_014_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.6620717117045931,
+    "nested_probability_good": 0.5003998875617981
+  },
+  {
+    "video": "squat/good/diagonal/subject_015_squat_good_diagonal.mp4",
+    "subject_id": "015",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_015_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.6461588541666666,
+    "nested_probability_good": 0.9167065024375916
+  },
+  {
+    "video": "squat/good/diagonal/subject_016_squat_good_diagonal.mp4",
+    "subject_id": "016",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_016_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.676710478231669,
+    "nested_probability_good": 0.5813832309183773
+  },
+  {
+    "video": "squat/good/diagonal/subject_017_squat_good_diagonal.mp4",
+    "subject_id": "017",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_017_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.47790453062447297,
+    "nested_probability_good": 0.09459429979324341
+  },
+  {
+    "video": "squat/good/diagonal/subject_018_squat_good_diagonal.mp4",
+    "subject_id": "018",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_018_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.7119968830660031,
+    "nested_probability_good": 0.4733754291958633
+  },
+  {
+    "video": "squat/good/diagonal/subject_019_squat_good_diagonal.mp4",
+    "subject_id": "019",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_019_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.4733072916666668,
+    "nested_probability_good": 0.8879026770591736
+  },
+  {
+    "video": "squat/good/diagonal/subject_020_squat_good_diagonal.mp4",
+    "subject_id": "020",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_020_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.6380932257098079,
+    "nested_probability_good": 0.8855898380279541
+  },
+  {
+    "video": "squat/good/diagonal/subject_022_squat_good_diagonal.mp4",
+    "subject_id": "022",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_022_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.6255843407606404,
+    "nested_probability_good": 0.19884686172008514
+  },
+  {
+    "video": "squat/good/diagonal/subject_023_squat_good_diagonal.mp4",
+    "subject_id": "023",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_023_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.4624131382019072,
+    "nested_probability_good": 0.5007588202061777
+  },
+  {
+    "video": "squat/good/diagonal/subject_024_squat_good_diagonal.mp4",
+    "subject_id": "024",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_024_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.5843098958333334,
+    "nested_probability_good": 0.7678508758544922
+  },
+  {
+    "video": "squat/good/diagonal/subject_026_squat_good_diagonal.mp4",
+    "subject_id": "026",
+    "view": "diagonal",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/diagonal/subject_026_squat_good_diagonal.npz",
+    "actual": 1,
+    "probability_good": 0.35729161316766767,
+    "nested_probability_good": 0.5569184925493426
+  },
+  {
+    "video": "squat/good/front/subject_001_squat_good_front.mp4",
+    "subject_id": "001",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_001_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.8129689022663826,
+    "nested_probability_good": 0.8081578332947527
+  },
+  {
+    "video": "squat/good/front/subject_002_squat_good_front.mp4",
+    "subject_id": "002",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_002_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.4976277350334488,
+    "nested_probability_good": 0.8643660545349121
+  },
+  {
+    "video": "squat/good/front/subject_003_squat_good_front.mp4",
+    "subject_id": "003",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_003_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.55859375,
+    "nested_probability_good": 0.5407067537307739
+  },
+  {
+    "video": "squat/good/front/subject_004_squat_good_front.mp4",
+    "subject_id": "004",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_004_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.9127808244771917,
+    "nested_probability_good": 0.7520169158173596
+  },
+  {
+    "video": "squat/good/front/subject_006_squat_good_front.mp4",
+    "subject_id": "006",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_006_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.7786458333333334,
+    "nested_probability_good": 0.9998263716697693
+  },
+  {
+    "video": "squat/good/front/subject_007_squat_good_front.mp4",
+    "subject_id": "007",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_007_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.8615193057311418,
+    "nested_probability_good": 0.999609649181366
+  },
+  {
+    "video": "squat/good/front/subject_008_squat_good_front.mp4",
+    "subject_id": "008",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_008_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.49121093750000006,
+    "nested_probability_good": 0.5935120582580566
+  },
+  {
+    "video": "squat/good/front/subject_009_squat_good_front.mp4",
+    "subject_id": "009",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_009_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.6171844999407398,
+    "nested_probability_good": 0.4952708246872593
+  },
+  {
+    "video": "squat/good/front/subject_010_squat_good_front.mp4",
+    "subject_id": "010",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_010_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.617430665297092,
+    "nested_probability_good": 0.5147961974143982
+  },
+  {
+    "video": "squat/good/front/subject_012_squat_good_front.mp4",
+    "subject_id": "012",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_012_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.9222005208333333,
+    "nested_probability_good": 0.9923986792564392
+  },
+  {
+    "video": "squat/good/front/subject_014_squat_good_front.mp4",
+    "subject_id": "014",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_014_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.52978298748288,
+    "nested_probability_good": 0.8400579690933228
+  },
+  {
+    "video": "squat/good/front/subject_015_squat_good_front.mp4",
+    "subject_id": "015",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_015_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.4404296875,
+    "nested_probability_good": 0.2894032597541809
+  },
+  {
+    "video": "squat/good/front/subject_016_squat_good_front.mp4",
+    "subject_id": "016",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_016_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.8923120744771914,
+    "nested_probability_good": 0.7937547383748824
+  },
+  {
+    "video": "squat/good/front/subject_017_squat_good_front.mp4",
+    "subject_id": "017",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_017_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.5029164650165927,
+    "nested_probability_good": 0.3683474361896515
+  },
+  {
+    "video": "squat/good/front/subject_018_squat_good_front.mp4",
+    "subject_id": "018",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_018_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.7934116105997159,
+    "nested_probability_good": 0.7552827971826382
+  },
+  {
+    "video": "squat/good/front/subject_019_squat_good_front.mp4",
+    "subject_id": "019",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_019_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.31998697916666663,
+    "nested_probability_good": 0.018529582768678665
+  },
+  {
+    "video": "squat/good/front/subject_020_squat_good_front.mp4",
+    "subject_id": "020",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_020_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.8630585542430466,
+    "nested_probability_good": 0.9086095094680786
+  },
+  {
+    "video": "squat/good/front/subject_022_squat_good_front.mp4",
+    "subject_id": "022",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_022_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.8066664115175936,
+    "nested_probability_good": 0.9539986252784729
+  },
+  {
+    "video": "squat/good/front/subject_023_squat_good_front.mp4",
+    "subject_id": "023",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_023_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.8143460117730722,
+    "nested_probability_good": 0.660335572956231
+  },
+  {
+    "video": "squat/good/front/subject_024_squat_good_front.mp4",
+    "subject_id": "024",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_024_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.5641276041666667,
+    "nested_probability_good": 0.744706928730011
+  },
+  {
+    "video": "squat/good/front/subject_026_squat_good_front.mp4",
+    "subject_id": "026",
+    "view": "front",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/front/subject_026_squat_good_front.npz",
+    "actual": 1,
+    "probability_good": 0.3455233642475244,
+    "nested_probability_good": 0.43938032606948524
+  },
+  {
+    "video": "squat/good/side/subject_002_squat_good_side.mp4",
+    "subject_id": "002",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_002_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.5027430130307098,
+    "nested_probability_good": 0.8303005695343018
+  },
+  {
+    "video": "squat/good/side/subject_004_squat_good_side.mp4",
+    "subject_id": "004",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_004_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.4945426658633588,
+    "nested_probability_good": 0.4669529579474688
+  },
+  {
+    "video": "squat/good/side/subject_006_squat_good_side.mp4",
+    "subject_id": "006",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_006_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.5784505208333334,
+    "nested_probability_good": 0.9743500351905823
+  },
+  {
+    "video": "squat/good/side/subject_009_squat_good_side.mp4",
+    "subject_id": "009",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_009_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.5766723992901921,
+    "nested_probability_good": 0.6120350912858719
+  },
+  {
+    "video": "squat/good/side/subject_010_squat_good_side.mp4",
+    "subject_id": "010",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_010_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.5052863677965652,
+    "nested_probability_good": 0.8639253377914429
+  },
+  {
+    "video": "squat/good/side/subject_012_squat_good_side.mp4",
+    "subject_id": "012",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_012_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.6191406249999998,
+    "nested_probability_good": 0.9474111795425415
+  },
+  {
+    "video": "squat/good/side/subject_014_squat_good_side.mp4",
+    "subject_id": "014",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_014_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.6025557624183516,
+    "nested_probability_good": 0.7711457014083862
+  },
+  {
+    "video": "squat/good/side/subject_015_squat_good_side.mp4",
+    "subject_id": "015",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_015_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.0725911458333333,
+    "nested_probability_good": 0.1173679456114769
+  },
+  {
+    "video": "squat/good/side/subject_016_squat_good_side.mp4",
+    "subject_id": "016",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_016_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.7068400692688582,
+    "nested_probability_good": 0.6345554862979802
+  },
+  {
+    "video": "squat/good/side/subject_017_squat_good_side.mp4",
+    "subject_id": "017",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_017_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.336628591840497,
+    "nested_probability_good": 0.04780472815036774
+  },
+  {
+    "video": "squat/good/side/subject_018_squat_good_side.mp4",
+    "subject_id": "018",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_018_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.4992880353192164,
+    "nested_probability_good": 0.5406827265252407
+  },
+  {
+    "video": "squat/good/side/subject_019_squat_good_side.mp4",
+    "subject_id": "019",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_019_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.5527343749999999,
+    "nested_probability_good": 0.9345149397850037
+  },
+  {
+    "video": "squat/good/side/subject_020_squat_good_side.mp4",
+    "subject_id": "020",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_020_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.6393489624486407,
+    "nested_probability_good": 0.3393985629081726
+  },
+  {
+    "video": "squat/good/side/subject_022_squat_good_side.mp4",
+    "subject_id": "022",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_022_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.581371846028234,
+    "nested_probability_good": 0.03850727155804634
+  },
+  {
+    "video": "squat/good/side/subject_023_squat_good_side.mp4",
+    "subject_id": "023",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_023_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.7709464878318587,
+    "nested_probability_good": 0.7215753907765358
+  },
+  {
+    "video": "squat/good/side/subject_024_squat_good_side.mp4",
+    "subject_id": "024",
+    "view": "side",
+    "label": "good",
+    "array_path": "/workspace/sigmate_preprocessed_v2/landmarks/squat/good/side/subject_024_squat_good_side.npz",
+    "actual": 1,
+    "probability_good": 0.5550130208333334,
+    "nested_probability_good": 0.587399959564209
+  }
+]

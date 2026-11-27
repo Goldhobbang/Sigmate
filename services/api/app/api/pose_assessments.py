@@ -5,7 +5,6 @@ from functools import lru_cache
 import json
 import logging
 import math
-import os
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
@@ -21,33 +20,26 @@ logger = logging.getLogger(__name__)
 Exercise = Literal["push_up", "squat"]
 RUNTIME = (
     Path(__file__).resolve().parents[4]
-    / "ai" / "sigmate-ai-demo" / "jupyter" / "repetition-analysis"
+    / "ai" / "sigmate-ai-demo" / "jupyter" / "improved-models"
 )
 MAX_BYTES = 20 * 1024 * 1024
 MAX_SECONDS = 20
+MODEL_DIR = RUNTIME / "sigmate_models_improved_v1"
 assessment_slot = asyncio.Semaphore(1)
 
 
-def squat_model_dir() -> Path:
-    default = RUNTIME / "sigmate_models_v2"
-    return Path(os.environ.get("SIGMATE_SQUAT_MODEL_DIR", str(default)))
-
-
 def model_available(exercise: Exercise) -> bool:
-    if not (RUNTIME / "pose_landmarker_lite.task").is_file():
-        return False
-    if exercise == "push_up":
-        model_dir = RUNTIME / "sigmate_pushup_side_v1"
-        return all((model_dir / name).is_file() for name in ("contract.json", "push_up_side.joblib"))
-    model_dir = squat_model_dir()
     try:
-        contract = json.loads((model_dir / "squat_contract.json").read_text(encoding="utf-8"))
+        contract = json.loads((MODEL_DIR / f"{exercise}_contract.json").read_text(encoding="utf-8"))
         weight = Path(contract["model_file"])
         return (
-            contract["schema_version"] == "sigmate-quality-v2"
-            and contract["exercise"] == "squat"
+            contract["exercise"] == exercise
+            and contract["labels"] == ["bad", "good"]
+            and contract["pose_selection"] == "lite-area-iou-v2"
+            and contract["pose_model"] == "pose_landmarker_lite.task"
+            and (RUNTIME / "pose_landmarker_lite.task").is_file()
             and weight == Path(weight.name)
-            and (model_dir / weight).is_file()
+            and (MODEL_DIR / weight).is_file()
         )
     except (OSError, ValueError, KeyError, TypeError):
         return False
@@ -55,17 +47,13 @@ def model_available(exercise: Exercise) -> bool:
 
 @lru_cache(maxsize=2)
 def load_model(exercise: Exercise):
-    # The training package uses sibling imports and also runs directly from Jupyter.
+    # This package also runs directly from Jupyter and uses sibling imports.
     runtime_path = str(RUNTIME)
     if runtime_path not in sys.path:
         sys.path.insert(0, runtime_path)
-    if exercise == "push_up":
-        from sigmate_pushup_side_runtime import SideQualityModel
+    from sigmate_quality_runtime_improved import QualityModel
 
-        return SideQualityModel()
-    from sigmate_quality_runtime_v2 import QualityModel
-
-    return QualityModel(squat_model_dir(), exercises=("squat",))
+    return QualityModel(MODEL_DIR, exercises=(exercise,))
 
 
 def assess_clip(exercise: Exercise, video_path: Path) -> dict:
@@ -76,20 +64,13 @@ def assess_clip(exercise: Exercise, video_path: Path) -> dict:
         raise AppError(503, "pose_model_unavailable", "자세 평가 모델을 불러오지 못했습니다.") from error
 
     try:
-        if exercise == "push_up":
-            result = model.analyze_video(
-                video_path, view="side", work_dir=video_path.parent, max_seconds=MAX_SECONDS
-            )
-            model_score = result.get("score_good")
-        else:
-            result = model.analyze_video(
-                video_path,
-                exercise=exercise,
-                work_dir=video_path.parent,
-                pose_model=RUNTIME / "pose_landmarker_lite.task",
-                max_seconds=MAX_SECONDS,
-            )
-            model_score = result.get("probability_good")
+        result = model.analyze_video(
+            video_path,
+            exercise=exercise,
+            work_dir=video_path.parent,
+            max_seconds=MAX_SECONDS,
+        )
+        model_score = result.get("score_good")
     except ValueError as error:
         raise AppError(
             422,
@@ -126,12 +107,9 @@ async def create_assessment(
     exercise: Exercise,
     request: Request,
     video_format: Annotated[Literal["mp4", "mov", "webm"], Query(alias="format")],
-    side_view: bool = False,
 ) -> dict:
     if not model_available(exercise):
         raise AppError(503, "pose_model_unavailable", "이 운동의 자세 평가 모델이 설치되지 않았습니다.")
-    if exercise == "push_up" and not side_view:
-        raise AppError(422, "side_view_required", "푸시업 영상을 측면에서 촬영했는지 확인해 주세요.")
     if request.headers.get("content-type", "").partition(";")[0].strip() != "application/octet-stream":
         raise AppError(415, "invalid_content_type", "영상 파일을 선택해 주세요.")
     if assessment_slot.locked():

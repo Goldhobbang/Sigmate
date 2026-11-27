@@ -80,11 +80,10 @@ class ApiClient {
   Future<PoseAssessment> assessPose({
     required String exercise,
     required String format,
-    required bool sideView,
     required List<int> video,
   }) async {
     final uri = _uri('/api/v1/pose-assessments/$exercise').replace(
-      queryParameters: {'format': format, 'side_view': sideView.toString()},
+      queryParameters: {'format': format},
     );
     final response = await _client
         .post(uri, headers: const {'Content-Type': 'application/octet-stream'}, body: video)

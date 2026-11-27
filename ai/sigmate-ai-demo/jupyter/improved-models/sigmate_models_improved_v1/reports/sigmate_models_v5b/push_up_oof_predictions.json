@@ -1,0 +1,716 @@
+[
+  {
+    "video": "push_up/bad/diagonal/subject_001_push_up_bad_diagonal.mp4",
+    "subject_id": "001",
+    "actual": 0,
+    "probability_good": 0.007940312847495079
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_002_push_up_bad_diagonal.mp4",
+    "subject_id": "002",
+    "actual": 0,
+    "probability_good": 0.2172106821089983
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_003_push_up_bad_diagonal.mp4",
+    "subject_id": "003",
+    "actual": 0,
+    "probability_good": 0.7705949544906616
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_004_push_up_bad_diagonal.mp4",
+    "subject_id": "004",
+    "actual": 0,
+    "probability_good": 0.239469513297081
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_006_push_up_bad_diagonal.mp4",
+    "subject_id": "006",
+    "actual": 0,
+    "probability_good": 0.3591356920078397
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_007_push_up_bad_diagonal.mp4",
+    "subject_id": "007",
+    "actual": 0,
+    "probability_good": 0.017564748879522085
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_008_push_up_bad_diagonal.mp4",
+    "subject_id": "008",
+    "actual": 0,
+    "probability_good": 0.8819165527820587
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_009_push_up_bad_diagonal.mp4",
+    "subject_id": "009",
+    "actual": 0,
+    "probability_good": 0.020754285156726837
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_010_push_up_bad_diagonal.mp4",
+    "subject_id": "010",
+    "actual": 0,
+    "probability_good": 0.38107926212251186
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_012_push_up_bad_diagonal.mp4",
+    "subject_id": "012",
+    "actual": 0,
+    "probability_good": 0.23916717432439327
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_014_push_up_bad_diagonal.mp4",
+    "subject_id": "014",
+    "actual": 0,
+    "probability_good": 0.11551389843225479
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_015_push_up_bad_diagonal.mp4",
+    "subject_id": "015",
+    "actual": 0,
+    "probability_good": 0.08325579948723316
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_016_push_up_bad_diagonal.mp4",
+    "subject_id": "016",
+    "actual": 0,
+    "probability_good": 0.708238959312439
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_017_push_up_bad_diagonal.mp4",
+    "subject_id": "017",
+    "actual": 0,
+    "probability_good": 0.3477989137172699
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_018_push_up_bad_diagonal.mp4",
+    "subject_id": "018",
+    "actual": 0,
+    "probability_good": 0.03851831145584583
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_019_push_up_bad_diagonal.mp4",
+    "subject_id": "019",
+    "actual": 0,
+    "probability_good": 0.20985616371035576
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_020_push_up_bad_diagonal.mp4",
+    "subject_id": "020",
+    "actual": 0,
+    "probability_good": 0.8222134709358215
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_022_push_up_bad_diagonal.mp4",
+    "subject_id": "022",
+    "actual": 0,
+    "probability_good": 0.00233876975835301
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_023_push_up_bad_diagonal.mp4",
+    "subject_id": "023",
+    "actual": 0,
+    "probability_good": 0.056319091469049454
+  },
+  {
+    "video": "push_up/bad/diagonal/subject_024_push_up_bad_diagonal.mp4",
+    "subject_id": "024",
+    "actual": 0,
+    "probability_good": 0.7848155498504639
+  },
+  {
+    "video": "push_up/bad/front/subject_001_push_up_bad_front.mp4",
+    "subject_id": "001",
+    "actual": 0,
+    "probability_good": 0.05175579898059368
+  },
+  {
+    "video": "push_up/bad/front/subject_002_push_up_bad_front.mp4",
+    "subject_id": "002",
+    "actual": 0,
+    "probability_good": 0.6481353044509888
+  },
+  {
+    "video": "push_up/bad/front/subject_003_push_up_bad_front.mp4",
+    "subject_id": "003",
+    "actual": 0,
+    "probability_good": 0.0499970861710608
+  },
+  {
+    "video": "push_up/bad/front/subject_004_push_up_bad_front.mp4",
+    "subject_id": "004",
+    "actual": 0,
+    "probability_good": 0.9741177260875702
+  },
+  {
+    "video": "push_up/bad/front/subject_006_push_up_bad_front.mp4",
+    "subject_id": "006",
+    "actual": 0,
+    "probability_good": 0.7826311588287354
+  },
+  {
+    "video": "push_up/bad/front/subject_007_push_up_bad_front.mp4",
+    "subject_id": "007",
+    "actual": 0,
+    "probability_good": 0.9470047354698181
+  },
+  {
+    "video": "push_up/bad/front/subject_008_push_up_bad_front.mp4",
+    "subject_id": "008",
+    "actual": 0,
+    "probability_good": 0.0959450975060463
+  },
+  {
+    "video": "push_up/bad/front/subject_009_push_up_bad_front.mp4",
+    "subject_id": "009",
+    "actual": 0,
+    "probability_good": 0.1931900316849351
+  },
+  {
+    "video": "push_up/bad/front/subject_010_push_up_bad_front.mp4",
+    "subject_id": "010",
+    "actual": 0,
+    "probability_good": 0.4368590712547302
+  },
+  {
+    "video": "push_up/bad/front/subject_012_push_up_bad_front.mp4",
+    "subject_id": "012",
+    "actual": 0,
+    "probability_good": 0.5204422101378441
+  },
+  {
+    "video": "push_up/bad/front/subject_014_push_up_bad_front.mp4",
+    "subject_id": "014",
+    "actual": 0,
+    "probability_good": 0.2187031339854002
+  },
+  {
+    "video": "push_up/bad/front/subject_015_push_up_bad_front.mp4",
+    "subject_id": "015",
+    "actual": 0,
+    "probability_good": 0.38447691686451435
+  },
+  {
+    "video": "push_up/bad/front/subject_016_push_up_bad_front.mp4",
+    "subject_id": "016",
+    "actual": 0,
+    "probability_good": 0.03705165721476078
+  },
+  {
+    "video": "push_up/bad/front/subject_017_push_up_bad_front.mp4",
+    "subject_id": "017",
+    "actual": 0,
+    "probability_good": 0.978538990020752
+  },
+  {
+    "video": "push_up/bad/front/subject_018_push_up_bad_front.mp4",
+    "subject_id": "018",
+    "actual": 0,
+    "probability_good": 0.029749011155217886
+  },
+  {
+    "video": "push_up/bad/front/subject_020_push_up_bad_front.mp4",
+    "subject_id": "020",
+    "actual": 0,
+    "probability_good": 0.9381188154220581
+  },
+  {
+    "video": "push_up/bad/front/subject_022_push_up_bad_front.mp4",
+    "subject_id": "022",
+    "actual": 0,
+    "probability_good": 0.2918261606246233
+  },
+  {
+    "video": "push_up/bad/front/subject_023_push_up_bad_front.mp4",
+    "subject_id": "023",
+    "actual": 0,
+    "probability_good": 0.017224580980837345
+  },
+  {
+    "video": "push_up/bad/front/subject_024_push_up_bad_front.mp4",
+    "subject_id": "024",
+    "actual": 0,
+    "probability_good": 0.07374072819948196
+  },
+  {
+    "video": "push_up/bad/side/subject_001_push_up_bad_side.mp4",
+    "subject_id": "001",
+    "actual": 0,
+    "probability_good": 0.4410639852285385
+  },
+  {
+    "video": "push_up/bad/side/subject_002_push_up_bad_side.mp4",
+    "subject_id": "002",
+    "actual": 0,
+    "probability_good": 0.028197946026921272
+  },
+  {
+    "video": "push_up/bad/side/subject_003_push_up_bad_side.mp4",
+    "subject_id": "003",
+    "actual": 0,
+    "probability_good": 0.008438050514087081
+  },
+  {
+    "video": "push_up/bad/side/subject_004_push_up_bad_side.mp4",
+    "subject_id": "004",
+    "actual": 0,
+    "probability_good": 0.9698948860168457
+  },
+  {
+    "video": "push_up/bad/side/subject_006_push_up_bad_side.mp4",
+    "subject_id": "006",
+    "actual": 0,
+    "probability_good": 0.020374408923089504
+  },
+  {
+    "video": "push_up/bad/side/subject_007_push_up_bad_side.mp4",
+    "subject_id": "007",
+    "actual": 0,
+    "probability_good": 0.4713317141868174
+  },
+  {
+    "video": "push_up/bad/side/subject_008_push_up_bad_side.mp4",
+    "subject_id": "008",
+    "actual": 0,
+    "probability_good": 0.35033050179481506
+  },
+  {
+    "video": "push_up/bad/side/subject_009_push_up_bad_side.mp4",
+    "subject_id": "009",
+    "actual": 0,
+    "probability_good": 0.21341418288648129
+  },
+  {
+    "video": "push_up/bad/side/subject_010_push_up_bad_side.mp4",
+    "subject_id": "010",
+    "actual": 0,
+    "probability_good": 0.4979659616947174
+  },
+  {
+    "video": "push_up/bad/side/subject_012_push_up_bad_side.mp4",
+    "subject_id": "012",
+    "actual": 0,
+    "probability_good": 0.3371440917253494
+  },
+  {
+    "video": "push_up/bad/side/subject_014_push_up_bad_side.mp4",
+    "subject_id": "014",
+    "actual": 0,
+    "probability_good": 0.5549789071083069
+  },
+  {
+    "video": "push_up/bad/side/subject_015_push_up_bad_side.mp4",
+    "subject_id": "015",
+    "actual": 0,
+    "probability_good": 0.41744851251132786
+  },
+  {
+    "video": "push_up/bad/side/subject_016_push_up_bad_side.mp4",
+    "subject_id": "016",
+    "actual": 0,
+    "probability_good": 0.9341631531715393
+  },
+  {
+    "video": "push_up/bad/side/subject_017_push_up_bad_side.mp4",
+    "subject_id": "017",
+    "actual": 0,
+    "probability_good": 0.8796972930431366
+  },
+  {
+    "video": "push_up/bad/side/subject_018_push_up_bad_side.mp4",
+    "subject_id": "018",
+    "actual": 0,
+    "probability_good": 0.2653266191482544
+  },
+  {
+    "video": "push_up/bad/side/subject_019_push_up_bad_side.mp4",
+    "subject_id": "019",
+    "actual": 0,
+    "probability_good": 0.1342855729162693
+  },
+  {
+    "video": "push_up/bad/side/subject_020_push_up_bad_side.mp4",
+    "subject_id": "020",
+    "actual": 0,
+    "probability_good": 0.5549789071083069
+  },
+  {
+    "video": "push_up/bad/side/subject_022_push_up_bad_side.mp4",
+    "subject_id": "022",
+    "actual": 0,
+    "probability_good": 0.34496374521404505
+  },
+  {
+    "video": "push_up/bad/side/subject_023_push_up_bad_side.mp4",
+    "subject_id": "023",
+    "actual": 0,
+    "probability_good": 0.2716497927904129
+  },
+  {
+    "video": "push_up/bad/side/subject_024_push_up_bad_side.mp4",
+    "subject_id": "024",
+    "actual": 0,
+    "probability_good": 0.31539715081453323
+  },
+  {
+    "video": "push_up/good/diagonal/subject_001_push_up_good_diagonal.mp4",
+    "subject_id": "001",
+    "actual": 1,
+    "probability_good": 0.01886893529444933
+  },
+  {
+    "video": "push_up/good/diagonal/subject_002_push_up_good_diagonal.mp4",
+    "subject_id": "002",
+    "actual": 1,
+    "probability_good": 0.9109533727169037
+  },
+  {
+    "video": "push_up/good/diagonal/subject_003_push_up_good_diagonal.mp4",
+    "subject_id": "003",
+    "actual": 1,
+    "probability_good": 0.5573208928108215
+  },
+  {
+    "video": "push_up/good/diagonal/subject_004_push_up_good_diagonal.mp4",
+    "subject_id": "004",
+    "actual": 1,
+    "probability_good": 0.08705409057438374
+  },
+  {
+    "video": "push_up/good/diagonal/subject_006_push_up_good_diagonal.mp4",
+    "subject_id": "006",
+    "actual": 1,
+    "probability_good": 0.9429408311843872
+  },
+  {
+    "video": "push_up/good/diagonal/subject_007_push_up_good_diagonal.mp4",
+    "subject_id": "007",
+    "actual": 1,
+    "probability_good": 0.9653870165348053
+  },
+  {
+    "video": "push_up/good/diagonal/subject_008_push_up_good_diagonal.mp4",
+    "subject_id": "008",
+    "actual": 1,
+    "probability_good": 0.5514723062515259
+  },
+  {
+    "video": "push_up/good/diagonal/subject_009_push_up_good_diagonal.mp4",
+    "subject_id": "009",
+    "actual": 1,
+    "probability_good": 0.5706592723727226
+  },
+  {
+    "video": "push_up/good/diagonal/subject_010_push_up_good_diagonal.mp4",
+    "subject_id": "010",
+    "actual": 1,
+    "probability_good": 0.9762833714485168
+  },
+  {
+    "video": "push_up/good/diagonal/subject_012_push_up_good_diagonal.mp4",
+    "subject_id": "012",
+    "actual": 1,
+    "probability_good": 0.02035601995885372
+  },
+  {
+    "video": "push_up/good/diagonal/subject_014_push_up_good_diagonal.mp4",
+    "subject_id": "014",
+    "actual": 1,
+    "probability_good": 0.9159114360809326
+  },
+  {
+    "video": "push_up/good/diagonal/subject_015_push_up_good_diagonal.mp4",
+    "subject_id": "015",
+    "actual": 1,
+    "probability_good": 0.9747113287448883
+  },
+  {
+    "video": "push_up/good/diagonal/subject_016_push_up_good_diagonal.mp4",
+    "subject_id": "016",
+    "actual": 1,
+    "probability_good": 0.9585643410682678
+  },
+  {
+    "video": "push_up/good/diagonal/subject_017_push_up_good_diagonal.mp4",
+    "subject_id": "017",
+    "actual": 1,
+    "probability_good": 0.9825505018234253
+  },
+  {
+    "video": "push_up/good/diagonal/subject_018_push_up_good_diagonal.mp4",
+    "subject_id": "018",
+    "actual": 1,
+    "probability_good": 0.12818173971027136
+  },
+  {
+    "video": "push_up/good/diagonal/subject_019_push_up_good_diagonal.mp4",
+    "subject_id": "019",
+    "actual": 1,
+    "probability_good": 0.041606903076171875
+  },
+  {
+    "video": "push_up/good/diagonal/subject_020_push_up_good_diagonal.mp4",
+    "subject_id": "020",
+    "actual": 1,
+    "probability_good": 0.9773231744766235
+  },
+  {
+    "video": "push_up/good/diagonal/subject_022_push_up_good_diagonal.mp4",
+    "subject_id": "022",
+    "actual": 1,
+    "probability_good": 0.009603742510080338
+  },
+  {
+    "video": "push_up/good/diagonal/subject_023_push_up_good_diagonal.mp4",
+    "subject_id": "023",
+    "actual": 1,
+    "probability_good": 0.35900316573679447
+  },
+  {
+    "video": "push_up/good/diagonal/subject_024_push_up_good_diagonal.mp4",
+    "subject_id": "024",
+    "actual": 1,
+    "probability_good": 0.9715397953987122
+  },
+  {
+    "video": "push_up/good/front/subject_001_push_up_good_front.mp4",
+    "subject_id": "001",
+    "actual": 1,
+    "probability_good": 0.019642572849988937
+  },
+  {
+    "video": "push_up/good/front/subject_002_push_up_good_front.mp4",
+    "subject_id": "002",
+    "actual": 1,
+    "probability_good": 0.2422767160460353
+  },
+  {
+    "video": "push_up/good/front/subject_003_push_up_good_front.mp4",
+    "subject_id": "003",
+    "actual": 1,
+    "probability_good": 0.4851847365498543
+  },
+  {
+    "video": "push_up/good/front/subject_004_push_up_good_front.mp4",
+    "subject_id": "004",
+    "actual": 1,
+    "probability_good": 0.9763340950012207
+  },
+  {
+    "video": "push_up/good/front/subject_006_push_up_good_front.mp4",
+    "subject_id": "006",
+    "actual": 1,
+    "probability_good": 0.3779376745223999
+  },
+  {
+    "video": "push_up/good/front/subject_007_push_up_good_front.mp4",
+    "subject_id": "007",
+    "actual": 1,
+    "probability_good": 0.9182249307632446
+  },
+  {
+    "video": "push_up/good/front/subject_008_push_up_good_front.mp4",
+    "subject_id": "008",
+    "actual": 1,
+    "probability_good": 0.01964196329936385
+  },
+  {
+    "video": "push_up/good/front/subject_009_push_up_good_front.mp4",
+    "subject_id": "009",
+    "actual": 1,
+    "probability_good": 0.9553123414516449
+  },
+  {
+    "video": "push_up/good/front/subject_010_push_up_good_front.mp4",
+    "subject_id": "010",
+    "actual": 1,
+    "probability_good": 0.9548326134681702
+  },
+  {
+    "video": "push_up/good/front/subject_012_push_up_good_front.mp4",
+    "subject_id": "012",
+    "actual": 1,
+    "probability_good": 0.8539770245552063
+  },
+  {
+    "video": "push_up/good/front/subject_014_push_up_good_front.mp4",
+    "subject_id": "014",
+    "actual": 1,
+    "probability_good": 0.4130554087460041
+  },
+  {
+    "video": "push_up/good/front/subject_015_push_up_good_front.mp4",
+    "subject_id": "015",
+    "actual": 1,
+    "probability_good": 0.04707320872694254
+  },
+  {
+    "video": "push_up/good/front/subject_016_push_up_good_front.mp4",
+    "subject_id": "016",
+    "actual": 1,
+    "probability_good": 0.4999132873490453
+  },
+  {
+    "video": "push_up/good/front/subject_017_push_up_good_front.mp4",
+    "subject_id": "017",
+    "actual": 1,
+    "probability_good": 0.9592455625534058
+  },
+  {
+    "video": "push_up/good/front/subject_018_push_up_good_front.mp4",
+    "subject_id": "018",
+    "actual": 1,
+    "probability_good": 0.06581474281847477
+  },
+  {
+    "video": "push_up/good/front/subject_019_push_up_good_front.mp4",
+    "subject_id": "019",
+    "actual": 1,
+    "probability_good": 0.017354081850498915
+  },
+  {
+    "video": "push_up/good/front/subject_020_push_up_good_front.mp4",
+    "subject_id": "020",
+    "actual": 1,
+    "probability_good": 0.9222205281257629
+  },
+  {
+    "video": "push_up/good/front/subject_022_push_up_good_front.mp4",
+    "subject_id": "022",
+    "actual": 1,
+    "probability_good": 0.5422470420598984
+  },
+  {
+    "video": "push_up/good/front/subject_023_push_up_good_front.mp4",
+    "subject_id": "023",
+    "actual": 1,
+    "probability_good": 0.017224580980837345
+  },
+  {
+    "video": "push_up/good/front/subject_024_push_up_good_front.mp4",
+    "subject_id": "024",
+    "actual": 1,
+    "probability_good": 0.6760404855012894
+  },
+  {
+    "video": "push_up/good/side/subject_001_push_up_good_side.mp4",
+    "subject_id": "001",
+    "actual": 1,
+    "probability_good": 0.240477679297328
+  },
+  {
+    "video": "push_up/good/side/subject_002_push_up_good_side.mp4",
+    "subject_id": "002",
+    "actual": 1,
+    "probability_good": 0.7047448754310608
+  },
+  {
+    "video": "push_up/good/side/subject_003_push_up_good_side.mp4",
+    "subject_id": "003",
+    "actual": 1,
+    "probability_good": 0.06586091523058712
+  },
+  {
+    "video": "push_up/good/side/subject_004_push_up_good_side.mp4",
+    "subject_id": "004",
+    "actual": 1,
+    "probability_good": 0.9367325901985168
+  },
+  {
+    "video": "push_up/good/side/subject_006_push_up_good_side.mp4",
+    "subject_id": "006",
+    "actual": 1,
+    "probability_good": 0.847221851348877
+  },
+  {
+    "video": "push_up/good/side/subject_007_push_up_good_side.mp4",
+    "subject_id": "007",
+    "actual": 1,
+    "probability_good": 0.15794482547789812
+  },
+  {
+    "video": "push_up/good/side/subject_008_push_up_good_side.mp4",
+    "subject_id": "008",
+    "actual": 1,
+    "probability_good": 0.8465821444988251
+  },
+  {
+    "video": "push_up/good/side/subject_009_push_up_good_side.mp4",
+    "subject_id": "009",
+    "actual": 1,
+    "probability_good": 0.5262496545910835
+  },
+  {
+    "video": "push_up/good/side/subject_010_push_up_good_side.mp4",
+    "subject_id": "010",
+    "actual": 1,
+    "probability_good": 0.9472497403621674
+  },
+  {
+    "video": "push_up/good/side/subject_012_push_up_good_side.mp4",
+    "subject_id": "012",
+    "actual": 1,
+    "probability_good": 0.014811523724347353
+  },
+  {
+    "video": "push_up/good/side/subject_014_push_up_good_side.mp4",
+    "subject_id": "014",
+    "actual": 1,
+    "probability_good": 0.12711420096457005
+  },
+  {
+    "video": "push_up/good/side/subject_015_push_up_good_side.mp4",
+    "subject_id": "015",
+    "actual": 1,
+    "probability_good": 0.9795965552330017
+  },
+  {
+    "video": "push_up/good/side/subject_016_push_up_good_side.mp4",
+    "subject_id": "016",
+    "actual": 1,
+    "probability_good": 0.9738296866416931
+  },
+  {
+    "video": "push_up/good/side/subject_017_push_up_good_side.mp4",
+    "subject_id": "017",
+    "actual": 1,
+    "probability_good": 0.06061553210020065
+  },
+  {
+    "video": "push_up/good/side/subject_018_push_up_good_side.mp4",
+    "subject_id": "018",
+    "actual": 1,
+    "probability_good": 0.7638507187366486
+  },
+  {
+    "video": "push_up/good/side/subject_019_push_up_good_side.mp4",
+    "subject_id": "019",
+    "actual": 1,
+    "probability_good": 0.1342855729162693
+  },
+  {
+    "video": "push_up/good/side/subject_020_push_up_good_side.mp4",
+    "subject_id": "020",
+    "actual": 1,
+    "probability_good": 0.9554917216300964
+  },
+  {
+    "video": "push_up/good/side/subject_022_push_up_good_side.mp4",
+    "subject_id": "022",
+    "actual": 1,
+    "probability_good": 0.5154307745397091
+  },
+  {
+    "video": "push_up/good/side/subject_023_push_up_good_side.mp4",
+    "subject_id": "023",
+    "actual": 1,
+    "probability_good": 0.49999100528657436
+  },
+  {
+    "video": "push_up/good/side/subject_024_push_up_good_side.mp4",
+    "subject_id": "024",
+    "actual": 1,
+    "probability_good": 0.8010311424732208
+  }
+]

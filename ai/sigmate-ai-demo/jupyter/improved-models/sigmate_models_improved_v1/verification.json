@@ -1,0 +1,316 @@
+{
+  "cold_process_model_reload": true,
+  "reference_prediction_parity_count": 37,
+  "reference_prediction_parity": true,
+  "missing_pose_abstention": true,
+  "default_pipeline_predictions": [
+    {
+      "exercise": "push_up",
+      "video": "push_up/bad/diagonal/subject_005_push_up_bad_diagonal.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "needs_correction"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/bad/diagonal/subject_011_push_up_bad_diagonal.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "unable_to_assess"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/bad/diagonal/subject_013_push_up_bad_diagonal.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/bad/diagonal/subject_021_push_up_bad_diagonal.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/bad/front/subject_011_push_up_bad_front.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "unable_to_assess"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/bad/side/subject_005_push_up_bad_side.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "needs_correction"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/bad/side/subject_011_push_up_bad_side.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "unable_to_assess"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/bad/side/subject_013_push_up_bad_side.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/bad/side/subject_021_push_up_bad_side.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/good/diagonal/subject_005_push_up_good_diagonal.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "unable_to_assess"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/good/diagonal/subject_013_push_up_good_diagonal.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/good/side/subject_005_push_up_good_side.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/good/side/subject_013_push_up_good_side.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "push_up",
+      "video": "push_up/good/side/subject_021_push_up_good_side.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/diagonal/subject_005_squat_bad_diagonal.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/diagonal/subject_011_squat_bad_diagonal.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/diagonal/subject_013_squat_bad_diagonal.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "needs_correction"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/diagonal/subject_021_squat_bad_diagonal.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "needs_correction"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/front/subject_011_squat_bad_front.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "needs_correction"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/front/subject_013_squat_bad_front.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "bad",
+      "updated_status": "unable_to_assess"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/front/subject_021_squat_bad_front.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/side/subject_005_squat_bad_side.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "needs_correction"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/side/subject_011_squat_bad_side.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "unable_to_assess"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/side/subject_013_squat_bad_side.mp4",
+      "actual": 0,
+      "legacy_label": "good",
+      "updated_label": "bad",
+      "updated_status": "unable_to_assess"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/bad/side/subject_021_squat_bad_side.mp4",
+      "actual": 0,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "needs_correction"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/diagonal/subject_005_squat_good_diagonal.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/diagonal/subject_011_squat_good_diagonal.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/diagonal/subject_013_squat_good_diagonal.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/diagonal/subject_021_squat_good_diagonal.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/front/subject_005_squat_good_front.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/front/subject_011_squat_good_front.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/front/subject_013_squat_good_front.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/front/subject_021_squat_good_front.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/side/subject_005_squat_good_side.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/side/subject_011_squat_good_side.mp4",
+      "actual": 1,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "needs_correction"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/side/subject_013_squat_good_side.mp4",
+      "actual": 1,
+      "legacy_label": "good",
+      "updated_label": "good",
+      "updated_status": "correct"
+    },
+    {
+      "exercise": "squat",
+      "video": "squat/good/side/subject_021_squat_good_side.mp4",
+      "actual": 1,
+      "legacy_label": "bad",
+      "updated_label": "bad",
+      "updated_status": "needs_correction"
+    }
+  ],
+  "push_up_default_pipeline": {
+    "count": 14,
+    "legacy_correct": 8,
+    "updated_correct": 8,
+    "updated_unavailable": 0
+  },
+  "squat_default_pipeline": {
+    "count": 23,
+    "legacy_correct": 17,
+    "updated_correct": 18,
+    "updated_unavailable": 0
+  }
+}

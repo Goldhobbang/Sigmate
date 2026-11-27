@@ -1,0 +1,56 @@
+{
+  "epoch": 40,
+  "comparisons": {
+    "20": {
+      "count": 119,
+      "accuracy": 0.6134453781512605,
+      "macro_f1": 0.6101139601139601,
+      "balanced_accuracy": 0.6142655367231639,
+      "confusion_matrix": [
+        [
+          42,
+          17
+        ],
+        [
+          29,
+          31
+        ]
+      ],
+      "bad_to_good_rate": 0.288135593220339
+    },
+    "40": {
+      "count": 119,
+      "accuracy": 0.6386554621848739,
+      "macro_f1": 0.6370149677236292,
+      "balanced_accuracy": 0.6392655367231639,
+      "confusion_matrix": [
+        [
+          42,
+          17
+        ],
+        [
+          26,
+          34
+        ]
+      ],
+      "bad_to_good_rate": 0.288135593220339
+    },
+    "60": {
+      "count": 119,
+      "accuracy": 0.5966386554621849,
+      "macro_f1": 0.5966101694915253,
+      "balanced_accuracy": 0.5967514124293786,
+      "confusion_matrix": [
+        [
+          36,
+          23
+        ],
+        [
+          25,
+          35
+        ]
+      ],
+      "bad_to_good_rate": 0.3898305084745763
+    }
+  }
+}

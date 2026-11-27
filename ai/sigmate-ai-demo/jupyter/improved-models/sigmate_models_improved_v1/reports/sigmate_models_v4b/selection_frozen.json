@@ -1,0 +1,51 @@
+{
+  "development_clips": 119,
+  "selected": {
+    "config": {
+      "name": "full_rbf_1",
+      "kind": "rbf",
+      "subset": "full",
+      "setting": 1
+    },
+    "metrics": {
+      "count": 119,
+      "accuracy": 0.6722689075630253,
+      "macro_f1": 0.6699381267335183,
+      "balanced_accuracy": 0.6716101694915254,
+      "confusion_matrix": [
+        [
+          35,
+          24
+        ],
+        [
+          15,
+          45
+        ]
+      ],
+      "bad_to_good_rate": 0.4067796610169492
+    }
+  },
+  "nested_cv": {
+    "count": 119,
+    "accuracy": 0.6218487394957983,
+    "macro_f1": 0.6214209968186639,
+    "balanced_accuracy": 0.6221751412429379,
+    "confusion_matrix": [
+      [
+        39,
+        20
+      ],
+      [
+        25,
+        35
+      ]
+    ],
+    "bad_to_good_rate": 0.3389830508474576
+  },
+  "nested_choices": [
+    "legacy_rbf",
+    "phase_rbf_10",
+    "phase_rbf_1"
+  ],
+  "development_rejections": 1
+}

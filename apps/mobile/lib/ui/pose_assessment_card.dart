@@ -25,12 +25,9 @@ class _PoseAssessmentCardState extends State<PoseAssessmentCard> {
   static const _maxBytes = 20 * 1024 * 1024;
 
   late final Future<bool?> _availability;
-  bool _sideView = false;
   bool _busy = false;
   String? _error;
   PoseAssessment? _result;
-
-  bool get _needsSideView => widget.exercise == 'push_up';
 
   @override
   void initState() {
@@ -68,7 +65,6 @@ class _PoseAssessmentCardState extends State<PoseAssessmentCard> {
       final result = await api.assessPose(
         exercise: widget.exercise,
         format: format,
-        sideView: _sideView,
         video: await file.readAsBytes(),
       );
       if (mounted) setState(() => _result = result);
@@ -95,15 +91,6 @@ class _PoseAssessmentCardState extends State<PoseAssessmentCard> {
           const SizedBox(height: 8),
           const Text('전신이 보이는 3~20초 운동 영상을 선택하세요. 영상은 분석 서버로 전송되며 처리 후 삭제됩니다.'),
           const Text('MP4 · MOV · WebM / 20 MB 이하 / 15 FPS 이상'),
-          if (_needsSideView)
-            CheckboxListTile(
-              contentPadding: EdgeInsets.zero,
-              title: const Text('푸시업을 측면에서 촬영했어요'),
-              value: _sideView,
-              onChanged: _busy
-                  ? null
-                  : (value) => setState(() => _sideView = value ?? false),
-            ),
           const SizedBox(height: 8),
           FutureBuilder<bool?>(
             future: _availability,
@@ -112,9 +99,7 @@ class _PoseAssessmentCardState extends State<PoseAssessmentCard> {
                 return const Text('서버에 이 운동의 자세 평가 모델이 아직 설치되지 않았습니다.');
               }
               final disabled =
-                  snapshot.connectionState != ConnectionState.done ||
-                  _busy ||
-                  (_needsSideView && !_sideView);
+                  snapshot.connectionState != ConnectionState.done || _busy;
               return OutlinedButton.icon(
                 onPressed: disabled ? null : _assess,
                 icon: const Icon(Icons.video_file_outlined),

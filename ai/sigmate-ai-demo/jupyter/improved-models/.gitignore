@@ -1,0 +1,7 @@
+!pose_landmarker_lite.task
+**/uploads/
+**/inference/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+!sigmate_models_improved_v1/reports/*_training.log

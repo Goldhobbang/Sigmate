@@ -1,0 +1,59 @@
+{
+  "configs": [
+    {
+      "name": "phase_rbf_1",
+      "kind": "rbf",
+      "subset": "phase",
+      "setting": 1
+    },
+    {
+      "name": "phase_rbf_10",
+      "kind": "rbf",
+      "subset": "phase",
+      "setting": 10
+    },
+    {
+      "name": "full_rbf_1",
+      "kind": "rbf",
+      "subset": "full",
+      "setting": 1
+    },
+    {
+      "name": "phase_linear",
+      "kind": "linear",
+      "subset": "phase",
+      "setting": 0.1
+    },
+    {
+      "name": "full_logistic",
+      "kind": "logistic",
+      "subset": "full",
+      "setting": 0.1
+    },
+    {
+      "name": "phase_forest",
+      "kind": "forest",
+      "subset": "phase",
+      "setting": 8
+    },
+    {
+      "name": "full_forest",
+      "kind": "forest",
+      "subset": "full",
+      "setting": 12
+    },
+    {
+      "name": "phase_boost",
+      "kind": "boost",
+      "subset": "phase",
+      "setting": 3
+    }
+  ],
+  "threshold": 0.5,
+  "selection": "pooled participant grouped CV macro F1",
+  "nested_validation": "3 outer original development folds; 3 inner participant folds",
+  "test_cohort_reused": true,
+  "labels": "original clip labels",
+  "no_identity_or_view_features": true,
+  "minimum_motion_filter_removed_for_new_features": true
+}

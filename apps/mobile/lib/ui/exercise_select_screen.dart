@@ -17,13 +17,13 @@ class ExerciseSelectScreen extends StatelessWidget {
             const SizedBox(height: 16),
             _ExerciseCard(
               title: '푸시업',
-              subtitle: '1차 대상 · 횟수는 직접 입력',
+              subtitle: '횟수는 직접 입력',
               onPressed: () => _open(context, 'push_up'),
             ),
             const SizedBox(height: 12),
             _ExerciseCard(
               title: '스쿼트',
-              subtitle: '확장 대상 · 횟수는 직접 입력',
+              subtitle: '횟수는 직접 입력',
               onPressed: () => _open(context, 'squat'),
             ),
           ],

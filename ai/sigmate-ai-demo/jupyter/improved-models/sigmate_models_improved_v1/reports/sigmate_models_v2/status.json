@@ -1,0 +1,15 @@
+{
+  "finished": true,
+  "models": [
+    "push_up",
+    "squat"
+  ],
+  "source_hashes": {
+    "train": "56bfa57c1232b79d9164e3e6f600fc4ee2a6c06c2224224b582438dd0e20bb72",
+    "validation": "30955cd678f9ed1fef5698ebe4747b81470fa915850dcc73837d11de219a9363",
+    "test": "96991fff9e3b1d411bbd312537a1e992c3739a9ed2552dab211a97d0a24f7b9f"
+  },
+  "manual_review_completed": false,
+  "trained_from_original_labels": true,
+  "portable_reload_verified": true
+}

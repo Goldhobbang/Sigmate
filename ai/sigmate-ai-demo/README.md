@@ -19,3 +19,5 @@ python webcam_demo.py --exercise push_up --camera 0
 ## 주피터 반복 분석 실험
 
 영상 업로드로 실행하는 푸시업 측면 모델과 반복 측정 도구는 [주피터 반복 분석 안내](jupyter/repetition-analysis/README.ko.md)에 있습니다. 기존 측면 모델을 기본 판정으로 유지하고, 성능 향상을 확인하지 못한 반복 분류기는 실험으로 기록했습니다. 기존 운동 단계 TCN·웹캠 데모와 별도로 실행합니다.
+
+스쿼트 개선 모델과 이전 통합 모델을 포함한 [전체 보관 모델·노트북 목록](jupyter/README.md)도 확인할 수 있습니다.
