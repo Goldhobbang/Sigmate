@@ -1,0 +1,64 @@
+{
+  "push_up": {
+    "development_clips": 103,
+    "selected_config": {
+      "name": "mixed_depth8",
+      "variant": "mixed",
+      "depth": 8
+    },
+    "oof": {
+      "count": 103,
+      "accuracy": 0.6893203883495146,
+      "macro_f1": 0.6869300911854104,
+      "balanced_accuracy": 0.6866969009826153,
+      "confusion_matrix": [
+        [
+          40,
+          14
+        ],
+        [
+          18,
+          31
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "bad_to_good_rate": 0.25925925925925924
+    },
+    "threshold": 0.5,
+    "portable_export_verified": true
+  },
+  "squat": {
+    "development_clips": 112,
+    "selected_config": {
+      "name": "mixed_depth8",
+      "variant": "mixed",
+      "depth": 8
+    },
+    "oof": {
+      "count": 112,
+      "accuracy": 0.6517857142857143,
+      "macro_f1": 0.6483941077034533,
+      "balanced_accuracy": 0.6517857142857143,
+      "confusion_matrix": [
+        [
+          31,
+          25
+        ],
+        [
+          14,
+          42
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "bad_to_good_rate": 0.44642857142857145
+    },
+    "threshold": 0.5,
+    "portable_export_verified": true
+  }
+}

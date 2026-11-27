@@ -1,0 +1,279 @@
+{
+  "selected": {
+    "config": {
+      "name": "full_rbf_1",
+      "kind": "rbf",
+      "subset": "full",
+      "setting": 1
+    },
+    "metrics": {
+      "count": 119,
+      "accuracy": 0.6722689075630253,
+      "macro_f1": 0.6699381267335183,
+      "balanced_accuracy": 0.6716101694915254,
+      "confusion_matrix": [
+        [
+          35,
+          24
+        ],
+        [
+          15,
+          45
+        ]
+      ],
+      "bad_to_good_rate": 0.4067796610169492
+    }
+  },
+  "comparisons": [
+    {
+      "config": {
+        "name": "phase_rbf_1",
+        "kind": "rbf",
+        "subset": "phase",
+        "setting": 1
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.6470588235294118,
+        "macro_f1": 0.6464346349745331,
+        "balanced_accuracy": 0.6467514124293785,
+        "confusion_matrix": [
+          [
+            36,
+            23
+          ],
+          [
+            19,
+            41
+          ]
+        ],
+        "bad_to_good_rate": 0.3898305084745763
+      }
+    },
+    {
+      "config": {
+        "name": "phase_rbf_10",
+        "kind": "rbf",
+        "subset": "phase",
+        "setting": 10
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.6218487394957983,
+        "macro_f1": 0.6214209968186639,
+        "balanced_accuracy": 0.6216101694915255,
+        "confusion_matrix": [
+          [
+            35,
+            24
+          ],
+          [
+            21,
+            39
+          ]
+        ],
+        "bad_to_good_rate": 0.4067796610169492
+      }
+    },
+    {
+      "config": {
+        "name": "full_rbf_1",
+        "kind": "rbf",
+        "subset": "full",
+        "setting": 1
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.6722689075630253,
+        "macro_f1": 0.6699381267335183,
+        "balanced_accuracy": 0.6716101694915254,
+        "confusion_matrix": [
+          [
+            35,
+            24
+          ],
+          [
+            15,
+            45
+          ]
+        ],
+        "bad_to_good_rate": 0.4067796610169492
+      }
+    },
+    {
+      "config": {
+        "name": "phase_linear",
+        "kind": "linear",
+        "subset": "phase",
+        "setting": 0.1
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.5798319327731093,
+        "macro_f1": 0.5798022598870056,
+        "balanced_accuracy": 0.5799435028248587,
+        "confusion_matrix": [
+          [
+            35,
+            24
+          ],
+          [
+            26,
+            34
+          ]
+        ],
+        "bad_to_good_rate": 0.4067796610169492
+      }
+    },
+    {
+      "config": {
+        "name": "full_logistic",
+        "kind": "logistic",
+        "subset": "full",
+        "setting": 0.1
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.6554621848739496,
+        "macro_f1": 0.6545840707964602,
+        "balanced_accuracy": 0.6559322033898305,
+        "confusion_matrix": [
+          [
+            42,
+            17
+          ],
+          [
+            24,
+            36
+          ]
+        ],
+        "bad_to_good_rate": 0.288135593220339
+      }
+    },
+    {
+      "config": {
+        "name": "phase_forest",
+        "kind": "forest",
+        "subset": "phase",
+        "setting": 8
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.6050420168067226,
+        "macro_f1": 0.6040353982300886,
+        "balanced_accuracy": 0.6046610169491525,
+        "confusion_matrix": [
+          [
+            33,
+            26
+          ],
+          [
+            21,
+            39
+          ]
+        ],
+        "bad_to_good_rate": 0.4406779661016949
+      }
+    },
+    {
+      "config": {
+        "name": "full_forest",
+        "kind": "forest",
+        "subset": "full",
+        "setting": 12
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.6218487394957983,
+        "macro_f1": 0.6208849557522125,
+        "balanced_accuracy": 0.6214689265536724,
+        "confusion_matrix": [
+          [
+            34,
+            25
+          ],
+          [
+            20,
+            40
+          ]
+        ],
+        "bad_to_good_rate": 0.423728813559322
+      }
+    },
+    {
+      "config": {
+        "name": "phase_boost",
+        "kind": "boost",
+        "subset": "phase",
+        "setting": 3
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.5966386554621849,
+        "macro_f1": 0.5931623931623932,
+        "balanced_accuracy": 0.5959039548022599,
+        "confusion_matrix": [
+          [
+            30,
+            29
+          ],
+          [
+            19,
+            41
+          ]
+        ],
+        "bad_to_good_rate": 0.4915254237288136
+      }
+    },
+    {
+      "config": {
+        "name": "legacy_forest",
+        "kind": "forest",
+        "subset": "legacy",
+        "setting": 8
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.6638655462184874,
+        "macro_f1": 0.6632710809281268,
+        "balanced_accuracy": 0.6635593220338982,
+        "confusion_matrix": [
+          [
+            37,
+            22
+          ],
+          [
+            18,
+            42
+          ]
+        ],
+        "bad_to_good_rate": 0.3728813559322034
+      }
+    },
+    {
+      "config": {
+        "name": "legacy_rbf",
+        "kind": "rbf",
+        "subset": "legacy",
+        "setting": 1
+      },
+      "metrics": {
+        "count": 119,
+        "accuracy": 0.6554621848739496,
+        "macro_f1": 0.6554621848739496,
+        "balanced_accuracy": 0.6555084745762711,
+        "confusion_matrix": [
+          [
+            39,
+            20
+          ],
+          [
+            21,
+            39
+          ]
+        ],
+        "bad_to_good_rate": 0.3389830508474576
+      }
+    }
+  ]
+}

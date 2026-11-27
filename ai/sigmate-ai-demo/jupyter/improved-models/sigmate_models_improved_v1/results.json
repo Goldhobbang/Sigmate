@@ -1,0 +1,106 @@
+{
+  "push_up": {
+    "selected_version": "v2",
+    "previous_accuracy": 0.5714285714285714,
+    "test_common": {
+      "count": 14,
+      "accuracy": 0.5714285714285714,
+      "macro_f1": 0.5714285714285714,
+      "balanced_accuracy": 0.6222222222222222,
+      "confusion_matrix": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "bad_to_good_rate": 0.5555555555555556
+    },
+    "oof": {
+      "count": 103,
+      "accuracy": 0.6893203883495146,
+      "macro_f1": 0.6869300911854104,
+      "balanced_accuracy": 0.6866969009826153,
+      "confusion_matrix": [
+        [
+          40,
+          14
+        ],
+        [
+          18,
+          31
+        ]
+      ],
+      "label_order": [
+        "bad",
+        "good"
+      ],
+      "bad_to_good_rate": 0.25925925925925924
+    },
+    "nested_cv": null,
+    "test_cohort_reused": true
+  },
+  "squat": {
+    "selected_version": "v3b",
+    "previous_accuracy": 0.7391304347826086,
+    "test_common": {
+      "count": 23,
+      "accuracy": 0.782608695652174,
+      "macro_f1": 0.780952380952381,
+      "balanced_accuracy": 0.7803030303030303,
+      "confusion_matrix": [
+        [
+          8,
+          3
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "bad_to_good_rate": 0.2727272727272727
+    },
+    "oof": {
+      "count": 112,
+      "accuracy": 0.6875,
+      "macro_f1": 0.6872756282409254,
+      "balanced_accuracy": 0.6875,
+      "confusion_matrix": [
+        [
+          37,
+          19
+        ],
+        [
+          16,
+          40
+        ]
+      ],
+      "bad_to_good_rate": 0.3392857142857143
+    },
+    "nested_cv": {
+      "count": 112,
+      "accuracy": 0.6160714285714286,
+      "macro_f1": 0.6090591768812403,
+      "balanced_accuracy": 0.6160714285714286,
+      "confusion_matrix": [
+        [
+          27,
+          29
+        ],
+        [
+          14,
+          42
+        ]
+      ],
+      "bad_to_good_rate": 0.5178571428571429
+    },
+    "test_cohort_reused": true
+  }
+}

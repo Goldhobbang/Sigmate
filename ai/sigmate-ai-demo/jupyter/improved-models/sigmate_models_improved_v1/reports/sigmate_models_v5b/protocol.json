@@ -1,0 +1,19 @@
+{
+  "model": "Small dilated TCN clip-level multiple-instance pooling",
+  "seeds": [
+    17,
+    29
+  ],
+  "epochs": [
+    20,
+    40,
+    60
+  ],
+  "selection": "development participant grouped macro F1",
+  "pose": "full-exercise-actor-v4",
+  "weak_clip_labels": true,
+  "whole_clip_loss": true,
+  "test_cohort_reused": true,
+  "augmentation": "small feature noise and temporal shift; no labels inferred per frame",
+  "no_nested_cv_claim": true
+}

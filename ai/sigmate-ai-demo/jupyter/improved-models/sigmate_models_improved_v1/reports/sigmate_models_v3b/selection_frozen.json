@@ -1,0 +1,102 @@
+{
+  "push_up": {
+    "development_clips": 103,
+    "selected": {
+      "config": {
+        "name": "phase_rbf_10",
+        "kind": "rbf",
+        "subset": "phase",
+        "setting": 10
+      },
+      "metrics": {
+        "count": 103,
+        "accuracy": 0.6796116504854369,
+        "macro_f1": 0.6785207604275041,
+        "balanced_accuracy": 0.6783824640967497,
+        "confusion_matrix": [
+          [
+            38,
+            16
+          ],
+          [
+            17,
+            32
+          ]
+        ],
+        "bad_to_good_rate": 0.2962962962962963
+      }
+    },
+    "nested_cv": {
+      "count": 103,
+      "accuracy": 0.6893203883495146,
+      "macro_f1": 0.6878787878787879,
+      "balanced_accuracy": 0.687641723356009,
+      "confusion_matrix": [
+        [
+          39,
+          15
+        ],
+        [
+          17,
+          32
+        ]
+      ],
+      "bad_to_good_rate": 0.2777777777777778
+    },
+    "nested_choices": [
+      "full_logistic",
+      "full_forest",
+      "full_forest"
+    ]
+  },
+  "squat": {
+    "development_clips": 112,
+    "selected": {
+      "config": {
+        "name": "full_forest",
+        "kind": "forest",
+        "subset": "full",
+        "setting": 12
+      },
+      "metrics": {
+        "count": 112,
+        "accuracy": 0.6875,
+        "macro_f1": 0.6872756282409254,
+        "balanced_accuracy": 0.6875,
+        "confusion_matrix": [
+          [
+            37,
+            19
+          ],
+          [
+            16,
+            40
+          ]
+        ],
+        "bad_to_good_rate": 0.3392857142857143
+      }
+    },
+    "nested_cv": {
+      "count": 112,
+      "accuracy": 0.6160714285714286,
+      "macro_f1": 0.6090591768812403,
+      "balanced_accuracy": 0.6160714285714286,
+      "confusion_matrix": [
+        [
+          27,
+          29
+        ],
+        [
+          14,
+          42
+        ]
+      ],
+      "bad_to_good_rate": 0.5178571428571429
+    },
+    "nested_choices": [
+      "phase_boost",
+      "full_logistic",
+      "full_logistic"
+    ]
+  }
+}

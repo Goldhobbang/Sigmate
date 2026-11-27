@@ -1,0 +1,15 @@
+FEATURES push_up
+CV push_up geometry_depth4 0.6597
+CV push_up geometry_depth8 0.6717
+CV push_up mixed_depth4 0.6674
+CV push_up mixed_depth8 0.6869
+MODEL_EXPORTED push_up
+FEATURES squat
+CV squat geometry_depth4 0.6026
+CV squat geometry_depth8 0.606
+CV squat mixed_depth4 0.619
+CV squat mixed_depth8 0.6484
+MODEL_EXPORTED squat
+FINAL_TEST push_up {"count": 14, "accuracy": 0.5714285714285714, "macro_f1": 0.5714285714285714, "balanced_accuracy": 0.6222222222222222, "confusion_matrix": [[4, 5], [1, 4]], "label_order": ["bad", "good"], "bad_to_good_rate": 0.5555555555555556}
+FINAL_TEST squat {"count": 23, "accuracy": 0.7391304347826086, "macro_f1": 0.7346153846153847, "balanced_accuracy": 0.7348484848484849, "confusion_matrix": [[7, 4], [2, 10]], "label_order": ["bad", "good"], "bad_to_good_rate": 0.36363636363636365}
+SIGMATE_MODELS_V2_COMPLETE

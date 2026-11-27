@@ -1,0 +1,61 @@
+{
+  "label_source": "original supplied clip good/bad",
+  "human_review_required_before_training": false,
+  "manual_review_completed": false,
+  "folds": {
+    "009": 0,
+    "024": 1,
+    "020": 2,
+    "018": 0,
+    "015": 1,
+    "017": 2,
+    "026": 0,
+    "008": 1,
+    "022": 2,
+    "023": 0,
+    "019": 1,
+    "010": 2,
+    "001": 0,
+    "012": 1,
+    "007": 2,
+    "004": 0,
+    "003": 1,
+    "002": 2,
+    "016": 0,
+    "006": 1,
+    "014": 2
+  },
+  "configs": [
+    {
+      "name": "geometry_depth4",
+      "variant": "geometry",
+      "depth": 4
+    },
+    {
+      "name": "geometry_depth8",
+      "variant": "geometry",
+      "depth": 8
+    },
+    {
+      "name": "mixed_depth4",
+      "variant": "mixed",
+      "depth": 4
+    },
+    {
+      "name": "mixed_depth8",
+      "variant": "mixed",
+      "depth": 8
+    }
+  ],
+  "trees": 512,
+  "seed": 7,
+  "feature_scope": "whole clip summary over previously accepted pose windows",
+  "no_window_error_labels_inferred": true,
+  "subject_split": "development participants vs original test",
+  "test_caveat": "Original test cohort has been evaluated previously; final figures are reused-cohort descriptive results",
+  "source_hashes": {
+    "train": "56bfa57c1232b79d9164e3e6f600fc4ee2a6c06c2224224b582438dd0e20bb72",
+    "validation": "30955cd678f9ed1fef5698ebe4747b81470fa915850dcc73837d11de219a9363",
+    "test": "96991fff9e3b1d411bbd312537a1e992c3739a9ed2552dab211a97d0a24f7b9f"
+  }
+}

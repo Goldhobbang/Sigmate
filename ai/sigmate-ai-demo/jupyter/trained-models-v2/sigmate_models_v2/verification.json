@@ -1,0 +1,80 @@
+{
+  "portable_models_reloaded": true,
+  "all_test_predictions_reproduced": {
+    "push_up": {
+      "reloaded_clips": 14,
+      "prediction_parity": true,
+      "operational": {
+        "total": 14,
+        "classified": 10,
+        "coverage": 0.7142857142857143,
+        "correct": 6,
+        "note": "Confidence margin plus pose-coverage gate; reused test cohort"
+      }
+    },
+    "squat": {
+      "reloaded_clips": 23,
+      "prediction_parity": true,
+      "operational": {
+        "total": 23,
+        "classified": 14,
+        "coverage": 0.6086956521739131,
+        "correct": 12,
+        "note": "Confidence margin plus pose-coverage gate; reused test cohort"
+      }
+    }
+  },
+  "invalid_short_video_withheld": true,
+  "live_input_gates_passed": true,
+  "cold_load_without_sklearn": true,
+  "raw_video_inference_completed": true,
+  "raw_video_examples": {
+    "push_up": {
+      "exercise": "push_up",
+      "status": "correct",
+      "label": "good",
+      "probability_good": 0.9448080062866211,
+      "decision_threshold": 0.5,
+      "feedback": "올바른 자세로 분류했습니다.",
+      "reason": "model_prediction",
+      "specific_error_types": [],
+      "label_scope": "clip",
+      "model_version": "quality-forest-push_up-v2",
+      "quality": {
+        "reliable_frames": 438,
+        "windows": 52,
+        "source_frames": 441
+      },
+      "label_source": "supplied_dataset_labels",
+      "probability_is_calibrated": false,
+      "pose_archive": "/workspace/sigmate_models_v2/inference/cda65225b6a34466975b701ddff2251c.npz",
+      "source_video": "/workspace/Sigmate-data/Dataset Exercise Quality-wise/push_up/bad/diagonal/subject_013_push_up_bad_diagonal.mp4"
+    },
+    "squat": {
+      "exercise": "squat",
+      "status": "correct",
+      "label": "good",
+      "probability_good": 0.7086305618286133,
+      "decision_threshold": 0.5,
+      "feedback": "올바른 자세로 분류했습니다.",
+      "reason": "model_prediction",
+      "specific_error_types": [],
+      "label_scope": "clip",
+      "model_version": "quality-forest-squat-v2",
+      "quality": {
+        "reliable_frames": 464,
+        "windows": 55,
+        "source_frames": 465
+      },
+      "label_source": "supplied_dataset_labels",
+      "probability_is_calibrated": false,
+      "pose_archive": "/workspace/sigmate_models_v2/inference/088cd794182c480e92cd6d3ee78b8c9a.npz",
+      "source_video": "/workspace/Sigmate-data/Dataset Exercise Quality-wise/squat/good/front/subject_011_squat_good_front.mp4"
+    }
+  },
+  "manual_labels_unchanged": true,
+  "clinical_or_new_participant_validation": false,
+  "api_testclient_verified": true,
+  "api_prediction_parity": true,
+  "api_invalid_requests_rejected": true
+}

@@ -1,0 +1,229 @@
+{
+  "selected": {
+    "config": {
+      "name": "full_forest",
+      "kind": "forest",
+      "subset": "full",
+      "setting": 12
+    },
+    "metrics": {
+      "count": 112,
+      "accuracy": 0.6875,
+      "macro_f1": 0.6872756282409254,
+      "balanced_accuracy": 0.6875,
+      "confusion_matrix": [
+        [
+          37,
+          19
+        ],
+        [
+          16,
+          40
+        ]
+      ],
+      "bad_to_good_rate": 0.3392857142857143
+    }
+  },
+  "comparisons": [
+    {
+      "config": {
+        "name": "phase_rbf_1",
+        "kind": "rbf",
+        "subset": "phase",
+        "setting": 1
+      },
+      "metrics": {
+        "count": 112,
+        "accuracy": 0.6517857142857143,
+        "macro_f1": 0.6483941077034533,
+        "balanced_accuracy": 0.6517857142857143,
+        "confusion_matrix": [
+          [
+            31,
+            25
+          ],
+          [
+            14,
+            42
+          ]
+        ],
+        "bad_to_good_rate": 0.44642857142857145
+      }
+    },
+    {
+      "config": {
+        "name": "phase_rbf_10",
+        "kind": "rbf",
+        "subset": "phase",
+        "setting": 10
+      },
+      "metrics": {
+        "count": 112,
+        "accuracy": 0.6696428571428571,
+        "macro_f1": 0.6696165191740413,
+        "balanced_accuracy": 0.6696428571428572,
+        "confusion_matrix": [
+          [
+            37,
+            19
+          ],
+          [
+            18,
+            38
+          ]
+        ],
+        "bad_to_good_rate": 0.3392857142857143
+      }
+    },
+    {
+      "config": {
+        "name": "full_rbf_1",
+        "kind": "rbf",
+        "subset": "full",
+        "setting": 1
+      },
+      "metrics": {
+        "count": 112,
+        "accuracy": 0.6160714285714286,
+        "macro_f1": 0.6135761855091069,
+        "balanced_accuracy": 0.6160714285714286,
+        "confusion_matrix": [
+          [
+            30,
+            26
+          ],
+          [
+            17,
+            39
+          ]
+        ],
+        "bad_to_good_rate": 0.4642857142857143
+      }
+    },
+    {
+      "config": {
+        "name": "phase_linear",
+        "kind": "linear",
+        "subset": "phase",
+        "setting": 0.1
+      },
+      "metrics": {
+        "count": 112,
+        "accuracy": 0.6696428571428571,
+        "macro_f1": 0.6683473389355743,
+        "balanced_accuracy": 0.6696428571428571,
+        "confusion_matrix": [
+          [
+            34,
+            22
+          ],
+          [
+            15,
+            41
+          ]
+        ],
+        "bad_to_good_rate": 0.39285714285714285
+      }
+    },
+    {
+      "config": {
+        "name": "full_logistic",
+        "kind": "logistic",
+        "subset": "full",
+        "setting": 0.1
+      },
+      "metrics": {
+        "count": 112,
+        "accuracy": 0.6607142857142857,
+        "macro_f1": 0.6597377678285896,
+        "balanced_accuracy": 0.6607142857142857,
+        "confusion_matrix": [
+          [
+            34,
+            22
+          ],
+          [
+            16,
+            40
+          ]
+        ],
+        "bad_to_good_rate": 0.39285714285714285
+      }
+    },
+    {
+      "config": {
+        "name": "phase_forest",
+        "kind": "forest",
+        "subset": "phase",
+        "setting": 8
+      },
+      "metrics": {
+        "count": 112,
+        "accuracy": 0.6696428571428571,
+        "macro_f1": 0.6689831456186597,
+        "balanced_accuracy": 0.6696428571428572,
+        "confusion_matrix": [
+          [
+            35,
+            21
+          ],
+          [
+            16,
+            40
+          ]
+        ],
+        "bad_to_good_rate": 0.375
+      }
+    },
+    {
+      "config": {
+        "name": "full_forest",
+        "kind": "forest",
+        "subset": "full",
+        "setting": 12
+      },
+      "metrics": {
+        "count": 112,
+        "accuracy": 0.6875,
+        "macro_f1": 0.6872756282409254,
+        "balanced_accuracy": 0.6875,
+        "confusion_matrix": [
+          [
+            37,
+            19
+          ],
+          [
+            16,
+            40
+          ]
+        ],
+        "bad_to_good_rate": 0.3392857142857143
+      }
+    },
+    {
+      "config": {
+        "name": "phase_boost",
+        "kind": "boost",
+        "subset": "phase",
+        "setting": 3
+      },
+      "metrics": {
+        "count": 112,
+        "accuracy": 0.5982142857142857,
+        "macro_f1": 0.5981822530495098,
+        "balanced_accuracy": 0.5982142857142857,
+        "confusion_matrix": [
+          [
+            34,
+            22
+          ],
+          [
+            23,
+            33
+          ]
+        ],
+        "bad_to_good_rate": 0.39285714285714285
+      }
+    }
+  ]
+}
