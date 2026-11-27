@@ -1,7 +1,6 @@
 # Development PostgreSQL only. This file is not a production deployment.
 # The password below is a local default shared with .env.example.
 # Verified image tag on Docker Hub at review time: postgres:18.6 (also tagged 18 and latest).
-# This agent did not start the image; see docs/development.md.
 
 name: sigmate-dev
 

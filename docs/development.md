@@ -82,7 +82,7 @@ flutter run -d chrome
 
 ### 앱에서 영상 자세 평가
 
-`codex/sigmate-pose-scoring` 브랜치의 저장소 루트에서 시작한다. Python 3.12와
+저장소 루트에서 시작한다. Python 3.12와
 Flutter 3.47.9가 필요하다. 터미널 두 개에서 서버와 앱을 각각 실행한다.
 
 **터미널 1 · 분석 API**
