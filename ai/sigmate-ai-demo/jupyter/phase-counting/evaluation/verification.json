@@ -1,0 +1,14 @@
+{
+  "counter_behavior_tests": 23,
+  "passed": true,
+  "portable_model_probability_parity": true,
+  "model_files": {
+    "squat": "c9c7caa8bcea7d09577686a57439cf03db084d0947d26bb9619292c8743bd1d0",
+    "push_up": "013718e6f9a0dd184a95b156dfc0bd651cb46a2c7f2d5d6e559609306c9fefe8"
+  },
+  "source_archives_checked": 98,
+  "original_videos_modified": false,
+  "phase_accuracy": null,
+  "count_accuracy": null,
+  "notebook_schema_validated": true
+}

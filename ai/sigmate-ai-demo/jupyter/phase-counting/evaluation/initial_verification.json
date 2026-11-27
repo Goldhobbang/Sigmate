@@ -1,0 +1,14 @@
+{
+  "counter_behavior_tests": 19,
+  "passed": true,
+  "portable_model_probability_parity": true,
+  "model_files": {
+    "squat": "feccdcdfbe73cabd63dea3ffa5bd8e54dd957f5a14dbd8e619dcb43d3b957512",
+    "push_up": "b4d26a76752912fd6c01469e2fe0f35b8eee17b7eded5d72afaa1b27a4c3dd3c"
+  },
+  "source_archives_checked": 98,
+  "original_videos_modified": false,
+  "phase_accuracy": null,
+  "count_accuracy": null,
+  "metadata_note": "Corrected stale test-count metadata against the original log: Ran 19 tests, OK."
+}

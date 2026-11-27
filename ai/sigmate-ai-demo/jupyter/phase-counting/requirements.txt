@@ -1,0 +1,4 @@
+numpy>=1.26,<3
+mediapipe==0.10.14
+opencv-python>=4.8,<6
+ipywidgets>=8,<9

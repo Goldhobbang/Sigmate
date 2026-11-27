@@ -1,0 +1,25 @@
+{
+  "verified": true,
+  "actual_browser_button_execution": true,
+  "models_reloaded_in_new_kernel": true,
+  "clips": [
+    {
+      "exercise": "squat",
+      "count": 15,
+      "model_sha256": "c9c7caa8bcea7d09577686a57439cf03db084d0947d26bb9619292c8743bd1d0",
+      "observed_fraction": 0.6957928802588996,
+      "video": "subject_005_squat_good_side.mp4",
+      "output_video_exists": true,
+      "output_video_bytes": 4525809
+    },
+    {
+      "exercise": "push_up",
+      "count": 20,
+      "model_sha256": "013718e6f9a0dd184a95b156dfc0bd651cb46a2c7f2d5d6e559609306c9fefe8",
+      "observed_fraction": 1.0,
+      "video": "subject_013_push_up_good_side.mp4",
+      "output_video_exists": true,
+      "output_video_bytes": 3082446
+    }
+  ]
+}

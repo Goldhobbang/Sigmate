@@ -1,0 +1,520 @@
+{
+  "reference_kind": "assistant_visual_review_of_uniformly_sampled_video_frames",
+  "sampling_interval_seconds": 0.4,
+  "expert_verified": false,
+  "independent_human_ground_truth": false,
+  "used_to_fit_model": false,
+  "counts_are_complete_high_low_high_cycles": true,
+  "limitations": "Small visually reviewed sample; ambiguous final pushup marked as a range. Not an independent accuracy benchmark.",
+  "clips": [
+    {
+      "exercise": "squat",
+      "subject_id": "005",
+      "video": "squat/good/side/subject_005_squat_good_side.mp4",
+      "source_sha256": "fd3e269778204f18c035aec90ba83bfad633b1202b88847b5784c1dc3d305570",
+      "reference_count_min": 18,
+      "reference_count_max": 18,
+      "review_note": "Some frames are blurred; repeated descent and return remain visible.",
+      "state_examples": [
+        {
+          "timestamp_seconds": 0,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 1.6,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 2.4,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 3.2,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 4,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 4.8,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 5.6,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 6.4,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 7.2,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 8,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 8.8,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 9.6,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 10.4,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 12,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 12.8,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 13.6,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 14.8,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 15.6,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 17.2,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 18,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 18.8,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 19.6,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 20.4,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 22,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 22.8,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 23.6,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 25.2,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 26,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 26.8,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 28,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 28.8,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 30,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 30.8,
+          "state": "stand"
+        }
+      ]
+    },
+    {
+      "exercise": "squat",
+      "subject_id": "013",
+      "video": "squat/good/side/subject_013_squat_good_side.mp4",
+      "source_sha256": "0f80e6c741734c22a2f9590cfe0a9c4e6b41b0097e16ed5f9d299098a7a8b82a",
+      "reference_count_min": 13,
+      "reference_count_max": 13,
+      "review_note": "Complete stand-sit-stand cycles visible across the clip.",
+      "state_examples": [
+        {
+          "timestamp_seconds": 0.8,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 1.6,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 2.8,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 4.4,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 5.2,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 6.4,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 7.2,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 8.8,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 9.6,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 10.8,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 12,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 13.6,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 14.8,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 16,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 16.8,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 18,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 19.2,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 20.4,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 21.6,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 22.8,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 23.6,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 25.2,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 26,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 27.6,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 28.8,
+          "state": "stand"
+        },
+        {
+          "timestamp_seconds": 30,
+          "state": "sit"
+        },
+        {
+          "timestamp_seconds": 30.8,
+          "state": "stand"
+        }
+      ]
+    },
+    {
+      "exercise": "push_up",
+      "subject_id": "005",
+      "video": "push_up/good/side/subject_005_push_up_good_side.mp4",
+      "source_sha256": "0ac8ad70d6ba1d75b5ae2ba5d50113e94af02fab6e762a229ad4e37c19202b1e",
+      "reference_count_min": 6,
+      "reference_count_max": 7,
+      "review_note": "Starts flexed: first ascent is incomplete and is not counted. Final ascent merges into exiting the exercise, so reference count is an interval.",
+      "state_examples": [
+        {
+          "timestamp_seconds": 0.4,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 1.6,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 2.4,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 3.6,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 4.4,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 5.6,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 6.8,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 7.6,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 8.8,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 10,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 10.8,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 12.4,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 13.2,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 14.4,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 16,
+          "state": "down"
+        }
+      ]
+    },
+    {
+      "exercise": "push_up",
+      "subject_id": "013",
+      "video": "push_up/good/side/subject_013_push_up_good_side.mp4",
+      "source_sha256": "1ab199de6c8d66d5907e12ad981d4c6c80d3771b692dde6b542ef757c36a45d2",
+      "reference_count_min": 20,
+      "reference_count_max": 20,
+      "review_note": "Twenty full cycles are visible, beginning and ending extended.",
+      "state_examples": [
+        {
+          "timestamp_seconds": 0,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 0.8,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 1.6,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 2.4,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 3.2,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 4,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 4.8,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 5.6,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 6.4,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 7.2,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 8,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 8.4,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 9.2,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 10,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 10.4,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 11.2,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 12,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 12.8,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 13.6,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 14.4,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 15.2,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 15.6,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 16.4,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 17.2,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 18,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 18.8,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 19.6,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 20.4,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 21.2,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 21.6,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 22.4,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 23.6,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 24.4,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 25.2,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 26,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 26.8,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 27.6,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 28,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 28.8,
+          "state": "up"
+        },
+        {
+          "timestamp_seconds": 29.6,
+          "state": "down"
+        },
+        {
+          "timestamp_seconds": 30.4,
+          "state": "up"
+        }
+      ]
+    }
+  ],
+  "used_to_refine_counter_continuity": true
+}

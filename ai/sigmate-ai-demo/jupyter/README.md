@@ -4,6 +4,7 @@
 
 | 폴더 | 포함 모델 | 실행 노트북 |
 |---|---|---|
+| [phase-counting](phase-counting/) | 스쿼트 sit/stand, 푸시업 down/up 상태·횟수 모델 | `Sigmate_Phase_Counting.ipynb` |
 | [improved-models](improved-models/) | 전체 촬영 방향 푸시업 v2, 개선 스쿼트 v3b | `Sigmate_Improved_Model.ipynb` |
 | [repetition-analysis](repetition-analysis/README.ko.md) | 푸시업 측면 v1, 푸시업 반복 v2 실험 | `Sigmate_Pushup_Repetition_Model.ipynb` |
 | [trained-models-v2](trained-models-v2/) | 이전 푸시업·스쿼트 v2 보관본 | `Sigmate_Model_Ready.ipynb` |
@@ -17,7 +18,7 @@
 - `trained-models-v2/sigmate_models_v2/push_up.torchscript.pt`
 - `trained-models-v2/sigmate_models_v2/squat.torchscript.pt`
 
-가중치 경로는 6개이며, 개선 묶음과 이전 묶음의 푸시업 TorchScript는 같은 가중치이므로 서로 다른 학습 가중치는 5종입니다. MediaPipe 관절 추출 모델 `pose_landmarker_lite.task`도 각 실행 폴더에 포함했습니다. `model_inventory.json`에 경로·크기·SHA-256을 기록했습니다.
+위 품질 분류 가중치 경로는 6개이며, 개선 묶음과 이전 묶음의 푸시업 TorchScript는 같은 가중치이므로 서로 다른 학습 가중치는 5종입니다. 별도로 `phase-counting/models/squat.json`, `phase-counting/models/push_up.json`에 학습한 두 상태 모델 파라미터를 저장했습니다. 스쿼트 stand → sit → stand, 푸시업 up → down → up이 완성되면 1회를 셉니다. MediaPipe 관절 추출 모델 `pose_landmarker_lite.task`도 각 실행 폴더에 포함했습니다. `model_inventory.json`에 경로·크기·SHA-256을 기록했습니다.
 
 새 반복 분류기는 성능 향상이 확인되지 않아 측면 노트북의 기본 판정에 사용하지 않습니다. 기존 측면 모델로 영상 전체를 판정하고 반복별 측정치를 함께 보여줍니다. 스쿼트 개선 모델은 별도 통합 노트북에 있습니다. 앱·API나 웹캠 프로그램의 기본 모델을 자동 교체하지 않습니다.
 

@@ -1,0 +1,10 @@
+!pose_landmarker_lite.task
+**/outputs/
+**/uploads/
+**/cache/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+_qa_*.ipynb
+retrained_models/

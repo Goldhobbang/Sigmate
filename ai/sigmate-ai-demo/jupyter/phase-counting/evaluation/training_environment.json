@@ -1,0 +1,8 @@
+{
+  "numpy": "2.4.6",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.17.1",
+  "mediapipe": "0.10.14",
+  "opencv-python": "4.13.0.92",
+  "python": "3.11.3"
+}

@@ -1,0 +1,1554 @@
+{
+  "reference_kind": "assistant_visual_review_of_uniformly_sampled_video_frames",
+  "expert_verified": false,
+  "independent_accuracy_benchmark": false,
+  "model_changed_after_comparison": false,
+  "algorithm_refined_after_initial_visual_review": true,
+  "clips": [
+    {
+      "exercise": "squat",
+      "subject_id": "005",
+      "video": "squat/good/side/subject_005_squat_good_side.mp4",
+      "reference_count_min": 18,
+      "reference_count_max": 18,
+      "predicted_count": 15,
+      "distance_outside_reference_interval": 3,
+      "observed_fraction": 0.6957928802588996,
+      "events": [
+        {
+          "count": 1,
+          "start_seconds": 0.6666666666666666,
+          "bottom_seconds": 1.2,
+          "end_seconds": 2.2,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 2,
+          "start_seconds": 2.6666666666666665,
+          "bottom_seconds": 3.0,
+          "end_seconds": 3.8666666666666667,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 3,
+          "start_seconds": 5.8,
+          "bottom_seconds": 6.266666666666667,
+          "end_seconds": 7.0,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 4,
+          "start_seconds": 7.466666666666667,
+          "bottom_seconds": 8.133333333333333,
+          "end_seconds": 9.0,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 5,
+          "start_seconds": 9.2,
+          "bottom_seconds": 9.466666666666667,
+          "end_seconds": 10.266666666666667,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 6,
+          "start_seconds": 12.4,
+          "bottom_seconds": 13.0,
+          "end_seconds": 13.733333333333333,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 7,
+          "start_seconds": 14.0,
+          "bottom_seconds": 14.6,
+          "end_seconds": 15.333333333333334,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 8,
+          "start_seconds": 16.0,
+          "bottom_seconds": 16.6,
+          "end_seconds": 17.0,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 9,
+          "start_seconds": 17.6,
+          "bottom_seconds": 17.8,
+          "end_seconds": 18.6,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 10,
+          "start_seconds": 19.066666666666666,
+          "bottom_seconds": 19.6,
+          "end_seconds": 20.2,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 11,
+          "start_seconds": 20.933333333333334,
+          "bottom_seconds": 21.466666666666665,
+          "end_seconds": 21.866666666666667,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 12,
+          "start_seconds": 22.6,
+          "bottom_seconds": 22.933333333333334,
+          "end_seconds": 23.4,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 13,
+          "start_seconds": 24.2,
+          "bottom_seconds": 24.666666666666668,
+          "end_seconds": 25.2,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 14,
+          "start_seconds": 27.6,
+          "bottom_seconds": 28.0,
+          "end_seconds": 28.666666666666668,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 15,
+          "start_seconds": 29.4,
+          "bottom_seconds": 29.733333333333334,
+          "end_seconds": 30.533333333333335,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        }
+      ],
+      "state_examples": [
+        {
+          "timestamp_seconds": 0,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "unknown",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 1.6,
+          "state": "sit",
+          "predicted_state": null,
+          "settled_state": "sit",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 2.4,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9967699069812301
+        },
+        {
+          "timestamp_seconds": 3.2,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9997063133745302
+        },
+        {
+          "timestamp_seconds": 4,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "stand",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 4.8,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9999007875615479
+        },
+        {
+          "timestamp_seconds": 5.6,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.999858797911098
+        },
+        {
+          "timestamp_seconds": 6.4,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9974148047061991
+        },
+        {
+          "timestamp_seconds": 7.2,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.999131286524331
+        },
+        {
+          "timestamp_seconds": 8,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.997821838485111
+        },
+        {
+          "timestamp_seconds": 8.8,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9983111333695781
+        },
+        {
+          "timestamp_seconds": 9.6,
+          "state": "sit",
+          "predicted_state": null,
+          "settled_state": "sit",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 10.4,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "stand",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 12,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9994113628741578
+        },
+        {
+          "timestamp_seconds": 12.8,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.6653048106436239
+        },
+        {
+          "timestamp_seconds": 13.6,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9867926189608892
+        },
+        {
+          "timestamp_seconds": 14.8,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.7015448323164519
+        },
+        {
+          "timestamp_seconds": 15.6,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "stand",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 17.2,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9998585185546398
+        },
+        {
+          "timestamp_seconds": 18,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9981395938686618
+        },
+        {
+          "timestamp_seconds": 18.8,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "stand",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 19.6,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9859359908743635
+        },
+        {
+          "timestamp_seconds": 20.4,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "stand",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 22,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9997445415659539
+        },
+        {
+          "timestamp_seconds": 22.8,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9706482099235112
+        },
+        {
+          "timestamp_seconds": 23.6,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9996956029513256
+        },
+        {
+          "timestamp_seconds": 25.2,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9997885734694761
+        },
+        {
+          "timestamp_seconds": 26,
+          "state": "sit",
+          "predicted_state": null,
+          "settled_state": "stand",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 26.8,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9972059275839579
+        },
+        {
+          "timestamp_seconds": 28,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9857819072757293
+        },
+        {
+          "timestamp_seconds": 28.8,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9995105520969699
+        },
+        {
+          "timestamp_seconds": 30,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9980128490507066
+        },
+        {
+          "timestamp_seconds": 30.8,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "stand",
+          "observed": false,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "exercise": "squat",
+      "subject_id": "013",
+      "video": "squat/good/side/subject_013_squat_good_side.mp4",
+      "reference_count_min": 13,
+      "reference_count_max": 13,
+      "predicted_count": 9,
+      "distance_outside_reference_interval": 4,
+      "observed_fraction": 0.6826923076923077,
+      "events": [
+        {
+          "count": 1,
+          "start_seconds": 1.0666666666666667,
+          "bottom_seconds": 1.4,
+          "end_seconds": 2.8,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 2,
+          "start_seconds": 3.6,
+          "bottom_seconds": 3.8666666666666667,
+          "end_seconds": 5.0,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 3,
+          "start_seconds": 5.866666666666666,
+          "bottom_seconds": 6.133333333333334,
+          "end_seconds": 7.2,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 4,
+          "start_seconds": 10.4,
+          "bottom_seconds": 10.6,
+          "end_seconds": 11.733333333333333,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 5,
+          "start_seconds": 12.8,
+          "bottom_seconds": 13.0,
+          "end_seconds": 14.133333333333333,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 6,
+          "start_seconds": 19.866666666666667,
+          "bottom_seconds": 20.133333333333333,
+          "end_seconds": 21.2,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 7,
+          "start_seconds": 22.133333333333333,
+          "bottom_seconds": 22.6,
+          "end_seconds": 23.466666666666665,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 8,
+          "start_seconds": 26.8,
+          "bottom_seconds": 27.0,
+          "end_seconds": 28.533333333333335,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        },
+        {
+          "count": 9,
+          "start_seconds": 29.2,
+          "bottom_seconds": 29.4,
+          "end_seconds": 30.666666666666668,
+          "cycle": [
+            "stand",
+            "sit",
+            "stand"
+          ]
+        }
+      ],
+      "state_examples": [
+        {
+          "timestamp_seconds": 0.8,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9981677892529098
+        },
+        {
+          "timestamp_seconds": 1.6,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9765903284940385
+        },
+        {
+          "timestamp_seconds": 2.8,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9997585860004561
+        },
+        {
+          "timestamp_seconds": 4.4,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9999796876920065
+        },
+        {
+          "timestamp_seconds": 5.2,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.999383325137562
+        },
+        {
+          "timestamp_seconds": 6.4,
+          "state": "sit",
+          "predicted_state": null,
+          "settled_state": "sit",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 7.2,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9996709062387439
+        },
+        {
+          "timestamp_seconds": 8.8,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9999936125622815
+        },
+        {
+          "timestamp_seconds": 9.6,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9996782241905304
+        },
+        {
+          "timestamp_seconds": 10.8,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9998479359670281
+        },
+        {
+          "timestamp_seconds": 12,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "stand",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 13.6,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9999127668183495
+        },
+        {
+          "timestamp_seconds": 14.8,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9990493359418884
+        },
+        {
+          "timestamp_seconds": 16,
+          "state": "sit",
+          "predicted_state": null,
+          "settled_state": "sit",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 16.8,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "sit",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 18,
+          "state": "sit",
+          "predicted_state": null,
+          "settled_state": "sit",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 19.2,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9995467334098973
+        },
+        {
+          "timestamp_seconds": 20.4,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9999645153290859
+        },
+        {
+          "timestamp_seconds": 21.6,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.99956090364087
+        },
+        {
+          "timestamp_seconds": 22.8,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9999898873973818
+        },
+        {
+          "timestamp_seconds": 23.6,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9993777555557363
+        },
+        {
+          "timestamp_seconds": 25.2,
+          "state": "sit",
+          "predicted_state": null,
+          "settled_state": "sit",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 26,
+          "state": "stand",
+          "predicted_state": null,
+          "settled_state": "sit",
+          "observed": false,
+          "confidence": null
+        },
+        {
+          "timestamp_seconds": 27.6,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9999892484322884
+        },
+        {
+          "timestamp_seconds": 28.8,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9995244193480657
+        },
+        {
+          "timestamp_seconds": 30,
+          "state": "sit",
+          "predicted_state": "sit",
+          "settled_state": "sit",
+          "observed": true,
+          "confidence": 0.9999920417462115
+        },
+        {
+          "timestamp_seconds": 30.8,
+          "state": "stand",
+          "predicted_state": "stand",
+          "settled_state": "stand",
+          "observed": true,
+          "confidence": 0.9998071831692634
+        }
+      ]
+    },
+    {
+      "exercise": "push_up",
+      "subject_id": "005",
+      "video": "push_up/good/side/subject_005_push_up_good_side.mp4",
+      "reference_count_min": 6,
+      "reference_count_max": 7,
+      "predicted_count": 7,
+      "distance_outside_reference_interval": 0,
+      "observed_fraction": 0.9692307692307692,
+      "events": [
+        {
+          "count": 1,
+          "start_seconds": 2.0,
+          "bottom_seconds": 2.2,
+          "end_seconds": 3.0,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 2,
+          "start_seconds": 3.8666666666666667,
+          "bottom_seconds": 4.2,
+          "end_seconds": 5.2,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 3,
+          "start_seconds": 6.0,
+          "bottom_seconds": 6.4,
+          "end_seconds": 7.333333333333333,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 4,
+          "start_seconds": 8.2,
+          "bottom_seconds": 8.533333333333333,
+          "end_seconds": 9.4,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 5,
+          "start_seconds": 10.266666666666667,
+          "bottom_seconds": 10.666666666666666,
+          "end_seconds": 11.6,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 6,
+          "start_seconds": 12.666666666666666,
+          "bottom_seconds": 13.0,
+          "end_seconds": 13.8,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 7,
+          "start_seconds": 15.333333333333334,
+          "bottom_seconds": 15.733333333333333,
+          "end_seconds": 16.666666666666668,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        }
+      ],
+      "state_examples": [
+        {
+          "timestamp_seconds": 0.4,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.999999722406359
+        },
+        {
+          "timestamp_seconds": 1.6,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.999725985462914
+        },
+        {
+          "timestamp_seconds": 2.4,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9999954904344456
+        },
+        {
+          "timestamp_seconds": 3.6,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9991194410846018
+        },
+        {
+          "timestamp_seconds": 4.4,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9999970507967945
+        },
+        {
+          "timestamp_seconds": 5.6,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9998061608094816
+        },
+        {
+          "timestamp_seconds": 6.8,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9997529535224255
+        },
+        {
+          "timestamp_seconds": 7.6,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9998021310078967
+        },
+        {
+          "timestamp_seconds": 8.8,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9999986226786816
+        },
+        {
+          "timestamp_seconds": 10,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9996558182120046
+        },
+        {
+          "timestamp_seconds": 10.8,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9999929142766217
+        },
+        {
+          "timestamp_seconds": 12.4,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9990501145228835
+        },
+        {
+          "timestamp_seconds": 13.2,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.999920183788292
+        },
+        {
+          "timestamp_seconds": 14.4,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9995348070865957
+        },
+        {
+          "timestamp_seconds": 16,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9999311916273942
+        }
+      ]
+    },
+    {
+      "exercise": "push_up",
+      "subject_id": "013",
+      "video": "push_up/good/side/subject_013_push_up_good_side.mp4",
+      "reference_count_min": 20,
+      "reference_count_max": 20,
+      "predicted_count": 20,
+      "distance_outside_reference_interval": 0,
+      "observed_fraction": 1.0,
+      "events": [
+        {
+          "count": 1,
+          "start_seconds": 0.6,
+          "bottom_seconds": 0.9333333333333333,
+          "end_seconds": 1.4666666666666666,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 2,
+          "start_seconds": 2.2,
+          "bottom_seconds": 2.533333333333333,
+          "end_seconds": 3.066666666666667,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 3,
+          "start_seconds": 3.8666666666666667,
+          "bottom_seconds": 4.133333333333334,
+          "end_seconds": 4.6,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 4,
+          "start_seconds": 5.2,
+          "bottom_seconds": 5.733333333333333,
+          "end_seconds": 6.133333333333334,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 5,
+          "start_seconds": 6.8,
+          "bottom_seconds": 7.066666666666666,
+          "end_seconds": 7.6,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 6,
+          "start_seconds": 8.266666666666667,
+          "bottom_seconds": 8.6,
+          "end_seconds": 9.0,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 7,
+          "start_seconds": 9.6,
+          "bottom_seconds": 10.0,
+          "end_seconds": 10.533333333333333,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 8,
+          "start_seconds": 11.066666666666666,
+          "bottom_seconds": 11.4,
+          "end_seconds": 11.8,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 9,
+          "start_seconds": 12.533333333333333,
+          "bottom_seconds": 12.933333333333334,
+          "end_seconds": 13.333333333333334,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 10,
+          "start_seconds": 14.0,
+          "bottom_seconds": 14.266666666666667,
+          "end_seconds": 14.933333333333334,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 11,
+          "start_seconds": 15.466666666666667,
+          "bottom_seconds": 15.8,
+          "end_seconds": 16.2,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 12,
+          "start_seconds": 17.0,
+          "bottom_seconds": 17.333333333333332,
+          "end_seconds": 17.8,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 13,
+          "start_seconds": 18.533333333333335,
+          "bottom_seconds": 18.8,
+          "end_seconds": 19.333333333333332,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 14,
+          "start_seconds": 20.0,
+          "bottom_seconds": 20.266666666666666,
+          "end_seconds": 20.933333333333334,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 15,
+          "start_seconds": 21.466666666666665,
+          "bottom_seconds": 21.8,
+          "end_seconds": 22.4,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 16,
+          "start_seconds": 23.066666666666666,
+          "bottom_seconds": 23.4,
+          "end_seconds": 24.0,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 17,
+          "start_seconds": 24.8,
+          "bottom_seconds": 25.2,
+          "end_seconds": 25.733333333333334,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 18,
+          "start_seconds": 26.4,
+          "bottom_seconds": 26.666666666666668,
+          "end_seconds": 27.333333333333332,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 19,
+          "start_seconds": 28.0,
+          "bottom_seconds": 28.2,
+          "end_seconds": 28.666666666666668,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "count": 20,
+          "start_seconds": 29.4,
+          "bottom_seconds": 29.733333333333334,
+          "end_seconds": 30.2,
+          "cycle": [
+            "up",
+            "down",
+            "up"
+          ]
+        }
+      ],
+      "state_examples": [
+        {
+          "timestamp_seconds": 0,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "unknown",
+          "observed": true,
+          "confidence": 0.9998210792180627
+        },
+        {
+          "timestamp_seconds": 0.8,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9826897391940745
+        },
+        {
+          "timestamp_seconds": 1.6,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9981852483659062
+        },
+        {
+          "timestamp_seconds": 2.4,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.8920553909737381
+        },
+        {
+          "timestamp_seconds": 3.2,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9967967695503663
+        },
+        {
+          "timestamp_seconds": 4,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.8658469601793456
+        },
+        {
+          "timestamp_seconds": 4.8,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9992621931383928
+        },
+        {
+          "timestamp_seconds": 5.6,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9911398271152593
+        },
+        {
+          "timestamp_seconds": 6.4,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9981104525116148
+        },
+        {
+          "timestamp_seconds": 7.2,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9067926991453983
+        },
+        {
+          "timestamp_seconds": 8,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9976960444858164
+        },
+        {
+          "timestamp_seconds": 8.4,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.7351618807304388
+        },
+        {
+          "timestamp_seconds": 9.2,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9990454328418573
+        },
+        {
+          "timestamp_seconds": 10,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9792014669572894
+        },
+        {
+          "timestamp_seconds": 10.4,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9915146496427882
+        },
+        {
+          "timestamp_seconds": 11.2,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.5883407073677264
+        },
+        {
+          "timestamp_seconds": 12,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9991115718238661
+        },
+        {
+          "timestamp_seconds": 12.8,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9599103109510456
+        },
+        {
+          "timestamp_seconds": 13.6,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9995239437911605
+        },
+        {
+          "timestamp_seconds": 14.4,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9631259942812386
+        },
+        {
+          "timestamp_seconds": 15.2,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9987736452456627
+        },
+        {
+          "timestamp_seconds": 15.6,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.6688081961081918
+        },
+        {
+          "timestamp_seconds": 16.4,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9995235399451106
+        },
+        {
+          "timestamp_seconds": 17.2,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.8197091803686387
+        },
+        {
+          "timestamp_seconds": 18,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9993245406936965
+        },
+        {
+          "timestamp_seconds": 18.8,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9805501907417549
+        },
+        {
+          "timestamp_seconds": 19.6,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9991760155390902
+        },
+        {
+          "timestamp_seconds": 20.4,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9771709714657899
+        },
+        {
+          "timestamp_seconds": 21.2,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9983448198982225
+        },
+        {
+          "timestamp_seconds": 21.6,
+          "state": "down",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.6112782756829566
+        },
+        {
+          "timestamp_seconds": 22.4,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9964691457070846
+        },
+        {
+          "timestamp_seconds": 23.6,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9818278095204496
+        },
+        {
+          "timestamp_seconds": 24.4,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.999745746490787
+        },
+        {
+          "timestamp_seconds": 25.2,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.971605865893182
+        },
+        {
+          "timestamp_seconds": 26,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9989581427012332
+        },
+        {
+          "timestamp_seconds": 26.8,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "down",
+          "observed": true,
+          "confidence": 0.9885655188845183
+        },
+        {
+          "timestamp_seconds": 27.6,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9985209195538982
+        },
+        {
+          "timestamp_seconds": 28,
+          "state": "down",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9166562521571592
+        },
+        {
+          "timestamp_seconds": 28.8,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9965110062262699
+        },
+        {
+          "timestamp_seconds": 29.6,
+          "state": "down",
+          "predicted_state": "down",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.8432807439679029
+        },
+        {
+          "timestamp_seconds": 30.4,
+          "state": "up",
+          "predicted_state": "up",
+          "settled_state": "up",
+          "observed": true,
+          "confidence": 0.9986296546084189
+        }
+      ]
+    }
+  ]
+}

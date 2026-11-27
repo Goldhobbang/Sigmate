@@ -48,6 +48,37 @@
       "path": "trained-models-v2/pose_landmarker_lite.task",
       "bytes": 5777746,
       "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    },
+    {
+      "path": "phase-counting/pose_landmarker_lite.task",
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
     }
-  ]
+  ],
+  "phase_model_files": [
+    {
+      "path": "phase-counting/models/squat.json",
+      "bytes": 3081,
+      "sha256": "c9c7caa8bcea7d09577686a57439cf03db084d0947d26bb9619292c8743bd1d0",
+      "labels": [
+        "sit",
+        "stand"
+      ],
+      "model_version": "squat-phase-gmm-v1",
+      "training_method": "unsupervised_two_component_shared_variance_gaussian_mixture"
+    },
+    {
+      "path": "phase-counting/models/push_up.json",
+      "bytes": 3071,
+      "sha256": "013718e6f9a0dd184a95b156dfc0bd651cb46a2c7f2d5d6e559609306c9fefe8",
+      "labels": [
+        "down",
+        "up"
+      ],
+      "model_version": "push_up-phase-gmm-v1",
+      "training_method": "unsupervised_two_component_shared_variance_gaussian_mixture"
+    }
+  ],
+  "distinct_phase_models": 2,
+  "total_distinct_trained_models": 7
 }
