@@ -13,7 +13,7 @@ class ExerciseSelectScreen extends StatelessWidget {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
           children: [
-            const NoticeBanner(message: '1차 구현 대상은 푸시업입니다. 스쿼트는 같은 기록 흐름으로 확장할 수 있게 열어 두었습니다. 카메라 자세 평가는 아직 없습니다.'),
+            const NoticeBanner(message: '운동 횟수를 기록하고, 세션 결과에서 운동 영상을 평가할 수 있습니다.'),
             const SizedBox(height: 16),
             _ExerciseCard(
               title: '푸시업',

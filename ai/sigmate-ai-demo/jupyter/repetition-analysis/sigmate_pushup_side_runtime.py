@@ -32,7 +32,7 @@ class SideQualityModel:
             feedback={'correct':'올바른 자세로 분류했습니다.','needs_correction':'교정이 필요한 자세로 분류했습니다.','unable_to_assess':'자세 판정을 보류했습니다. 촬영 위치와 운동자 검출을 확인해 주세요.'}[status]
             return dict(exercise='push_up',view='side',status=status,label=label,score_good=p,score_kind=c['score_kind'],score_is_calibrated=False,decision_threshold=.5,feedback=feedback,reason='insufficient_pose_coverage' if not enough else 'uncertain_model_score' if not confident else 'model_prediction',quality=qc,label_scope='clip',specific_error_types=[],model_version=c['model_version'])
         except (ValueError,KeyError,IndexError,FloatingPointError) as error:return self.unable(str(error))
-    def analyze_video(self,path,view=None,work_dir=None):
+    def analyze_video(self,path,view=None,work_dir=None,max_seconds=None):
         if view!='side':return self.unable('side_view_confirmation_required')
         import cv2
         cap=cv2.VideoCapture(str(path))
@@ -44,7 +44,7 @@ class SideQualityModel:
         root=Path(work_dir or self.root/'inference');root.mkdir(parents=True,exist_ok=True);target=root/(uuid.uuid4().hex+'.npz')
         if self.contract['pose_source']=='lite':
             from sigmate_quality_runtime_v2 import extract_video
-            extract_video(path,target,pose_model=pose)
+            extract_video(path,target,pose_model=pose,max_seconds=max_seconds)
         else:
             from sigmate_extract_v4 import extract_video
             extract_video(path,'push_up',target,model_path=pose)

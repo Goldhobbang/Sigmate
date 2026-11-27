@@ -19,7 +19,7 @@ class HistoryScreen extends StatelessWidget {
             physics: const AlwaysScrollableScrollPhysics(),
             padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
             children: [
-              const NoticeBanner(message: '목록은 서버에 저장된 세션입니다. 자세 점수 열은 없습니다.'),
+              const NoticeBanner(message: '서버에 저장한 운동 세션입니다.'),
               const SizedBox(height: 12),
               if (controller.loadingSessions) const LinearProgressIndicator(),
               if (controller.sessionsError != null) Text(controller.sessionsError!),

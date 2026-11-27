@@ -80,6 +80,28 @@ flutter run -d chrome
 
 기본 API 주소는 `http://127.0.0.1:8000`이다. 설정 화면에서 바꿀 수 있다. Chrome이 다른 호스트에서 페이지를 열면 앱의 CORS 정규식 안으로 들어와야 한다. 현재 허용은 localhost, 127.0.0.1, ::1뿐이다.
 
+### 앱에서 영상 자세 평가
+
+API 가상 환경에 자세 평가 의존성을 추가하고 API를 다시 시작한다.
+
+```powershell
+cd services\api
+python -m pip install -e ".[pose]"
+```
+
+Linux에서는 MediaPipe 실행에 OpenGL ES 런타임(`libGLESv2.so.2`, Debian/Ubuntu의 `libgles2`)이 필요하다.
+
+앱에서 운동을 시작하고 종료한 뒤 세션 결과의 **영상 자세 평가**에서 전신이
+보이는 3~20초 영상(MP4·MOV·WebM, 20 MB 이하, 15 FPS 이상)을 선택한다.
+푸시업은 측면 촬영 확인이 필요하다. 자세 모델이 판정을 보류하면 점수를
+표시하지 않는다. 점수는 영상 전체의 good 분류 출력을 0~100으로 변환한 값이다.
+
+푸시업은 저장소의 측면 모델과 Pose Landmarker lite를 사용한다. 스쿼트는
+`sigmate-quality-v2` 형식의 `squat_contract.json`과 계약이 가리키는 TorchScript
+가중치를 서버에 설치해야 활성화된다. 패키지 학습 환경과 호환되는 PyTorch를
+API 환경에 설치한 뒤, `SIGMATE_SQUAT_MODEL_DIR`에 패키지 경로를 설정하고 서버를
+다시 시작한다. 스쿼트 가중치는 현재 저장소에 포함되어 있지 않다.
+
 ### Python 데모
 
 ```powershell

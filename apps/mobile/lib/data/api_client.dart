@@ -41,7 +41,7 @@ class ApiClient {
     if (response.statusCode != 200) {
       throw ApiException(_message(_tryMap(response), response.statusCode), statusCode: response.statusCode);
     }
-    final decoded = jsonDecode(response.body);
+    final decoded = jsonDecode(utf8.decode(response.bodyBytes));
     if (decoded is! List) {
       throw ApiException('세션 목록 형식이 올바르지 않습니다.');
     }
@@ -66,6 +66,36 @@ class ApiClient {
     return ExerciseSession.fromJson(json);
   }
 
+  Future<bool> poseAssessmentAvailable(String exercise) async {
+    final response = await _client
+        .get(_uri('/api/v1/pose-assessments/$exercise'))
+        .timeout(_timeout);
+    final json = _tryMap(response);
+    if (response.statusCode != 200) {
+      throw ApiException(_message(json, response.statusCode), statusCode: response.statusCode);
+    }
+    return json['available'] == true;
+  }
+
+  Future<PoseAssessment> assessPose({
+    required String exercise,
+    required String format,
+    required bool sideView,
+    required List<int> video,
+  }) async {
+    final uri = _uri('/api/v1/pose-assessments/$exercise').replace(
+      queryParameters: {'format': format, 'side_view': sideView.toString()},
+    );
+    final response = await _client
+        .post(uri, headers: const {'Content-Type': 'application/octet-stream'}, body: video)
+        .timeout(const Duration(minutes: 3));
+    final json = _tryMap(response);
+    if (response.statusCode != 200) {
+      throw ApiException(_message(json, response.statusCode), statusCode: response.statusCode);
+    }
+    return PoseAssessment.fromJson(json);
+  }
+
   Map<String, dynamic> _decodeMap(http.Response response) {
     final json = _tryMap(response);
     if (json.isEmpty && response.body.isNotEmpty) {
@@ -76,7 +106,7 @@ class ApiClient {
 
   Map<String, dynamic> _tryMap(http.Response response) {
     try {
-      final decoded = jsonDecode(response.body);
+      final decoded = jsonDecode(utf8.decode(response.bodyBytes));
       if (decoded is Map<String, dynamic>) {
         return decoded;
       }

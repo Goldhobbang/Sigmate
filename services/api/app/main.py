@@ -14,6 +14,7 @@ from sqlalchemy.exc import SQLAlchemyError
 from app.api.auth import router as auth_router
 from app.api.exercises import router as exercises_router
 from app.api.health import router as health_router
+from app.api.pose_assessments import router as pose_assessments_router
 from app.api.sessions import router as sessions_router
 from app.core.config import get_settings
 from app.core.errors import AppError
@@ -28,7 +29,7 @@ def create_app() -> FastAPI:
     app = FastAPI(
         title="Sigmate API",
         version="0.1.0",
-        summary="운동 세션을 저장하는 개발용 API. 인증과 자세 분석은 포함되지 않습니다.",
+        summary="운동 세션을 저장하고 운동 영상을 분석하는 개발용 API.",
     )
     app.add_middleware(
         CORSMiddleware,
@@ -95,6 +96,7 @@ def create_app() -> FastAPI:
     app.include_router(health_router)
     app.include_router(exercises_router, prefix="/api/v1")
     app.include_router(sessions_router, prefix="/api/v1")
+    app.include_router(pose_assessments_router, prefix="/api/v1")
     app.include_router(auth_router, prefix="/api/v1")
     return app
 

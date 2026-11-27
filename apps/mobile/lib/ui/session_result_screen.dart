@@ -4,6 +4,7 @@ import 'package:sigmate/core/format.dart';
 import 'package:sigmate/data/api_client.dart';
 import 'package:sigmate/data/models.dart';
 import 'package:sigmate/state/app_controller.dart';
+import 'package:sigmate/ui/pose_assessment_card.dart';
 import 'package:sigmate/ui/widgets.dart';
 
 class SessionResultScreen extends StatefulWidget {
@@ -32,9 +33,9 @@ class _SessionResultScreenState extends State<SessionResultScreen> {
       }
       setState(() => _savedId = saved.id);
     } on ApiException catch (error) {
-      setState(() => _error = error.message);
+      if (mounted) setState(() => _error = error.message);
     } catch (_) {
-      setState(() => _error = '세션을 저장하지 못했습니다.');
+      if (mounted) setState(() => _error = '세션을 저장하지 못했습니다.');
     } finally {
       if (mounted) {
         setState(() => _saving = false);
@@ -69,7 +70,7 @@ class _SessionResultScreenState extends State<SessionResultScreen> {
               ),
             ),
             const SizedBox(height: 12),
-            const NoticeBanner(message: '이 결과는 자세 점수나 의학적 판단이 아닙니다.'),
+            PoseAssessmentCard(exercise: draft.exercise),
             const SizedBox(height: 16),
             if (_savedId != null)
               Text('저장되었습니다. 기록 ID $_savedId')

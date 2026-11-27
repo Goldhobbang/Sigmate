@@ -19,7 +19,7 @@ class HomeScreen extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
           children: [
             const NoticeBanner(
-              message: '온디바이스 자세 분석은 이 빌드에 연결되어 있지 않습니다. 운동 횟수는 직접 입력한 값만 저장합니다.',
+              message: '운동을 기록하고 세션 결과에서 운동 영상의 자세를 평가하세요.',
             ),
             const SizedBox(height: 16),
             SectionCard(

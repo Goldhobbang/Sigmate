@@ -72,7 +72,7 @@ class _SessionScreenState extends State<SessionScreen> {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
           children: [
-            const NoticeBanner(message: '카메라 자세 분석이 연결되어 있지 않습니다. 아래 횟수는 직접 센 값입니다.'),
+            const NoticeBanner(message: '횟수를 직접 입력하세요. 세션 결과에서 운동 영상을 평가할 수 있습니다.'),
             const SizedBox(height: 20),
             Text(formatDuration(_elapsed), style: Theme.of(context).textTheme.displaySmall, textAlign: TextAlign.center),
             const SizedBox(height: 16),

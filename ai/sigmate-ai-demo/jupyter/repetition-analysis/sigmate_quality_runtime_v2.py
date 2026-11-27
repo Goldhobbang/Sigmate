@@ -3,14 +3,16 @@ from pathlib import Path
 from collections import deque
 import hashlib,json,math,uuid
 import numpy as np
-import torch
 from sigmate_pose_features_v2 import make_features,angle
 
 class QualityModel:
-    def __init__(self,model_dir=None):
+    def __init__(self,model_dir=None,exercises=("push_up", "squat")):
+        import torch
+
+        self.torch = torch
         self.root=Path(model_dir or Path(__file__).parent/'sigmate_models_v2');self.models={};self.contracts={}
         torch.set_num_threads(4)
-        for ex in ('push_up','squat'):
+        for ex in exercises:
             c=json.loads((self.root/(ex+'_contract.json')).read_text());path=self.root/c['model_file']
             if c['exercise']!=ex or c['labels']!=['bad','good'] or c['schema_version']!='sigmate-quality-v2':raise ValueError('Model contract mismatch')
             if hashlib.sha256(path.read_bytes()).hexdigest()!=c['model_sha256']:raise ValueError('Model checksum mismatch')
@@ -24,17 +26,17 @@ class QualityModel:
             if not windows:return self.unable(exercise,'no_usable_motion_windows')
             vector,names,qc=make_features(path,windows,exercise);c=self.contracts[exercise]
             if names!=c['feature_names']:raise ValueError('Feature order mismatch')
-            with torch.no_grad():p=float(self.models[exercise](torch.from_numpy(vector[c['selected_columns']][None,:]))[0,1])
+            with self.torch.no_grad():p=float(self.models[exercise](self.torch.from_numpy(vector[c['selected_columns']][None,:]))[0,1])
             if not math.isfinite(p):raise ValueError('Non-finite model output')
             label='good' if p>=c['decision_threshold'] else 'bad';enough=qc['reliable_frames']/qc['source_frames']>=.2
             status=('correct' if label=='good' else 'needs_correction') if enough and abs(p-c['decision_threshold'])>=c['uncertainty_margin'] else 'unable_to_assess'
             message={'correct':'올바른 자세로 분류했습니다.','needs_correction':'교정이 필요한 자세로 분류했습니다.','unable_to_assess':'자세를 확실하게 판정하기 어렵습니다. 촬영 위치를 조정해 주세요.'}[status]
             return dict(exercise=exercise,status=status,label=label,probability_good=p,decision_threshold=c['decision_threshold'],feedback=message,reason='insufficient_pose_coverage' if not enough else 'uncertain_model_output' if status=='unable_to_assess' else 'model_prediction',specific_error_types=[],label_scope='clip',model_version=c['model_version'],quality=qc,label_source='supplied_dataset_labels',probability_is_calibrated=False)
         except (ValueError,KeyError,IndexError,FloatingPointError) as e:return self.unable(exercise,str(e))
-    def analyze_video(self,path,exercise,work_dir=None,pose_model=None):
+    def analyze_video(self,path,exercise,work_dir=None,pose_model=None,max_seconds=None):
         if exercise not in self.models:raise ValueError('Unsupported exercise')
         root=Path(work_dir or self.root/'inference');root.mkdir(parents=True,exist_ok=True)
-        target=root/(uuid.uuid4().hex+'.npz');extract_video(path,target,pose_model=pose_model)
+        target=root/(uuid.uuid4().hex+'.npz');extract_video(path,target,pose_model=pose_model,max_seconds=max_seconds)
         result=self.predict_npz(target,exercise);result['pose_archive']=str(target);result['source_video']=str(Path(path));(target.with_suffix('.json')).write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8');return result
 
 def longest_missing(mask):
@@ -62,7 +64,7 @@ def eligible_windows(path,exercise):
         rows.append(dict(start_frame=start,end_frame_exclusive=end,valid_frame_mask=mask.tolist(),preferred_side=side))
     return rows
 
-def extract_video(path,destination,pose_model=None):
+def extract_video(path,destination,pose_model=None,max_seconds=None):
     import cv2,mediapipe as mp
     from mediapipe.tasks.python.vision import PoseLandmarker,PoseLandmarkerOptions,RunningMode
     model=Path(pose_model or Path(__file__).parent/'pose_landmarker_lite.task')
@@ -80,6 +82,8 @@ def extract_video(path,destination,pose_model=None):
         while True:
             ok,frame=cap.read()
             if not ok:break
+            if max_seconds is not None and index >= math.ceil(max_seconds * fps):
+                raise ValueError("Video exceeds the maximum duration")
             desired=round(sample*fps/15)
             if index<desired:index+=1;continue
             index+=1;scale=min(1,640/max(frame.shape[:2]))

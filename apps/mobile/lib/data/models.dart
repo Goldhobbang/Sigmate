@@ -148,3 +148,21 @@ class RecoveryEntry {
     );
   }
 }
+
+class PoseAssessment {
+  const PoseAssessment({
+    required this.status,
+    required this.score,
+    required this.feedback,
+  });
+
+  factory PoseAssessment.fromJson(Map<String, dynamic> json) => PoseAssessment(
+    status: json['status'] as String,
+    score: json['score'] as int?,
+    feedback: json['feedback'] as String,
+  );
+
+  final String status;
+  final int? score;
+  final String feedback;
+}
