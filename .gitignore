@@ -30,3 +30,15 @@ ai/sigmate-ai-demo/data/
 *.log
 *.sqlite
 *.sqlite3
+
+# MM-Fit training and session output
+data/
+sessions/
+training-cache/
+*.npy
+*.npz
+*.zip
+*.mp4
+*.avi
+*.partial
+.venv/

@@ -1,0 +1,1040 @@
+{
+  "train": [
+    {
+      "workout": "w01",
+      "start": 2113,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w01",
+      "start": 3210,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w01",
+      "start": 5086,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w01",
+      "start": 11960,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w01",
+      "start": 15150,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w01",
+      "start": 18065,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w02",
+      "start": 2495,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w02",
+      "start": 3520,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w02",
+      "start": 5109,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w02",
+      "start": 6238,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w02",
+      "start": 7984,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w02",
+      "start": 10958,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w03",
+      "start": 3803,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w03",
+      "start": 4708,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w03",
+      "start": 5575,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w03",
+      "start": 6384,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w03",
+      "start": 13510,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w03",
+      "start": 15224,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w04",
+      "start": 2899,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w04",
+      "start": 4070,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w04",
+      "start": 6042,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w04",
+      "start": 7791,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w04",
+      "start": 10471,
+      "exercise": "push_up",
+      "detected_windows": 11,
+      "accepted_candidates": 11,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w04",
+      "start": 12032,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w06",
+      "start": 1874,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w06",
+      "start": 3079,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w06",
+      "start": 4289,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w06",
+      "start": 5324,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w06",
+      "start": 6367,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w06",
+      "start": 7753,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w07",
+      "start": 2750,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w07",
+      "start": 4482,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w07",
+      "start": 5659,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w07",
+      "start": 6835,
+      "exercise": "push_up",
+      "detected_windows": 15,
+      "accepted_candidates": 15,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w07",
+      "start": 8298,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w07",
+      "start": 11432,
+      "exercise": "push_up",
+      "detected_windows": 12,
+      "accepted_candidates": 12,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w08",
+      "start": 1978,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w08",
+      "start": 3006,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w08",
+      "start": 4239,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w08",
+      "start": 5133,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w08",
+      "start": 6166,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w08",
+      "start": 16727,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w09",
+      "start": 3755,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w09",
+      "start": 7836,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w09",
+      "start": 11469,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w09",
+      "start": 12843,
+      "exercise": "push_up",
+      "detected_windows": 11,
+      "accepted_candidates": 11,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w09",
+      "start": 14161,
+      "exercise": "push_up",
+      "detected_windows": 13,
+      "accepted_candidates": 13,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w09",
+      "start": 15442,
+      "exercise": "push_up",
+      "detected_windows": 11,
+      "accepted_candidates": 11,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w10",
+      "start": 2704,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w10",
+      "start": 3761,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w10",
+      "start": 4850,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w10",
+      "start": 6285,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w10",
+      "start": 11703,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w10",
+      "start": 13002,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w11",
+      "start": 3062,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w11",
+      "start": 5889,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w11",
+      "start": 8727,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w11",
+      "start": 9936,
+      "exercise": "push_up",
+      "detected_windows": 13,
+      "accepted_candidates": 13,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w11",
+      "start": 11552,
+      "exercise": "push_up",
+      "detected_windows": 11,
+      "accepted_candidates": 11,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w11",
+      "start": 14616,
+      "exercise": "push_up",
+      "detected_windows": 11,
+      "accepted_candidates": 11,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w14",
+      "start": 1626,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w14",
+      "start": 2938,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w14",
+      "start": 4660,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w14",
+      "start": 5592,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w14",
+      "start": 6584,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w14",
+      "start": 7960,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w15",
+      "start": 4078,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w15",
+      "start": 7004,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w15",
+      "start": 9295,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w15",
+      "start": 10564,
+      "exercise": "push_up",
+      "detected_windows": 11,
+      "accepted_candidates": 11,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w15",
+      "start": 11887,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w15",
+      "start": 13469,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w16",
+      "start": 3772,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w16",
+      "start": 5819,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w16",
+      "start": 7413,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w16",
+      "start": 9557,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w16",
+      "start": 11735,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w16",
+      "start": 13696,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w16",
+      "start": 15543,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w17",
+      "start": 2295,
+      "exercise": "squat",
+      "detected_windows": 9,
+      "accepted_candidates": 2,
+      "expected_for_audit_only": 11
+    },
+    {
+      "workout": "w17",
+      "start": 4028,
+      "exercise": "squat",
+      "detected_windows": 4,
+      "accepted_candidates": 0,
+      "expected_for_audit_only": 7
+    },
+    {
+      "workout": "w17",
+      "start": 5285,
+      "exercise": "squat",
+      "detected_windows": 8,
+      "accepted_candidates": 3,
+      "expected_for_audit_only": 11
+    },
+    {
+      "workout": "w17",
+      "start": 6606,
+      "exercise": "squat",
+      "detected_windows": 6,
+      "accepted_candidates": 3,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w17",
+      "start": 8684,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w17",
+      "start": 10018,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w17",
+      "start": 11633,
+      "exercise": "push_up",
+      "detected_windows": 9,
+      "accepted_candidates": 7,
+      "expected_for_audit_only": 9
+    },
+    {
+      "workout": "w17",
+      "start": 12902,
+      "exercise": "push_up",
+      "detected_windows": 13,
+      "accepted_candidates": 13,
+      "expected_for_audit_only": 12
+    },
+    {
+      "workout": "w18",
+      "start": 1785,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w18",
+      "start": 3566,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w18",
+      "start": 7663,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w18",
+      "start": 9629,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w18",
+      "start": 13444,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w18",
+      "start": 17455,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    }
+  ],
+  "validation": [
+    {
+      "workout": "w19",
+      "start": 1014,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w19",
+      "start": 2469,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w19",
+      "start": 3869,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w19",
+      "start": 5420,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w19",
+      "start": 7845,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w19",
+      "start": 11910,
+      "exercise": "push_up",
+      "detected_windows": 9,
+      "accepted_candidates": 9,
+      "expected_for_audit_only": 7
+    }
+  ],
+  "test": [
+    {
+      "workout": "w00",
+      "start": 4040,
+      "exercise": "squat",
+      "detected_windows": 9,
+      "accepted_candidates": 9,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w00",
+      "start": 5435,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w00",
+      "start": 7200,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w00",
+      "start": 8770,
+      "exercise": "push_up",
+      "detected_windows": 11,
+      "accepted_candidates": 11,
+      "expected_for_audit_only": 11
+    },
+    {
+      "workout": "w00",
+      "start": 11160,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w00",
+      "start": 13620,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w05",
+      "start": 2830,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w05",
+      "start": 3635,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w05",
+      "start": 5112,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w05",
+      "start": 6353,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w05",
+      "start": 7897,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w05",
+      "start": 9365,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w12",
+      "start": 5812,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w12",
+      "start": 7213,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w12",
+      "start": 8965,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w12",
+      "start": 10994,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w12",
+      "start": 12370,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w12",
+      "start": 13776,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w13",
+      "start": 5487,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w13",
+      "start": 6920,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w13",
+      "start": 9238,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w13",
+      "start": 10513,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w13",
+      "start": 12415,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w13",
+      "start": 15326,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w20",
+      "start": 2178,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w20",
+      "start": 4027,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w20",
+      "start": 6599,
+      "exercise": "squat",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w20",
+      "start": 10093,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w20",
+      "start": 12592,
+      "exercise": "push_up",
+      "detected_windows": 11,
+      "accepted_candidates": 11,
+      "expected_for_audit_only": 10
+    },
+    {
+      "workout": "w20",
+      "start": 15603,
+      "exercise": "push_up",
+      "detected_windows": 10,
+      "accepted_candidates": 10,
+      "expected_for_audit_only": 10
+    }
+  ]
+}

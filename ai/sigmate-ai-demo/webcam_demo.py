@@ -1,8 +1,4 @@
-"""Pose-only webcam demo.
-
-The repetition counter is rule-based. TCN, ST-GCN, and DTW are not used.
-Quit with q or Esc. Reset with r. Switch exercise with 1 (push-up) and 2 (squat).
-"""
+"""MM-Fit reference coach with video recording; legacy rule mode remains available."""
 
 import argparse
 import sys
@@ -20,6 +16,8 @@ from sigmate_ai.counting import RepCounter
 from sigmate_ai.drawing import draw_landmarks, draw_status, font_warning
 from sigmate_ai.exercises import EXERCISES
 from sigmate_ai.model_asset import ensure_model
+
+DEMO_ROOT = Path(__file__).resolve().parent
 from sigmate_ai.pose_session import load_runtime, make_landmarker
 
 
@@ -32,12 +30,14 @@ def _quiet_opencv() -> None:
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Sigmate pose-only 웹캠 데모")
+    parser = argparse.ArgumentParser(description="Sigmate MM-Fit 모범 대조 코치")
     parser.add_argument("--camera", type=int, default=0)
     parser.add_argument("--list-cameras", action="store_true")
     parser.add_argument("--exercise", choices=tuple(EXERCISES), default="push_up")
-    parser.add_argument("--counter", choices=["rule", "tcn", "stgcn", "dtw"], default="rule")
+    parser.add_argument("--counter", choices=["rule", "tcn", "stgcn", "dtw"], default="dtw")
     parser.add_argument("--self-check", action="store_true")
+    from sigmate_ai.coach.video import add_arguments
+    add_arguments(parser, DEMO_ROOT)
     return parser.parse_args(argv)
 
 
@@ -77,6 +77,16 @@ def main(argv: list[str] | None = None) -> int:
         found = list_cameras()
         print("cameras=" + (",".join(str(index) for index in found) if found else "none"))
         return 0
+    if args.counter == "dtw" or args.source is not None or args.pose_replay is not None:
+        if args.counter != "dtw":
+            print("--source/--pose-replay requires --counter dtw", file=sys.stderr)
+            return 2
+        from sigmate_ai.coach.video import run
+        try:
+            return run(args)
+        except (OSError, RuntimeError, ValueError, cv2.error) as exc:
+            print(str(exc), file=sys.stderr)
+            return 1
     rejected = _reject_unavailable_counter(args.counter)
     if rejected is not None:
         return rejected

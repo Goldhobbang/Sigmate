@@ -1,0 +1,12 @@
+{
+  "mode": "geometric synthetic hips-sag video + pose replay",
+  "frames": 428,
+  "hips_sag_cue_frames": 392,
+  "first_cue_frame": 3,
+  "highlighted_joints": [
+    "left_hip",
+    "right_hip"
+  ],
+  "count": 11,
+  "expected_count": 11
+}

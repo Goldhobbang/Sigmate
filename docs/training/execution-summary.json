@@ -1,0 +1,13 @@
+{
+  "started_utc": "2026-11-28T19:26:00+00:00",
+  "checked_utc": "2026-11-28T19:44:17.908414+00:00",
+  "elapsed_seconds": 1097.908391237259,
+  "disk_bytes": 5729817600,
+  "disk_cap_bytes": 15000000000,
+  "rounds_completed": 5,
+  "selected_round": 2,
+  "tests": "8 passed; pip check clean; Korean glyph and red overlay pixel checks passed",
+  "push": "unavailable: existing GitHub HTTPS authentication not configured; no new auth created",
+  "pod_stop": "manual required: current RUNPOD_POD_ID unavailable; no Pod control attempted",
+  "base_commit": "6cd86db18c55da4342268a9709eab0d40b8a0e69"
+}

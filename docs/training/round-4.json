@@ -1,0 +1,103 @@
+{
+  "config": {
+    "round": 4,
+    "change": "Normal envelope only: k 3.0 -> 2.5",
+    "adaptive": true,
+    "min_range": 12,
+    "k": 2.5,
+    "robust": false
+  },
+  "validation": {
+    "counting": {
+      "squat": {
+        "sets": 3,
+        "mae": 0.0,
+        "exact_set_accuracy": 1.0,
+        "expected_reps": 30,
+        "predicted_reps": 30
+      },
+      "push_up": {
+        "sets": 3,
+        "mae": 0.0,
+        "exact_set_accuracy": 1.0,
+        "expected_reps": 27,
+        "predicted_reps": 27
+      },
+      "all": {
+        "sets": 6,
+        "mae": 0.0,
+        "exact_set_accuracy": 1.0,
+        "expected_reps": 57,
+        "predicted_reps": 57
+      }
+    },
+    "synthetic_bad": {
+      "samples": 265,
+      "macro_f1": 0.6260504201680673,
+      "micro_f1": 0.7016706443914081,
+      "by_type": {
+        "shallow": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "knees_in": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "torso_lean": {
+          "tp": 30,
+          "fp": 8,
+          "fn": 0,
+          "f1": 0.8823529411764706,
+          "precision": 0.7894736842105263,
+          "recall": 1.0
+        },
+        "short_rom": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 29,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "hips_sag": {
+          "tp": 29,
+          "fp": 58,
+          "fn": 0,
+          "f1": 0.5,
+          "precision": 0.3333333333333333,
+          "recall": 1.0
+        },
+        "hips_high": {
+          "tp": 29,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "elbows_out": {
+          "tp": 29,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "candidate_normal_false_positive_rate": 0.4067796610169492,
+      "joint_precision": 0.7051792828685259,
+      "joint_recall": 0.75,
+      "joint_f1": 0.7268993839835729
+    }
+  },
+  "seconds": 2.911208376986906
+}

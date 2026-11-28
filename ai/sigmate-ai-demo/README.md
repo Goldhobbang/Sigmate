@@ -16,3 +16,15 @@ python webcam_demo.py --exercise push_up --camera 0
 `q` 또는 Esc는 종료, `r`은 횟수 초기화, `1`은 푸시업, `2`는 스쿼트다. 검출이 불안정하면 횟수와 피드백을 보류한다. 화면에 나오는 FPS는 그 실행에서 측정한 값이다.
 
 모델 파일은 `models/`에 받으며 Git에 커밋하지 않는다. `data/`, `checkpoints/`, `outputs/`도 커밋하지 않는다. 라벨 매니페스트 없이 `src/sigmate_ai/tcn/train.py`를 실행하면 체크포인트를 만들지 않는다.
+
+## MM-Fit DTW coach
+
+The default mode now loads small references in `artifacts/mmfit`. Use
+`--exercise push_up|squat --source path.mp4 --headless --output-dir NEW_DIRECTORY`
+for video, or `--camera 0` for a webcam. Supply `--font` for a Korean font if
+the operating system has none. Each session saves an overlay MP4, per-frame
+JSONL, repetition JSON and CSV. `--counter rule` retains the old counter.
+Install `requirements-coach.txt` in a dedicated venv. See
+[the training record](../../docs/training/README.md) for full commands,
+participant-disjoint metrics and unresolved depth/ROM detection failures.
+This supersedes earlier statements here that DTW/video recording is unavailable.

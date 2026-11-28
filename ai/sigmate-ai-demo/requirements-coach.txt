@@ -1,0 +1,7 @@
+# Python 3.12; direct dependencies tested in the dedicated RunPod venv.
+numpy==2.5.5
+scipy==1.18.1
+mediapipe==1.2.3
+opencv-contrib-python==5.1.0.95
+pillow==13.0.0
+pytest==9.2.0

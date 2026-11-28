@@ -1,0 +1,30 @@
+[
+  {
+    "exercise": "squat",
+    "mode": "MM-Fit pose replay; not camera pose accuracy",
+    "expected_reps": 10,
+    "count": 10,
+    "frames": 451,
+    "processing_fps": 86.80352544258604,
+    "session": "/workspace/training/sessions/squat-replay-e2e",
+    "workout": "w00",
+    "subject": 2
+  },
+  {
+    "exercise": "push_up",
+    "mode": "MM-Fit pose replay; not camera pose accuracy",
+    "expected_reps": 11,
+    "count": 11,
+    "frames": 428,
+    "processing_fps": 84.81759340948555,
+    "session": "/workspace/training/sessions/push_up-replay-e2e",
+    "workout": "w00",
+    "subject": 2
+  },
+  {
+    "mode": "MediaPipe on rendered skeleton (plumbing only)",
+    "frames": 90,
+    "processing_fps": 42.820597130760554,
+    "repetitions": 0
+  }
+]
