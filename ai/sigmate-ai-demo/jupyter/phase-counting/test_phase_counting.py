@@ -164,5 +164,29 @@ class CountingTests(unittest.TestCase):
         for i,a in enumerate(sequence):counter.update(a,i/10)
         self.assertEqual(counter.count,0)
 
+    def test_fast_complete_rep_uses_top_transition_period(self):
+        # A descending joint remains confidently high for part of the movement.
+        # Measuring from its LAST high frame incorrectly rejects this full rep.
+        for exercise in STATES:
+            c,_=self.play([170.]*15+[150.,120.]+[70.]*3+[120.,150.]+[170.]*10,exercise=exercise)
+            self.assertEqual(c.count,1)
+            self.assertLess(c.events[0]['active_window_seconds'],c.config.minimum_cycle_seconds)
+            self.assertGreaterEqual(c.events[0]['transition_period_seconds'],c.config.minimum_cycle_seconds)
+
+    def test_repeated_subminimum_transition_periods_are_rejected(self):
+        config=CounterConfig(smoothing_time_constant=.001,maximum_angle_speed_degrees_per_second=20000.)
+        c=PhaseCounter(self.model(),config)
+        sequence=([170.]*3+[80.]*3)*8+[170.]*3
+        for i,a in enumerate(sequence):c.update(a,i/20.)
+        self.assertEqual(c.count,0)
+
+    def test_cycle_period_anchor_is_cleared_after_interruption(self):
+        c,_=self.play([170.]*30)
+        self.assertIsNotNone(c.high_transition_time)
+        c.interrupt()
+        self.assertIsNone(c.high_transition_time)
+        for i,a in enumerate([80.]*15+[170.]*15):c.update(a,3.+i/15.)
+        self.assertEqual(c.count,0)
+
 
 if __name__=='__main__':unittest.main(verbosity=2)

@@ -4,10 +4,12 @@ import hashlib,json,math
 import numpy as np
 from phase_features import AngleObserver,ActorContinuity,archive_observations
 from phase_model import PhaseModel
-from phase_counter import PhaseCounter
+from phase_counter import PhaseCounter,COUNTER_VERSION
 
 POSE_SHA256='59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a'
-PIPELINE_VERSION='side-actor-angle-lite-v2'
+PIPELINE_VERSION='side-actor-angle-lite-v3'
+SUPPORTED_ARCHIVE_VERSIONS=('side-actor-angle-lite-v2',PIPELINE_VERSION)
+DEFAULT_SAMPLE_FPS=15.
 DEFAULT_POSE=Path(__file__).parent/'pose_landmarker_lite.task'
 
 
@@ -64,10 +66,12 @@ class PoseExtractor:
         return dict(image=p,visibility=vis,presence=pres,detected=True,selected_boxes=box.astype(np.float32),identity_break=bool(interrupted),pose_counts=len(result.pose_landmarks))
 
 
-def extract_video(video,exercise,destination,*,pose_model=DEFAULT_POSE,sample_fps=10.,progress=None):
+def extract_video(video,exercise,destination,*,pose_model=DEFAULT_POSE,sample_fps=DEFAULT_SAMPLE_FPS,progress=None):
     import cv2
     cv2.setNumThreads(1);video=Path(video);destination=Path(destination)
-    cap=cv2.VideoCapture(str(video))
+    cap=cv2.VideoCapture(str(video),cv2.CAP_FFMPEG,[cv2.CAP_PROP_N_THREADS,1]) if hasattr(cv2,'CAP_PROP_N_THREADS') else cv2.VideoCapture(str(video))
+    if not cap.isOpened():
+        cap.release();cap=cv2.VideoCapture(str(video))
     if not cap.isOpened():raise ValueError('Video cannot be opened')
     fps=float(cap.get(cv2.CAP_PROP_FPS));width=cap.get(cv2.CAP_PROP_FRAME_WIDTH);height=cap.get(cv2.CAP_PROP_FRAME_HEIGHT)
     if not (math.isfinite(fps) and fps>0 and width>0 and height>0 and 0<sample_fps<=60):cap.release();raise ValueError('Invalid video metadata or sample FPS')
@@ -97,7 +101,8 @@ def extract_video(video,exercise,destination,*,pose_model=DEFAULT_POSE,sample_fp
 def count_archive(path,model,*,view='side'):
     if view!='side':raise ValueError('This model requires a side-view confirmation')
     with np.load(path,allow_pickle=False) as z:
-        if str(z['pipeline_version'])!=PIPELINE_VERSION or str(z['pose_model_sha256'])!=POSE_SHA256 or str(z['exercise'])!=model.exercise:raise ValueError('Pose archive contract mismatch')
+        if str(z['pipeline_version']) not in SUPPORTED_ARCHIVE_VERSIONS or str(z['pose_model_sha256'])!=POSE_SHA256 or str(z['exercise'])!=model.exercise:raise ValueError('Pose archive contract mismatch')
+        extraction_pipeline=str(z['pipeline_version']);sample_fps=float(z['fps']) if 'fps' in z.files else None
     angles,times,confidence,sides,breaks=archive_observations(path,model.exercise)
     counter=PhaseCounter(model);timeline=[];observer_side=None
     for i,t in enumerate(times):
@@ -112,7 +117,8 @@ def count_archive(path,model,*,view='side'):
                 observed_frames=valid,total_frames=len(times),observed_fraction=valid/max(len(times),1),
                 model_sha256=model.sha256,training_method='unsupervised_two_component_gmm',
                 phase_accuracy_measured=False,count_accuracy_measured=False,
-                counting_rule=[model.labels[1],model.labels[0],model.labels[1]])
+                counting_rule=[model.labels[1],model.labels[0],model.labels[1]],
+                counter_version=COUNTER_VERSION,extraction_pipeline=extraction_pipeline,sample_fps=sample_fps)
 
 
 def annotate_video(video,result,destination):

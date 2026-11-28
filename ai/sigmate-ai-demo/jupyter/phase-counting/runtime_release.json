@@ -1,0 +1,19 @@
+{
+  "release": "1.1.0",
+  "updated_date": "2026-11-28",
+  "counter_version": "complete-cycle-period-v2",
+  "extraction_pipeline": "side-actor-angle-lite-v3",
+  "default_sample_fps": 15.0,
+  "state_model_weights_refit": false,
+  "state_model_weights_unchanged_from": "ef6f544e9c3760206af2461f8b8bcaa5201e19d8",
+  "fitted_state_model_sha256": {
+    "squat": "c9c7caa8bcea7d09577686a57439cf03db084d0947d26bb9619292c8743bd1d0",
+    "push_up": "013718e6f9a0dd184a95b156dfc0bd651cb46a2c7f2d5d6e559609306c9fefe8"
+  },
+  "changes": [
+    "Separate confirmed top-transition period from active-window duration",
+    "Sample at up to15 FPS instead of10 FPS",
+    "Keep Lite model, joint confidence, identity reset and state confirmation requirements"
+  ],
+  "interpretation": "This release improves pose sampling and repetition counting; it does not claim improved per-frame phase-classifier accuracy."
+}

@@ -3,6 +3,7 @@ from dataclasses import dataclass,asdict
 import math
 from phase_model import STATES
 
+COUNTER_VERSION='complete-cycle-period-v2'
 
 @dataclass(frozen=True)
 class CounterConfig:
@@ -31,7 +32,7 @@ class PhaseCounter:
 
     def _clear_cycle(self):
         self.state=None;self.pending=None;self.pending_since=None;self.pending_observations=0
-        self.stage='await_start';self.cycle_start=None;self.low_time=None
+        self.stage='await_start';self.cycle_start=None;self.low_time=None;self.high_transition_time=None
         self.smoothed=None;self.previous_raw=None;self.previous_raw_time=None
 
     def interrupt(self):
@@ -79,11 +80,15 @@ class PhaseCounter:
                 if candidate==self.high:
                     if self.stage=='await_finish':
                         elapsed=t-self.cycle_start
-                        if c.minimum_cycle_seconds<=elapsed<=c.maximum_cycle_seconds:
-                            self.count+=1;event=dict(count=self.count,start_seconds=self.cycle_start,bottom_seconds=self.low_time,end_seconds=t,cycle=[self.high,self.low,self.high])
+                        # Top-to-top confirmation period includes the descent that
+                        # precedes loss of high-state confidence. The active window
+                        # is shorter and must not be used as the minimum period.
+                        period=t-self.high_transition_time if self.high_transition_time is not None else elapsed
+                        if period>=c.minimum_cycle_seconds and elapsed<=c.maximum_cycle_seconds:
+                            self.count+=1;event=dict(count=self.count,start_seconds=self.cycle_start,bottom_seconds=self.low_time,end_seconds=t,cycle=[self.high,self.low,self.high],transition_period_seconds=period,active_window_seconds=elapsed)
                             self.events.append(event)
                         else:reason='cycle_duration_rejected'
-                    self.stage='await_low';self.cycle_start=t;self.low_time=None
+                    self.stage='await_low';self.cycle_start=t;self.low_time=None;self.high_transition_time=t
                 elif self.stage=='await_low':
                     self.stage='await_finish';self.low_time=t
         if self.stage=='await_low' and candidate==self.high and self.state==self.high:
@@ -104,6 +109,6 @@ class PhaseCounter:
                     probabilities=prediction['probabilities'] if prediction else None,
                     observation_valid=prediction is not None,confident_observation=confident,
                     angle_degrees=raw,smoothed_angle_degrees=self.smoothed,reason=reason,
-                    confidence_is_calibrated=False)
+                    confidence_is_calibrated=False,counter_version=COUNTER_VERSION)
 
     def configuration(self):return asdict(self.config)

@@ -80,5 +80,12 @@
     }
   ],
   "distinct_phase_models": 2,
-  "total_distinct_trained_models": 7
+  "total_distinct_trained_models": 7,
+  "phase_counting_runtime": {
+    "release": "1.1.0",
+    "counter_version": "complete-cycle-period-v2",
+    "default_sample_fps": 15,
+    "weights_refit": false,
+    "metadata": "phase-counting/runtime_release.json"
+  }
 }

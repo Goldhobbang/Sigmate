@@ -1,5 +1,5 @@
 {
-  "counter_behavior_tests": 23,
+  "counter_behavior_tests": 26,
   "passed": true,
   "portable_model_probability_parity": true,
   "model_files": {
@@ -10,5 +10,10 @@
   "original_videos_modified": false,
   "phase_accuracy": null,
   "count_accuracy": null,
-  "notebook_schema_validated": true
+  "notebook_schema_validated": true,
+  "runtime_release": "1.1.0",
+  "paired_source_video_comparisons": 14,
+  "deployed_replay_parity": true,
+  "state_model_weights_unchanged": true,
+  "jupyter_runtime_verified": true
 }

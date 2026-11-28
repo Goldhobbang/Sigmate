@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-11-28T05:10:18.560054+00:00",
+  "interface": "Local JupyterLab; fresh kernel; exercise selector, server video path and analyze button",
+  "cases": [
+    {
+      "exercise": "squat",
+      "subject_id": "005",
+      "count": 18,
+      "labels": [
+        "sit",
+        "stand"
+      ],
+      "observed_fraction": 0.7062634989200864,
+      "sample_fps": 15.0,
+      "extraction_pipeline": "side-actor-angle-lite-v3",
+      "counter_version": "complete-cycle-period-v2",
+      "model_sha256": "c9c7caa8bcea7d09577686a57439cf03db084d0947d26bb9619292c8743bd1d0",
+      "fresh_video_extraction": true,
+      "jupyter_button_clicked": true,
+      "completion_and_count_visibly_verified": true,
+      "cached_replay_timeline_parity": true,
+      "annotated_video_created": true,
+      "browser_playback_verified": false
+    },
+    {
+      "exercise": "push_up",
+      "subject_id": "014",
+      "count": 14,
+      "labels": [
+        "down",
+        "up"
+      ],
+      "observed_fraction": 0.9181818181818182,
+      "sample_fps": 15.0,
+      "extraction_pipeline": "side-actor-angle-lite-v3",
+      "counter_version": "complete-cycle-period-v2",
+      "model_sha256": "013718e6f9a0dd184a95b156dfc0bd651cb46a2c7f2d5d6e559609306c9fefe8",
+      "fresh_video_extraction": true,
+      "jupyter_button_clicked": true,
+      "completion_and_count_visibly_verified": true,
+      "cached_replay_timeline_parity": true,
+      "annotated_video_created": true,
+      "browser_playback_verified": false
+    }
+  ]
+}

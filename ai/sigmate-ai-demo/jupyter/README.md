@@ -9,6 +9,8 @@
 | [repetition-analysis](repetition-analysis/README.ko.md) | 푸시업 측면 v1, 푸시업 반복 v2 실험 | `Sigmate_Pushup_Repetition_Model.ipynb` |
 | [trained-models-v2](trained-models-v2/) | 이전 푸시업·스쿼트 v2 보관본 | `Sigmate_Model_Ready.ipynb` |
 
+상태·횟수 모델은 개선판 1.1.0을 제공합니다. 학습 가중치를 보존하면서 빠른 반복 누락 처리와 영상 분석 간격을 수정했습니다. [영상별 개선 전후 결과](phase-counting/evaluation/RESULTS.md)에 남은 누락과 검증 범위를 함께 기록했습니다.
+
 실제 모델 파일은 다음과 같습니다.
 
 - `improved-models/sigmate_models_improved_v1/push_up.torchscript.pt`

@@ -1,0 +1,89 @@
+{
+  "frozen_at_utc": "2026-11-28T04:51:02.459474+00:00",
+  "selection": "Lite pose model unchanged; sample at min(source_fps,15); causal high-transition period counter; existing conservative side reset unchanged",
+  "counter_sha256": "ebe034edfdfc136c54ec0286a3db14975dbd2cfedf9cee551eaafe39cfe4394b",
+  "reserved_subjects": [
+    "011",
+    "021"
+  ],
+  "reserved_labels_inspected": false,
+  "phase_gmm_weights_refit": false,
+  "phase_gmm_checksums": {
+    "squat": "c9c7caa8bcea7d09577686a57439cf03db084d0947d26bb9619292c8743bd1d0",
+    "push_up": "013718e6f9a0dd184a95b156dfc0bd651cb46a2c7f2d5d6e559609306c9fefe8"
+  },
+  "selection_reasons": [
+    "15 FPS reduced development undercounts without any observed development count regression",
+    "Full pose model regressed squat008 from11 to6 so not adopted",
+    "Lower confidence/instant side switching had no consistent benefit so not adopted"
+  ],
+  "reference_provenance": "Assistant visual review of uniformly sampled frames; NOT expert ground truth; ranges retain ambiguous final motion",
+  "development": [
+    {
+      "exercise": "squat",
+      "subject_id": "001",
+      "reference_count_min": 19,
+      "reference_count_max": 19,
+      "role": "training_diagnostic",
+      "baseline_count": 0,
+      "candidate_count": 2,
+      "baseline_observed_fraction": 0.3,
+      "candidate_observed_fraction": 0.3173277661795407
+    },
+    {
+      "exercise": "squat",
+      "subject_id": "002",
+      "reference_count_min": 13,
+      "reference_count_max": 14,
+      "role": "development",
+      "baseline_count": 4,
+      "candidate_count": 7,
+      "baseline_observed_fraction": 0.7916666666666666,
+      "candidate_observed_fraction": 0.7922912205567452
+    },
+    {
+      "exercise": "squat",
+      "subject_id": "008",
+      "reference_count_min": 14,
+      "reference_count_max": 14,
+      "role": "development",
+      "baseline_count": 11,
+      "candidate_count": 11,
+      "baseline_observed_fraction": 0.5923566878980892,
+      "candidate_observed_fraction": 0.5753715498938429
+    },
+    {
+      "exercise": "squat",
+      "subject_id": "014",
+      "reference_count_min": 16,
+      "reference_count_max": 16,
+      "role": "development",
+      "baseline_count": 10,
+      "candidate_count": 14,
+      "baseline_observed_fraction": 0.7412140575079872,
+      "candidate_observed_fraction": 0.7148936170212766
+    },
+    {
+      "exercise": "push_up",
+      "subject_id": "002",
+      "reference_count_min": 12,
+      "reference_count_max": 12,
+      "role": "development",
+      "baseline_count": 12,
+      "candidate_count": 12,
+      "baseline_observed_fraction": 0.9615384615384616,
+      "candidate_observed_fraction": 0.9572649572649573
+    },
+    {
+      "exercise": "push_up",
+      "subject_id": "014",
+      "reference_count_min": 16,
+      "reference_count_max": 17,
+      "role": "development",
+      "baseline_count": 10,
+      "candidate_count": 14,
+      "baseline_observed_fraction": 0.9181818181818182,
+      "candidate_observed_fraction": 0.9181818181818182
+    }
+  ]
+}
