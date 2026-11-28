@@ -14,9 +14,22 @@
 - iOS: 지원 15–27, CI 테스트 18과 26, 14 이하는 미지원.
 - Windows: 지원 10과 11. CI 테스트는 10.
 
-생성한 프로젝트의 Android `minSdk`는 24, iOS `IPHONEOS_DEPLOYMENT_TARGET`은 15.0이다. 이 환경에는 Android SDK와 Xcode가 없어 스토어용 바이너리는 만들지 못했다. 웹 릴리스 빌드와 `flutter analyze`는 실행했다.
+생성한 프로젝트의 Android `minSdk`는 24, iOS `IPHONEOS_DEPLOYMENT_TARGET`은 15.0이다. 이전 Linux 확인에서는 Android·iOS 빌드를 하지 않았다. 2026-11-12 Windows 확인에서 Android debug APK를 빌드했으며, iOS 아카이브는 macOS와 Xcode가 없어 만들지 않았다.
 
 Flutter 3.50을 stable로 보지 않는다. 이 날 stable 채널이 가리킨 SDK는 3.47.9다.
+
+### 카메라 플러그인 (2026-11-12 추가 조사)
+
+공식 Flutter 카메라 레시피와 pub.dev의 [`camera`](https://pub.dev/packages/camera) 패키지 문서를 확인했다. 조사 시점의 최신 안정 버전은 `0.12.2`이며, 패키지 메타데이터는 Dart `^3.12.0`, Flutter `>=3.44.0`을 요구한다. 저장소가 기준으로 삼는 Dart 3.13.7 / Flutter 3.47.9와 호환된다. 이 버전은 Android API 24+, iOS 13+, Web을 지원한다.
+
+세션 미리보기 용도로 공식 Flutter 플러그인을 선택했다. `enableAudio: false`로 마이크를 열지 않으며, 앱 자체는 이미지·비디오 저장이나 프레임 분석을 하지 않는다. 권한 요청은 카메라 초기화 시 플러그인에 맡기고, 앱 화면에서 거부 및 접근 실패 안내를 제공한다. 패키지는 앱이 카메라 컨트롤러의 생명주기를 직접 관리해야 하므로 비활성화 때 해제하고 복귀 때 재초기화한다.
+
+출처:
+
+- Flutter 공식 레시피: https://docs.flutter.dev/cookbook/plugins/picture-using-camera
+- 플러그인 및 권한 / 생명주기 안내: https://pub.dev/packages/camera
+
+현재 Windows 개발 세션에서 Flutter 3.47.9 / Dart 3.13.7을 실행했고, `flutter analyze`와 Android debug APK 빌드가 통과했다. Android SDK에 부족했던 NDK, Build-Tools, API 35, CMake 구성요소는 빌드 중 SDK 도구가 설치했다. 연결된 Android 기기가 없어 권한 요청과 미리보기는 실행 확인하지 않았다. `flutter doctor -v`는 cmdline-tools 누락을 계속 보고한다.
 
 ## FastAPI, Pydantic, SQLAlchemy, Alembic, PostgreSQL
 

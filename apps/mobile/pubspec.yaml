@@ -1,5 +1,5 @@
 name: sigmate
-description: "Sigmate 운동 기록 앱. 온디바이스 자세 분석은 아직 연결되어 있지 않습니다."
+description: "Sigmate 운동 기록 앱. MediaPipe 관절 추정과 규칙 기반 반복 측정을 사용합니다."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -28,8 +28,10 @@ environment:
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
 dependencies:
+  camera: ^0.12.2
   flutter:
     sdk: flutter
+  permission_handler: ^12.0.1
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
@@ -37,6 +39,7 @@ dependencies:
   http: ^1.6.0
   provider: ^6.1.5+1
   shared_preferences: ^2.5.6
+  flutter_pose_detection: 0.4.1
 dev_dependencies:
   flutter_test:
     sdk: flutter

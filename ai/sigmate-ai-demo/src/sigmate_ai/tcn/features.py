@@ -16,8 +16,18 @@ _REJECTED_LABEL_SETS = (
 
 
 def load_contract(path: Path) -> dict:
-    contract = json.loads(path.read_text(encoding="utf-8"))
+    contract = _read_contract(path.resolve(), set())
     validate_contract(contract)
+    return contract
+
+
+def _read_contract(path: Path, parents: set[Path]) -> dict:
+    if path in parents:
+        raise ValueError("모델 설정의 extends가 순환합니다.")
+    contract = json.loads(path.read_text(encoding="utf-8"))
+    base = contract.pop("extends", None)
+    if base is not None:
+        contract = {**_read_contract((path.parent / base).resolve(), parents | {path}), **contract}
     return contract
 
 
@@ -29,8 +39,15 @@ def validate_contract(contract: dict) -> None:
         raise ValueError("labels가 비어 있습니다.")
     if set(labels) in _REJECTED_LABEL_SETS:
         raise ValueError("이진 정상/비정상 라벨은 관절별 오류 위치로 사용하지 않습니다.")
-    if contract.get("label_scope") != "sequence":
-        raise ValueError("현재 로더는 sequence 단위 라벨만 읽습니다.")
+    if len(set(labels)) != len(labels):
+        raise ValueError("단계 라벨이 중복되었습니다.")
+    if contract.get("label_scope") not in {"sequence", "frame"}:
+        raise ValueError("label_scope는 sequence 또는 frame이어야 합니다.")
+    if contract["label_scope"] == "frame":
+        if labels != ["ready", "descending", "bottom", "ascending"]:
+            raise ValueError("프레임 단위 단계 라벨의 순서가 다릅니다.")
+        if not 1 <= contract["sample_hz"] <= 120 or not 0 < contract["max_sample_age_ms"] <= 1000:
+            raise ValueError("샘플링 주기 또는 관절 유효 시간이 올바르지 않습니다.")
     window = int(contract["window"])
     stride = int(contract["stride"])
     if window < 2 or stride < 1:
@@ -74,7 +91,6 @@ def normalize_world(sequence: np.ndarray) -> np.ndarray:
 
 
 def feature_matrix(sequence: np.ndarray, contract: dict) -> np.ndarray:
-    validate_contract(contract)
     scaled = normalize_world(sequence)
     columns = []
     for name in contract["feature_joints"]:
@@ -91,6 +107,10 @@ def feature_matrix(sequence: np.ndarray, contract: dict) -> np.ndarray:
     if angle_columns:
         return np.concatenate([joint_block, *angle_columns], axis=1)
     return joint_block
+
+
+def input_size(contract: dict) -> int:
+    return len(contract["feature_joints"]) * 3 + len(contract["angles"])
 
 
 def sliding_windows(features: np.ndarray, window: int, stride: int) -> np.ndarray:

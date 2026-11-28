@@ -25,6 +25,7 @@ class ExerciseSession {
     required this.exercise,
     required this.startedAt,
     required this.endedAt,
+    required this.durationSeconds,
     required this.repetitionCount,
     required this.repetitionCountSource,
     required this.notes,
@@ -35,22 +36,61 @@ class ExerciseSession {
   final String exercise;
   final DateTime startedAt;
   final DateTime? endedAt;
+  final int durationSeconds;
   final int? repetitionCount;
   final String repetitionCountSource;
   final String? notes;
   final DateTime createdAt;
 
   factory ExerciseSession.fromJson(Map<String, dynamic> json) {
+    final startedAt = DateTime.parse(json['started_at'] as String);
+    final endedAt = json['ended_at'] == null
+        ? null
+        : DateTime.parse(json['ended_at'] as String);
+    final rawDuration = json['duration_seconds'];
     return ExerciseSession(
       id: json['id'] as String,
       exercise: json['exercise'] as String,
-      startedAt: DateTime.parse(json['started_at'] as String),
-      endedAt: json['ended_at'] == null ? null : DateTime.parse(json['ended_at'] as String),
+      startedAt: startedAt,
+      endedAt: endedAt,
+      durationSeconds: rawDuration is int
+          ? rawDuration
+          : endedAt == null
+          ? 0
+          : endedAt.difference(startedAt).inSeconds,
       repetitionCount: json['repetition_count'] as int?,
       repetitionCountSource: json['repetition_count_source'] as String,
       notes: json['notes'] as String?,
       createdAt: DateTime.parse(json['created_at'] as String),
     );
+  }
+
+  factory ExerciseSession.fromDraft(String id, SessionDraft draft) {
+    return ExerciseSession(
+      id: id,
+      exercise: draft.exercise,
+      startedAt: draft.startedAt,
+      endedAt: draft.endedAt,
+      durationSeconds: draft.durationSeconds,
+      repetitionCount: draft.repetitionCount,
+      repetitionCountSource: draft.repetitionCountSource,
+      notes: draft.notes.trim().isEmpty ? null : draft.notes.trim(),
+      createdAt: DateTime.now().toUtc(),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'id': id,
+      'exercise': exercise,
+      'started_at': startedAt.toUtc().toIso8601String(),
+      'ended_at': endedAt?.toUtc().toIso8601String(),
+      'duration_seconds': durationSeconds,
+      'repetition_count': repetitionCount,
+      'repetition_count_source': repetitionCountSource,
+      'notes': notes,
+      'created_at': createdAt.toUtc().toIso8601String(),
+    };
   }
 }
 
@@ -59,14 +99,21 @@ class SessionDraft {
     required this.exercise,
     required this.startedAt,
     required this.endedAt,
+    required this.durationSeconds,
     required this.repetitionCount,
+    this.repetitionCountSource = 'manual',
     required this.notes,
   });
 
   final String exercise;
   final DateTime startedAt;
   final DateTime endedAt;
-  final int repetitionCount;
+  final int durationSeconds;
+  final int? repetitionCount;
+
+  /// `manual` when the user entered or corrected the count, `rule_based` when
+  /// the on-device angle rule produced it unchanged.
+  final String repetitionCountSource;
   final String notes;
 
   Map<String, dynamic> toJson() {
@@ -75,7 +122,7 @@ class SessionDraft {
       'started_at': startedAt.toUtc().toIso8601String(),
       'ended_at': endedAt.toUtc().toIso8601String(),
       'repetition_count': repetitionCount,
-      'repetition_count_source': 'manual',
+      'repetition_count_source': repetitionCountSource,
       'notes': notes.trim().isEmpty ? null : notes.trim(),
     };
   }

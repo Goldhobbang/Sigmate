@@ -5,8 +5,13 @@ The block follows the causal TCN layout described by Bai, Kolter, and Koltun
 data. Importing it requires PyTorch.
 """
 
+from pathlib import Path
+from pickle import UnpicklingError
+
 import torch
 from torch import nn
+
+from sigmate_ai.tcn.features import input_size
 
 
 class _Chomp1d(nn.Module):
@@ -43,6 +48,16 @@ class TemporalBlock(nn.Module):
 
 
 class ExerciseTCN(nn.Module):
+    @classmethod
+    def from_contract(cls, contract: dict) -> "ExerciseTCN":
+        return cls(
+            input_size=input_size(contract),
+            channels=contract["channels"],
+            num_classes=len(contract["labels"]),
+            kernel_size=contract["kernel_size"],
+            dropout=contract["dropout"],
+        )
+
     def __init__(
         self,
         input_size: int,
@@ -70,3 +85,22 @@ class ExerciseTCN(nn.Module):
 
     def forward(self, value: torch.Tensor) -> torch.Tensor:
         return self.classifier(self.network(value))
+
+
+def load_checkpoint(path: Path, contract: dict) -> tuple[ExerciseTCN, dict]:
+    try:
+        payload = torch.load(path, map_location="cpu", weights_only=True)
+    except (EOFError, UnpicklingError) as exc:
+        raise ValueError("체크포인트를 가중치 전용 형식으로 읽을 수 없습니다.") from exc
+    expected_labels = {label: index for index, label in enumerate(contract["labels"])}
+    if (
+        not isinstance(payload, dict)
+        or payload.get("contract") != contract
+        or payload.get("model_version") != contract["model_version"]
+        or payload.get("label_to_index") != expected_labels
+        or payload.get("input_size", input_size(contract)) != input_size(contract)
+    ):
+        raise ValueError("체크포인트의 TCN 모델 또는 전처리 설정이 일치하지 않습니다.")
+    model = ExerciseTCN.from_contract(contract)
+    model.load_state_dict(payload["state_dict"])
+    return model.eval(), payload

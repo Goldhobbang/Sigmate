@@ -1,0 +1,12 @@
+{
+  "extends": "tcn_pushup_v2.json",
+  "model_version": "tcn-squat-v2",
+  "exercise": "squat",
+  "feature_joints": ["left_shoulder", "right_shoulder", "left_hip", "right_hip", "left_knee", "right_knee", "left_ankle", "right_ankle"],
+  "angles": [
+    {"name": "left_knee", "points": ["left_hip", "left_knee", "left_ankle"]},
+    {"name": "right_knee", "points": ["right_hip", "right_knee", "right_ankle"]},
+    {"name": "left_hip", "points": ["left_shoulder", "left_hip", "left_knee"]},
+    {"name": "right_hip", "points": ["right_shoulder", "right_hip", "right_knee"]}
+  ]
+}

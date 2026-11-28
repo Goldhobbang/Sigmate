@@ -1,3 +1,5 @@
+import 'package:sigmate/data/exercises.dart';
+
 String formatLocal(DateTime value) {
   final local = value.toLocal();
   String two(int number) => number.toString().padLeft(2, '0');
@@ -21,16 +23,17 @@ String formatDuration(Duration value) {
 String sourceLabel(String source) {
   return switch (source) {
     'manual' => '직접 입력',
-    'rule_based' => '규칙 기반 선언(서버 미검증)',
+    'rule_based' => '규칙 기반 자동 측정',
     'tcn' => 'TCN 선언(서버 미검증)',
     _ => source,
   };
 }
 
 String exerciseLabel(String apiValue) {
-  return switch (apiValue) {
-    'push_up' => '푸시업',
-    'squat' => '스쿼트',
-    _ => apiValue,
-  };
+  for (final exercise in exerciseCatalog) {
+    if (exercise.id == apiValue) {
+      return exercise.name;
+    }
+  }
+  return apiValue;
 }

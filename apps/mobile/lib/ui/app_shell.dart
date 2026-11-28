@@ -14,7 +14,7 @@ class AppShell extends StatelessWidget {
   Widget build(BuildContext context) {
     final controller = context.watch<AppController>();
     final wide = MediaQuery.sizeOf(context).width >= 840;
-    const pages = [
+    const destinations = [
       HomeScreen(),
       ExerciseSelectScreen(),
       HistoryScreen(),
@@ -38,22 +38,26 @@ class AppShell extends StatelessWidget {
               labelType: NavigationRailLabelType.all,
               destinations: [
                 for (final item in items)
-                  NavigationRailDestination(icon: Icon(item.$1), label: Text(item.$2)),
+                  NavigationRailDestination(
+                    icon: Icon(item.$1),
+                    label: Text(item.$2),
+                  ),
               ],
             ),
             const VerticalDivider(width: 1),
-            Expanded(child: pages[controller.tabIndex]),
+            Expanded(child: destinations[controller.tabIndex]),
           ],
         ),
       );
     }
     return Scaffold(
-      body: pages[controller.tabIndex],
+      body: destinations[controller.tabIndex],
       bottomNavigationBar: NavigationBar(
         selectedIndex: controller.tabIndex,
         onDestinationSelected: controller.setTab,
         destinations: [
-          for (final item in items) NavigationDestination(icon: Icon(item.$1), label: item.$2),
+          for (final item in items)
+            NavigationDestination(icon: Icon(item.$1), label: item.$2),
         ],
       ),
     );
