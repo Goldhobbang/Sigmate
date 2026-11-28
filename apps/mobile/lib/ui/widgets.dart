@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:sigmate/ui/settings_screen.dart';
 
 class SigmateAppBar extends StatelessWidget implements PreferredSizeWidget {

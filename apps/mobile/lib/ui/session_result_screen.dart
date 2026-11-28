@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:sigmate/core/format.dart';
 import 'package:sigmate/data/api_client.dart';
@@ -26,7 +26,9 @@ class _SessionResultScreenState extends State<SessionResultScreen> {
       _error = null;
     });
     try {
-      final saved = await context.read<AppController>().saveSession(widget.draft);
+      final saved = await context.read<AppController>().saveSession(
+        widget.draft,
+      );
       if (!mounted) {
         return;
       }
@@ -55,9 +57,14 @@ class _SessionResultScreenState extends State<SessionResultScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(exerciseLabel(draft.exercise), style: Theme.of(context).textTheme.headlineSmall),
+                  Text(
+                    exerciseLabel(draft.exercise),
+                    style: Theme.of(context).textTheme.headlineSmall,
+                  ),
                   const SizedBox(height: 8),
-                  Text('반복 ${draft.repetitionCount}회 · 출처 직접 입력'),
+                  Text(
+                    '반복 ${draft.repetitionCount}회 · 출처 ${draft.repetitionCountSource == 'manual' ? '직접 입력' : '온디바이스 관절 분석'}',
+                  ),
                   const SizedBox(height: 4),
                   Text('시작 ${formatLocal(draft.startedAt)}'),
                   Text('종료 ${formatLocal(draft.endedAt)}'),
@@ -70,6 +77,26 @@ class _SessionResultScreenState extends State<SessionResultScreen> {
             ),
             const SizedBox(height: 12),
             const NoticeBanner(message: '이 결과는 자세 점수나 의학적 판단이 아닙니다.'),
+            if (draft.summaryPath != null) ...[
+              const SizedBox(height: 12),
+              const Text('회차별 요약이 기기에 저장되었습니다. 영상은 저장하지 않습니다.'),
+              SelectableText(draft.summaryPath!),
+            ],
+            for (final rep in draft.repSummaries)
+              Card(
+                child: ListTile(
+                  title: Text(
+                    '${rep["rep"]}회 · DTW ${(rep["dtw_distance"] as num).toStringAsFixed(3)}',
+                  ),
+                  subtitle: Text(
+                    (rep['errors'] as List).isEmpty
+                        ? '검출된 오류 없음'
+                        : (rep['errors'] as List)
+                              .map((e) => e['cue'])
+                              .join('\n'),
+                  ),
+                ),
+              ),
             const SizedBox(height: 16),
             if (_savedId != null)
               Text('저장되었습니다. 기록 ID $_savedId')
@@ -80,7 +107,10 @@ class _SessionResultScreenState extends State<SessionResultScreen> {
               ),
             if (_error != null) ...[
               const SizedBox(height: 12),
-              Text(_error!, style: TextStyle(color: Theme.of(context).colorScheme.error)),
+              Text(
+                _error!,
+                style: TextStyle(color: Theme.of(context).colorScheme.error),
+              ),
             ],
           ],
         ),

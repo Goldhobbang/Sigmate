@@ -45,7 +45,9 @@ class ExerciseSession {
       id: json['id'] as String,
       exercise: json['exercise'] as String,
       startedAt: DateTime.parse(json['started_at'] as String),
-      endedAt: json['ended_at'] == null ? null : DateTime.parse(json['ended_at'] as String),
+      endedAt: json['ended_at'] == null
+          ? null
+          : DateTime.parse(json['ended_at'] as String),
       repetitionCount: json['repetition_count'] as int?,
       repetitionCountSource: json['repetition_count_source'] as String,
       notes: json['notes'] as String?,
@@ -61,6 +63,9 @@ class SessionDraft {
     required this.endedAt,
     required this.repetitionCount,
     required this.notes,
+    this.repetitionCountSource = 'manual',
+    this.repSummaries = const [],
+    this.summaryPath,
   });
 
   final String exercise;
@@ -68,6 +73,9 @@ class SessionDraft {
   final DateTime endedAt;
   final int repetitionCount;
   final String notes;
+  final String repetitionCountSource;
+  final List<Map<String, dynamic>> repSummaries;
+  final String? summaryPath;
 
   Map<String, dynamic> toJson() {
     return {
@@ -75,7 +83,7 @@ class SessionDraft {
       'started_at': startedAt.toUtc().toIso8601String(),
       'ended_at': endedAt.toUtc().toIso8601String(),
       'repetition_count': repetitionCount,
-      'repetition_count_source': 'manual',
+      'repetition_count_source': repetitionCountSource,
       'notes': notes.trim().isEmpty ? null : notes.trim(),
     };
   }

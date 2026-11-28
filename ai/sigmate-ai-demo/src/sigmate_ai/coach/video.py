@@ -76,7 +76,7 @@ class SessionWriter:
 def run(args):
     from sigmate_ai.model_asset import ensure_model
     from sigmate_ai.pose_session import make_landmarker,load_runtime
-    from sigmate_ai.drawing import draw_status,font_warning
+    from sigmate_ai.drawing import draw_status,font_warning,content_rect
     import mediapipe as mp
     ref_path=args.reference_dir/f"{args.exercise}.json"
     if not ref_path.is_file():
@@ -123,13 +123,14 @@ def run(args):
                     mp.Image(image_format=mp.ImageFormat.SRGB,data=rgb),timestamp)
                 poses=prediction.pose_landmarks or []
                 pose=mediapipe_pose(poses[0] if poses else [],width,height)
+            region=content_rect(frame)
             result=coach.update(pose)
             draw_skeleton(frame,pose,result["joints"])
             display_fps=(index+1)/max(time.perf_counter()-tick,1e-6)
             lines=[f'운동 {args.exercise}  DTW 모범 대조',
                    f'반복 {result["count"]}  구간 {result["phase"]}  FPS {display_fps:.1f}']
             lines+=result["cues"] or (["관절 검출을 기다립니다."] if not result["stable"] else ["동작을 이어가세요."])
-            draw_status(frame,lines)
+            draw_status(frame,lines,region)
             writer.write(frame,result,index,source_ms);index+=1
             if not args.headless:
                 cv2.imshow("Sigmate reference coach",frame)

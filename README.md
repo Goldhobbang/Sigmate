@@ -114,3 +114,13 @@ Python 데모의 기본 모드는 이제 `dtw`다. 푸시업·스쿼트 모범 �
 [docs/training/README.md](docs/training/README.md)를 따른다. 기존 문서의
 "DTW 미구현" 설명은 이 모드에는 해당하지 않는다. 깊이 부족·가동범위 부족
 검출은 이번 합성 평가에서 실패했으므로 신뢰할 수 있는 기능으로 표시하지 않는다.
+
+## Flutter 온디바이스 코치 v2
+
+`apps/mobile` 세션 화면에 ML Kit 카메라 분석, 모범 JSON 에셋, 실시간 카운트,
+관절 하이라이트·한글 큐와 회차별 로컬 JSON 요약을 연결했다. Debug 빌드에서는
+Android 영상 파일 입력도 선택할 수 있다. Python 코치는 짧은 포즈 단절,
+레터박스 텍스트, 측면 valgus 오탐과 깊이·ROM 판정을 수정했다.
+
+검증 범위·남은 오탐·실기기 및 APK 상태는
+[2차 작업 기록](docs/training/phase2/README.md)을 따른다.

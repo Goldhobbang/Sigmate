@@ -1,0 +1,368 @@
+{
+  "policy": "test once after train-only depth calibration; not tuned on these participants",
+  "metrics": {
+    "counting": {
+      "squat": {
+        "sets": 15,
+        "mae": 0.0,
+        "exact_set_accuracy": 1.0,
+        "expected_reps": 150,
+        "predicted_reps": 150
+      },
+      "push_up": {
+        "sets": 15,
+        "mae": 0.13333333333333333,
+        "exact_set_accuracy": 0.9333333333333333,
+        "expected_reps": 151,
+        "predicted_reps": 149
+      },
+      "all": {
+        "sets": 30,
+        "mae": 0.06666666666666667,
+        "exact_set_accuracy": 0.9666666666666667,
+        "expected_reps": 301,
+        "predicted_reps": 299
+      }
+    },
+    "synthetic_bad": {
+      "samples": 450,
+      "macro_f1": 0.7697112663513039,
+      "micro_f1": 0.75,
+      "by_type": {
+        "shallow": {
+          "tp": 49,
+          "fp": 29,
+          "fn": 1,
+          "f1": 0.765625,
+          "precision": 0.6282051282051282,
+          "recall": 0.98
+        },
+        "knees_in": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 10,
+          "f1": 0.8888888888888888,
+          "precision": 1.0,
+          "recall": 0.8
+        },
+        "torso_lean": {
+          "tp": 50,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "short_rom": {
+          "tp": 42,
+          "fp": 3,
+          "fn": 8,
+          "f1": 0.8842105263157894,
+          "precision": 0.9333333333333333,
+          "recall": 0.84
+        },
+        "hips_sag": {
+          "tp": 50,
+          "fp": 35,
+          "fn": 0,
+          "f1": 0.7407407407407407,
+          "precision": 0.5882352941176471,
+          "recall": 1.0
+        },
+        "hips_high": {
+          "tp": 47,
+          "fp": 13,
+          "fn": 3,
+          "f1": 0.8545454545454545,
+          "precision": 0.7833333333333333,
+          "recall": 0.94
+        },
+        "elbows_out": {
+          "tp": 16,
+          "fp": 60,
+          "fn": 34,
+          "f1": 0.25396825396825395,
+          "precision": 0.21052631578947367,
+          "recall": 0.32
+        }
+      },
+      "candidate_normal_false_positive_rate": 0.2,
+      "joint_precision": 0.817351598173516,
+      "joint_recall": 0.895,
+      "joint_f1": 0.8544152744630071
+    }
+  },
+  "counting_rows": [
+    {
+      "workout": "w00",
+      "subject": 2,
+      "exercise": "squat",
+      "start": 4040,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w00",
+      "subject": 2,
+      "exercise": "squat",
+      "start": 5435,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w00",
+      "subject": 2,
+      "exercise": "squat",
+      "start": 7200,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w00",
+      "subject": 2,
+      "exercise": "push_up",
+      "start": 8770,
+      "expected": 11,
+      "predicted": 11,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w00",
+      "subject": 2,
+      "exercise": "push_up",
+      "start": 11160,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w00",
+      "subject": 2,
+      "exercise": "push_up",
+      "start": 13620,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w05",
+      "subject": 2,
+      "exercise": "squat",
+      "start": 2830,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w05",
+      "subject": 2,
+      "exercise": "squat",
+      "start": 3635,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w05",
+      "subject": 2,
+      "exercise": "squat",
+      "start": 5112,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w05",
+      "subject": 2,
+      "exercise": "push_up",
+      "start": 6353,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w05",
+      "subject": 2,
+      "exercise": "push_up",
+      "start": 7897,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w05",
+      "subject": 2,
+      "exercise": "push_up",
+      "start": 9365,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w12",
+      "subject": 3,
+      "exercise": "squat",
+      "start": 5812,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w12",
+      "subject": 3,
+      "exercise": "squat",
+      "start": 7213,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w12",
+      "subject": 3,
+      "exercise": "squat",
+      "start": 8965,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w12",
+      "subject": 3,
+      "exercise": "push_up",
+      "start": 10994,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w12",
+      "subject": 3,
+      "exercise": "push_up",
+      "start": 12370,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w12",
+      "subject": 3,
+      "exercise": "push_up",
+      "start": 13776,
+      "expected": 10,
+      "predicted": 8,
+      "absolute_error": 2
+    },
+    {
+      "workout": "w13",
+      "subject": 4,
+      "exercise": "squat",
+      "start": 5487,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w13",
+      "subject": 4,
+      "exercise": "squat",
+      "start": 6920,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w13",
+      "subject": 4,
+      "exercise": "squat",
+      "start": 9238,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w13",
+      "subject": 4,
+      "exercise": "push_up",
+      "start": 10513,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w13",
+      "subject": 4,
+      "exercise": "push_up",
+      "start": 12415,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w13",
+      "subject": 4,
+      "exercise": "push_up",
+      "start": 15326,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w20",
+      "subject": 9,
+      "exercise": "squat",
+      "start": 2178,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w20",
+      "subject": 9,
+      "exercise": "squat",
+      "start": 4027,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w20",
+      "subject": 9,
+      "exercise": "squat",
+      "start": 6599,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w20",
+      "subject": 9,
+      "exercise": "push_up",
+      "start": 10093,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w20",
+      "subject": 9,
+      "exercise": "push_up",
+      "start": 12592,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    },
+    {
+      "workout": "w20",
+      "subject": 9,
+      "exercise": "push_up",
+      "start": 15603,
+      "expected": 10,
+      "predicted": 10,
+      "absolute_error": 0
+    }
+  ],
+  "visibility_note": "Elbow flare is suppressed in side views; MM-Fit pushup test poses are predominantly side view. Raw synthetic F1 counts these as misses, not as successful detections."
+}

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:sigmate/ui/app_shell.dart';
 
 class SigmateApp extends StatelessWidget {

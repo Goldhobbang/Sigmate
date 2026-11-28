@@ -8046,5 +8046,11 @@
     "min_range": 18,
     "fraction": 0.35,
     "confirm": 2
+  },
+  "depth_calibration": {
+    "bottom_limit": 144.3301891945522,
+    "bottom_median": 105.51592453550678,
+    "rom_limit": 35.03091067963784,
+    "source": "train participants only; no expert quality labels"
   }
 }

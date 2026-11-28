@@ -2,7 +2,7 @@
 from pathlib import Path
 import json
 import numpy as np
-from .geometry import features, normalize, resample, dtw, dtw_features, primary, JOINTS, FEATURES
+from .geometry import features, normalize, resample, dtw, dtw_features, primary, JOINTS, FEATURES, fill_gaps
 
 # Direction is the signed feature residual relative to the aligned reference.
 RULES = {
@@ -19,6 +19,36 @@ RULES = {
  ],
 }
 FLOOR = np.array([8,8,8,8,10,10,7,8,.12,.18,.10])
+
+def finite_mean(values, axis=None):
+    a=np.asarray(values,float)
+    count=np.sum(np.isfinite(a),axis=axis)
+    total=np.sum(np.where(np.isfinite(a),a,0),axis=axis)
+    return np.divide(total,count,out=np.full(np.shape(total),np.nan),where=count>0)
+
+def frontal_view(pose):
+    p=np.asarray(pose,float)
+    s=(p[...,5,:]+p[...,6,:])/2
+    h=(p[...,11,:]+p[...,12,:])/2
+    torso=np.linalg.norm(s-h,axis=-1)
+    shoulder=np.linalg.norm(p[...,5,:]-p[...,6,:],axis=-1)
+    hips=np.linalg.norm(p[...,11,:]-p[...,12,:],axis=-1)
+    ratio=(shoulder+hips)/np.maximum(torso*2,1e-6)
+    # Unknown or profile projection cannot support valgus/elbow-width claims.
+    return np.isfinite(ratio) & (ratio>=.40)
+
+def depth_limit(reference):
+    f=primary(np.asarray(reference["feature_mean"],float),reference["exercise"])
+    calibrated=reference.get("depth_calibration")
+    return float(calibrated["bottom_limit"]) if calibrated else float(np.nanmin(f)+max(10.,.20*(np.nanmax(f)-np.nanmin(f))))
+
+def depth_error(pose,reference):
+    signal=primary(features(pose),reference["exercise"])
+    good=signal[np.isfinite(signal)]
+    if len(good)<4:return False
+    bottom=float(np.percentile(good,10));rom=float(np.percentile(good,90)-bottom)
+    c=reference.get("depth_calibration")
+    return bottom>depth_limit(reference) or bool(c and bottom>c["bottom_median"] and rom<c["rom_limit"])
 
 def json_safe(value):
     if isinstance(value,np.ndarray):return json_safe(value.tolist())
@@ -37,8 +67,8 @@ def build_reference(reps,exercise,k=3,robust=False):
     poses=np.array([resample(normalize(r)) for r in reps])
     fs=np.array([resample(features(r)) for r in reps])
     # Initial mean followed by a DTW alignment pass (a small barycenter update).
-    center=np.nanmedian(poses,axis=0) if robust else np.nanmean(poses,axis=0)
-    center_f=np.nanmedian(fs,axis=0) if robust else np.nanmean(fs,axis=0)
+    center=np.nanmedian(poses,axis=0) if robust else finite_mean(poses,axis=0)
+    center_f=np.nanmedian(fs,axis=0) if robust else finite_mean(fs,axis=0)
     aligned=[];aligned_f=[];distances=[]
     target=dtw_features(center)
     for p,f in zip(poses,fs):
@@ -46,7 +76,7 @@ def build_reference(reps,exercise,k=3,robust=False):
         ap=np.full_like(center,np.nan);af=np.full_like(center_f,np.nan)
         for t in range(len(center)):
             ix=[i for i,j in path if j==t]
-            if ix:ap[t]=np.nanmean(p[ix],axis=0);af[t]=np.nanmean(f[ix],axis=0)
+            if ix:ap[t]=finite_mean(p[ix],axis=0);af[t]=finite_mean(f[ix],axis=0)
         aligned.append(ap);aligned_f.append(af);distances.append(distance)
     reducer=np.nanmedian if robust else np.nanmean
     mean=reducer(np.array(aligned),axis=0)
@@ -65,7 +95,7 @@ def build_reference(reps,exercise,k=3,robust=False):
     }
 
 def signed_errors(pose,reference):
-    p=resample(pose);f=features(p)
+    p=resample(fill_gaps(pose,max_gap=30));f=features(p)
     target=np.asarray(reference["pose_mean"],float)
     distance,path=dtw(dtw_features(p),dtw_features(target))
     aligned=np.full((len(target),len(FEATURES)),np.nan)
@@ -73,8 +103,8 @@ def signed_errors(pose,reference):
     for t in range(len(target)):
         ix=[i for i,j in path if j==t]
         if ix:
-            aligned[t]=np.nanmean(f[ix],axis=0)
-            joint[t]=np.nanmean(norm[ix],axis=0)-target[t]
+            aligned[t]=finite_mean(f[ix],axis=0)
+            joint[t]=finite_mean(norm[ix],axis=0)-target[t]
     return distance,aligned-np.asarray(reference["feature_mean"]),joint
 
 def error_flags(delta,reference):
@@ -91,6 +121,11 @@ def error_flags(delta,reference):
         count=np.isfinite(ratio).sum(axis=1)
         average=np.divide(np.nansum(ratio,axis=1),count,out=np.zeros(len(ratio)),where=count>0)
         flag=valid & (average>reference["k"])
+        if name=="elbows_out":
+            # Side-view shoulder collapse corrupts the learned width variance.
+            # Only the caller's front-view gate may enable this width rule.
+            observed=delta[:,9]+mean[:,9]
+            flag=np.isfinite(observed) & (observed>1.65)
         if name in {"shallow","short_rom"} and len(delta)==len(mean):
             angle=np.mean(mean[:,idx],axis=1)
             flag &= angle <= np.percentile(angle,45)
@@ -100,6 +135,12 @@ def error_flags(delta,reference):
 def summarize(pose,reference,k_frames=None):
     distance,delta,joint=signed_errors(pose,reference)
     flags=error_flags(delta,reference)
+    depth="shallow" if reference["exercise"]=="squat" else "short_rom"
+    # Unwarped repetition minimum retains amplitude that DTW phase matching loses.
+    flags[depth][:]=bool(depth_error(pose,reference))
+    if not bool(np.median(frontal_view(pose))):
+        flags.get("knees_in",np.zeros(0,dtype=bool))[:]=False
+        flags.get("elbows_out",np.zeros(0,dtype=bool))[:]=False
     # Resampling changes frame duration: express persistence in original frames.
     required=k_frames or max(1,int(np.ceil(reference["persistence_frames"]*48/len(pose))))
     errors=[]
@@ -110,11 +151,11 @@ def summarize(pose,reference,k_frames=None):
         if best>=required:
             errors.append({"type":name,"joints":[JOINTS[j] for j in joints],
                            "joint_indices":joints,"cue":cue,"direction":sign,
-                           "signed_error":float(np.nanmean(delta[:,idx])),
+                           "signed_error":float(finite_mean(delta[:,idx])),
                            "aligned_frames":best})
     return {"dtw_distance":distance,"outside_distance_range":distance>reference["dtw_distance_q95"],
-            "errors":errors,"signed_feature_errors":json_safe(np.nanmean(delta,axis=0)),
-            "signed_joint_errors":json_safe(np.nanmean(joint,axis=0))}
+            "errors":errors,"signed_feature_errors":json_safe(finite_mean(delta,axis=0)),
+            "signed_joint_errors":json_safe(finite_mean(joint,axis=0))}
 
 def synthetic_bad(pose,exercise,kind,severity=1.0):
     """Perturb actual joints, not labels or feature scores. Evaluation is synthetic."""
@@ -150,6 +191,8 @@ class LiveCoach:
         self.ref=reference;self.counter=AdaptiveCounter(fps=fps,**(counter_options or {}))
         self.fps=fps;self.buffer=[];self.events=[];self.pending={};self.phase=0
         self.frame=0;self.last_summary=None;self.recent=[]
+        self.last_pose=None;self.last_cues=[];self.cue_until=0;self.cycle_min=180.
+
         self.mean=np.asarray(reference["feature_mean"])
         self.template=np.asarray(reference["pose_mean"])
         self.phase_primary=primary(self.mean,reference["exercise"])
@@ -161,14 +204,18 @@ class LiveCoach:
 
     def update(self,pose):
         self.frame+=1;f=features(pose);v=float(primary(f,self.ref["exercise"]))
-        valid=np.isfinite(v) and np.isfinite(pose[5:]).mean()>.7
+        # Counting needs one visible knee/elbow chain, not 70% of the whole body.
+        valid=np.isfinite(v)
         completed=self.counter.update(v if valid else None)
         if not valid:
+            if self.buffer:self.buffer.append(np.full((17,2),np.nan))
             self.pending.clear()
-            if self.counter.gap>self.fps*.4:self.buffer.clear();self.phase=0
+            if self.counter.gap>self.fps*self.counter.max_gap_seconds:self.buffer.clear();self.phase=0
             return {"count":self.counter.count,"phase":self.counter.phase,"cues":[],
-                    "joints":[],"stable":False,"signed_errors":None,"summary":None}
+                    "joints":[],"stable":False,"tracking":"held" if self.counter.gap<=self.fps*self.counter.max_gap_seconds else "lost","signed_errors":None,"summary":None}
+        self.last_pose=np.array(pose)
         self.buffer.append(np.array(pose))
+        self.cycle_min=min(self.cycle_min,v)
         if len(self.buffer)>self.fps*12:self.buffer=self.buffer[-int(self.fps*12):]
         # Use the descending/ascending half selected by observed velocity.
         self.recent.append(v);self.recent=self.recent[-5:]
@@ -181,8 +228,9 @@ class LiveCoach:
         flags=error_flags(delta,one_ref);cues=[];joints=[]
         for name,idx,sign,js,cue in RULES[self.ref["exercise"]]:
             flag=bool(flags[name][0])
+            if name in {"knees_in","elbows_out"} and not bool(frontal_view(pose)):flag=False
             if name in {"shallow","short_rom"}:
-                flag=flag and abs(phase-self.bottom)<max(3,len(self.mean)//5)
+                flag=False  # depth is decided from the completed unwarped cycle below
             self.pending[name]=self.pending.get(name,0)+1 if flag else 0
             if self.pending[name]>=self.ref["persistence_frames"]:
                 cues.append(cue);joints+=js
@@ -192,7 +240,14 @@ class LiveCoach:
             summary.update(rep=self.counter.count,end_frame=self.frame,
                            start_frame=self.frame-len(self.buffer)+1)
             self.events.append(summary);self.last_summary=summary
+            self.last_cues=[e for e in summary["errors"]]
+            self.cue_until=self.frame+int(self.fps*.8)
+            self.cycle_min=180.
             self.buffer=self.buffer[-3:];self.pending.clear();self.phase=0
+        if self.frame<=self.cue_until:
+            for e in self.last_cues:
+                if e["cue"] not in cues:cues.append(e["cue"])
+                joints+=e["joint_indices"]
         return {"count":self.counter.count,"phase":self.counter.phase,"cues":cues,
                 "joints":sorted(set(joints)),"stable":True,
                 "signed_errors":json_safe(delta),"summary":summary}

@@ -61,24 +61,44 @@ def draw_landmarks(frame: np.ndarray, landmarks, connections, min_visibility: fl
         cv2.circle(frame, (x, y), 4, color, -1, cv2.LINE_AA)
 
 
-def draw_status(frame: np.ndarray, lines: list[str]) -> None:
-    font = load_font()
-    if font is None:
-        y = 28
-        for line in lines:
-            ascii_line = line.encode("ascii", "replace").decode("ascii")
-            cv2.putText(frame, ascii_line, (16, y), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (20, 30, 30), 2, cv2.LINE_AA)
-            y += 24
-        return
-    from PIL import Image, ImageDraw
+def content_rect(frame):
+    """Visible source area before annotations, excluding black letter/pillarboxes."""
+    active=np.max(frame,axis=2)>18
+    ys=np.flatnonzero(np.mean(active,axis=1)>.02)
+    xs=np.flatnonzero(np.mean(active,axis=0)>.02)
+    if not len(xs) or not len(ys):return (0,0,frame.shape[1],frame.shape[0])
+    return (int(xs[0]),int(ys[0]),int(xs[-1]+1),int(ys[-1]+1))
 
-    image = Image.fromarray(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))
-    draw = ImageDraw.Draw(image)
-    y = 12
+def draw_status(frame: np.ndarray, lines: list[str], region=None) -> None:
+    from PIL import Image, ImageDraw
+    x0,y0,x1,y1=region or (0,0,frame.shape[1],frame.shape[0])
+    font=load_font()
+    size=max(12,min(22,(x1-x0)//18))
+    if font is not None:font=font.font_variant(size=size)
+    max_width=max(20,x1-x0-24)
+    wrapped=[]
     for line in lines:
-        draw.text((16, y), line, font=font, fill=(20, 32, 32))
-        y += 26
-    frame[:] = cv2.cvtColor(np.array(image), cv2.COLOR_RGB2BGR)
+        current=""
+        for ch in line:
+            width=font.getlength(current+ch) if font else len(current+ch)*size*.6
+            if width>max_width and current:wrapped.append(current);current=ch
+            else:current+=ch
+        wrapped.append(current)
+    line_h=size+5
+    wrapped=wrapped[:max(1,(y1-y0-20)//line_h)]
+    bottom=min(y1-4,y0+12+line_h*len(wrapped))
+    overlay=frame.copy()
+    cv2.rectangle(overlay,(x0+4,y0+4),(x1-4,bottom),(10,15,22),-1)
+    frame[:]=cv2.addWeighted(overlay,.78,frame,.22,0)
+    if font is None:
+        for i,line in enumerate(wrapped):
+            cv2.putText(frame,line.encode("ascii","replace").decode(),(x0+10,y0+size+5+i*line_h),
+                        cv2.FONT_HERSHEY_SIMPLEX,size/34,(250,250,250),1,cv2.LINE_AA)
+        return
+    image=Image.fromarray(cv2.cvtColor(frame,cv2.COLOR_BGR2RGB))
+    draw=ImageDraw.Draw(image)
+    for i,line in enumerate(wrapped):draw.text((x0+10,y0+7+i*line_h),line,font=font,fill=(250,250,250))
+    frame[:]=cv2.cvtColor(np.array(image),cv2.COLOR_RGB2BGR)
 
 
 def font_warning() -> str | None:

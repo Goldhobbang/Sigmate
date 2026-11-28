@@ -1,0 +1,19 @@
+{
+  "branch": "training_improvements",
+  "base": "f4ad546",
+  "python_tests": {
+    "passed": 15
+  },
+  "flutter_analyze": "No issues found",
+  "flutter_tests": {
+    "passed": 7
+  },
+  "apk": "pending disk-cap decision; no successful build claimed",
+  "original_pushup_B": "not supplied; 3/3 under 165/430 synthetic missing-frame regression",
+  "disk_cap_bytes": 15000000000,
+  "observed_bytes": 17231343616,
+  "budget_incident": "SDK and pub setup exceeded inherited disk cap. Further downloads/build suspended; no original files deleted.",
+  "approval": "25 GB temporary cap or cleanup of newly installed Android SDK requested, no answer yet",
+  "pod_operations": false,
+  "checked_utc": "2026-11-28T20:32:54.497408+00:00"
+}

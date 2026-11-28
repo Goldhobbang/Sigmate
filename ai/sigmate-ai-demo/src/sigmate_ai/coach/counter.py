@@ -3,8 +3,8 @@ from collections import deque
 import numpy as np
 
 class AdaptiveCounter:
-    def __init__(self, fps=30, min_range=18, fraction=.35, confirm=2):
-        self.fps=fps;self.min_range=min_range;self.fraction=fraction;self.confirm=confirm
+    def __init__(self, fps=30, min_range=18, fraction=.35, confirm=2, max_gap_seconds=1.0):
+        self.fps=fps;self.min_range=min_range;self.fraction=fraction;self.confirm=confirm;self.max_gap_seconds=max_gap_seconds
         self.reset()
 
     def reset(self):
@@ -19,7 +19,7 @@ class AdaptiveCounter:
         self.frame+=1
         if value is None or not np.isfinite(value):
             self.pending=None;self.pending_n=0;self.gap+=1
-            if self.gap>int(self.fps*.4):
+            if self.gap>int(self.fps*self.max_gap_seconds):
                 self.armed=False;self.phase="unknown";self.smooth.clear()
                 self.history.clear();self.extreme=None;self.start_frame=None
             return False

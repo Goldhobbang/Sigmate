@@ -1,0 +1,92 @@
+{
+  "counting": {
+    "squat": {
+      "sets": 3,
+      "mae": 0.0,
+      "exact_set_accuracy": 1.0,
+      "expected_reps": 30,
+      "predicted_reps": 30
+    },
+    "push_up": {
+      "sets": 3,
+      "mae": 0.0,
+      "exact_set_accuracy": 1.0,
+      "expected_reps": 27,
+      "predicted_reps": 27
+    },
+    "all": {
+      "sets": 6,
+      "mae": 0.0,
+      "exact_set_accuracy": 1.0,
+      "expected_reps": 57,
+      "predicted_reps": 57
+    }
+  },
+  "synthetic_bad": {
+    "samples": 265,
+    "macro_f1": 0.6428028755108144,
+    "micro_f1": 0.6341463414634146,
+    "by_type": {
+      "shallow": {
+        "tp": 30,
+        "fp": 68,
+        "fn": 0,
+        "f1": 0.46875,
+        "precision": 0.30612244897959184,
+        "recall": 1.0
+      },
+      "knees_in": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "torso_lean": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "short_rom": {
+        "tp": 29,
+        "fp": 69,
+        "fn": 0,
+        "f1": 0.4566929133858268,
+        "precision": 0.29591836734693877,
+        "recall": 1.0
+      },
+      "hips_sag": {
+        "tp": 29,
+        "fp": 21,
+        "fn": 0,
+        "f1": 0.7341772151898734,
+        "precision": 0.58,
+        "recall": 1.0
+      },
+      "hips_high": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 8,
+        "f1": 0.84,
+        "precision": 1.0,
+        "recall": 0.7241379310344828
+      },
+      "elbows_out": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 29,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "candidate_normal_false_positive_rate": 0.6779661016949152,
+    "joint_precision": 0.6595744680851063,
+    "joint_recall": 0.9194915254237288,
+    "joint_f1": 0.768141592920354
+  }
+}
