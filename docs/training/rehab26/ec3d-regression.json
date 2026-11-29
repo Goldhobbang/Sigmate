@@ -1,0 +1,15 @@
+{
+  "policy": "Coarse instruction-to-region proxy only; all EC3D external, no fitting/calibration",
+  "results": {
+    "baseline": {
+      "n": 91,
+      "top1": 0.4945054945054945,
+      "top2": 0.6043956043956044
+    },
+    "experimental": {
+      "n": 91,
+      "top1": 0.24175824175824176,
+      "top2": 0.4065934065934066
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "exercise": "squat",
+    "frames": 144,
+    "repetitions": 3,
+    "baseline_repetitions": 3,
+    "summary_schema": "deviation_score + joint_phase_feedback",
+    "source": "hand-defined synthetic kinematics only"
+  },
+  {
+    "exercise": "push_up",
+    "frames": 144,
+    "repetitions": 3,
+    "baseline_repetitions": 3,
+    "summary_schema": "deviation_score + joint_phase_feedback",
+    "source": "hand-defined synthetic kinematics only"
+  }
+]

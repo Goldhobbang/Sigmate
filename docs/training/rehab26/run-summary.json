@@ -1,0 +1,17 @@
+{
+  "status": "experiment completed; rejected for default deployment due to poor discrimination/false alarms",
+  "free_public_data_only": true,
+  "egoexo_approved": false,
+  "baseline_sha256": "f4e73f013967f014aed6394eaefa2d4c1263cbc0cc7ab8fa5843ed2cfbef06b0",
+  "experimental_sha256": "98f3297bb9c524511942732abec6143a63bb0ca7277e42da5e0d2ea0fa8b5857",
+  "elapsed_seconds": 1078.007534980774,
+  "disk_used_bytes": 7310390272,
+  "rounds": {
+    "squat_dataset_rounds": 1,
+    "squat_folds": 5,
+    "pushup_aggregation_rounds": 1
+  },
+  "python_tests": 22,
+  "dart_parity_cases": 9,
+  "default_app_model_unchanged": true
+}

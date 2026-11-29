@@ -1,0 +1,11 @@
+Experimental reference bundle: NOT the deployed default.
+REHAB26-ViewAngles, Miriama Janosova, Petra Budikova, Jan Sedmidubsky.
+DOI 10.5281/zenodo.23018128, CC BY-NC 4.0, academic/noncommercial research.
+https://zenodo.org/records/23018128
+Changes: shared17 visibility filtering, hip/torso normalization, good-only phase DTW means,
+good calibration q95/q99. Fold 1 was preselected, not the best test fold.
+Mendeley kgbb3yn47p v3 (Prashanth et al.), CC BY 4.0.
+Changes: good-only median push-up template experiment.
+Existing REHAB24-derived table-push-up profile remains in the bundle; see ATTRIBUTION.txt.
+Combined bundle remains noncommercial research only.
+No EgoExo/Fit3D/FLAG3D data or raw individual pose sequences are included.

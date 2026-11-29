@@ -1,0 +1,38 @@
+{
+  "record": "https://zenodo.org/records/23018128",
+  "license": "CC BY-NC 4.0",
+  "raw_physical_reps": 554,
+  "raw_camera_reps": 1662,
+  "accepted_camera_reps": 1662,
+  "excluded_camera_reps": 0,
+  "exclusion_reasons": {},
+  "accepted_good": 828,
+  "accepted_bad": 834,
+  "per_subject": {
+    "p01": {
+      "good": 165,
+      "bad": 165
+    },
+    "p02": {
+      "good": 165,
+      "bad": 168
+    },
+    "p03": {
+      "good": 165,
+      "bad": 165
+    },
+    "p04": {
+      "good": 165,
+      "bad": 165
+    },
+    "p05": {
+      "good": 168,
+      "bad": 171
+    }
+  },
+  "extraction": "Official MediaPipe Full 0.10.20, shared17 pixel x/y, no RGB download or new detector extraction",
+  "egoexo": "User confirmed approval not obtained; excluded. Only freely downloadable public datasets used.",
+  "fit3d": "No account/signup/download",
+  "baseline_sha256": "f4e73f013967f014aed6394eaefa2d4c1263cbc0cc7ab8fa5843ed2cfbef06b0",
+  "quality_filter": "visibility>=.45; mean body confidence>=.55; reliable core frames>=50%; prepare coverage>=65%"
+}

@@ -39,3 +39,12 @@ MM-Fit 3D projections are unlabelled consistency pairs, never assigned good/bad 
 | 1 / A | Replace binary classifier with phase/joint good-only DTW normal envelopes; same JSON in Dart/Python | train good only; participant-disjoint good q95/q99 only | REHAB squat AUROC .6944, table push-up .8438; Mendeley squat .5164, push-up .6369; EC3D region proxy top1 .4945/top2 .6044; count MAE .066667 unchanged |
 
 No B/autoencoder comparison; no further model/threshold changes made after seeing bad validation. Numerical missingness fixes are implementation repairs, not scientific tuning rounds. Weak Mendeley separation remains an explicitly reported limitation. See ../research.md.
+
+## 2026-11-29: 무료 공개 데이터 후속 실험
+
+| 실험 | 하나의 변화 | 동일 평가셋 AUROC | 정상 점수>100 | 결과 |
+|---|---|---|---|---|
+| 스쿼트 | REHAB26 correct-only 데이터 기준선, 5-person folds | .4314→.4683 | 74.64%→41.79% | 실사용 부적합 |
+| 푸시업 | mean→median 템플릿 집계 | .6369→.6360 | 1.54%→24.62% | 회귀, 기본 모델 보존 |
+
+잘 나온 fold 선택이나 bad/test로 임계값 재조정은 하지 않았다. [상세 결과](rehab26/results.md).

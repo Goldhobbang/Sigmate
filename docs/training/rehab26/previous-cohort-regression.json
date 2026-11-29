@@ -1,0 +1,86 @@
+{
+  "baseline": {
+    "mendeley/squat": {
+      "n": 362,
+      "good": 184,
+      "bad": 178,
+      "auroc": 0.5164264777723497,
+      "good_above_q95": 0.23369565217391305,
+      "bad_above_q95": 0.2303370786516854,
+      "good_median": 61.552401290272215,
+      "bad_median": 61.726280124671746
+    },
+    "mendeley/push_up": {
+      "n": 220,
+      "good": 130,
+      "bad": 90,
+      "auroc": 0.6369230769230769,
+      "good_above_q95": 0.015384615384615385,
+      "bad_above_q95": 0.03333333333333333,
+      "good_median": 43.79687922042564,
+      "bad_median": 52.891604641897466
+    },
+    "rehab/squat": {
+      "n": 46,
+      "good": 36,
+      "bad": 10,
+      "auroc": 0.6944444444444444,
+      "good_above_q95": 0.0,
+      "bad_above_q95": 0.0,
+      "good_median": 54.02212993567073,
+      "bad_median": 60.925267171161686
+    },
+    "rehab/table_push_up": {
+      "n": 32,
+      "good": 16,
+      "bad": 16,
+      "auroc": 0.84375,
+      "good_above_q95": 0.1875,
+      "bad_above_q95": 0.8125,
+      "good_median": 74.5028656972685,
+      "bad_median": 159.6647071046225
+    }
+  },
+  "experimental": {
+    "mendeley/squat": {
+      "n": 362,
+      "good": 184,
+      "bad": 178,
+      "auroc": 0.5290974596971177,
+      "good_above_q95": 0.5543478260869565,
+      "bad_above_q95": 0.5561797752808989,
+      "good_median": 118.02381444736702,
+      "bad_median": 127.540577978452
+    },
+    "mendeley/push_up": {
+      "n": 220,
+      "good": 130,
+      "bad": 90,
+      "auroc": 0.635982905982906,
+      "good_above_q95": 0.24615384615384617,
+      "bad_above_q95": 0.24444444444444444,
+      "good_median": 48.66342271983771,
+      "bad_median": 65.58098648537876
+    },
+    "rehab/squat": {
+      "n": 46,
+      "good": 36,
+      "bad": 10,
+      "auroc": 0.775,
+      "good_above_q95": 0.19444444444444445,
+      "bad_above_q95": 0.0,
+      "good_median": 64.78859617147836,
+      "bad_median": 70.9122458284767
+    },
+    "rehab/table_push_up": {
+      "n": 32,
+      "good": 16,
+      "bad": 16,
+      "auroc": 0.84375,
+      "good_above_q95": 0.1875,
+      "bad_above_q95": 0.8125,
+      "good_median": 74.5028656972685,
+      "bad_median": 159.6647071046225
+    }
+  }
+}

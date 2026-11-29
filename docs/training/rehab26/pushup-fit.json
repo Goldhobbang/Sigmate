@@ -1,0 +1,110 @@
+{
+  "source": "Mendeley v3 CC BY 4.0, existing pose cache",
+  "change": "Mean -> median template only; cap/order/splits/floors/threshold policy held constant",
+  "fit_by_view": {
+    "all": {
+      "train_good": 322,
+      "calibration_good": 137,
+      "train_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23
+      ],
+      "calibration_subjects": [
+        10,
+        12,
+        13,
+        24
+      ]
+    },
+    "front": {
+      "train_good": 46,
+      "calibration_good": 11,
+      "train_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        11,
+        17,
+        19,
+        20,
+        21,
+        23
+      ],
+      "calibration_subjects": [
+        10,
+        12,
+        24
+      ]
+    },
+    "side": {
+      "train_good": 151,
+      "calibration_good": 69,
+      "train_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        14,
+        17,
+        19,
+        20,
+        21,
+        23
+      ],
+      "calibration_subjects": [
+        10,
+        12,
+        13,
+        24
+      ]
+    },
+    "diagonal": {
+      "train_good": 125,
+      "calibration_good": 57,
+      "train_subjects": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        14,
+        17,
+        18,
+        19,
+        21,
+        23
+      ],
+      "calibration_subjects": [
+        10,
+        12,
+        13,
+        24
+      ]
+    }
+  },
+  "model_sha256": "3435198ab93bc0584b35ac71122af886b4f8db5958c88a7fadaf6686ba681edb",
+  "deployed_baseline_unchanged": true,
+  "egoexo_access": "not approved/verified; not used"
+}

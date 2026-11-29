@@ -1,0 +1,92 @@
+[
+  {
+    "fold": 1,
+    "train": [
+      "p04",
+      "p05"
+    ],
+    "calibration": [
+      "p02",
+      "p03"
+    ],
+    "test": [
+      "p01"
+    ],
+    "train_good": 333,
+    "calibration_good": 330,
+    "test_reps": 330,
+    "model_sha256": "9b9c51db5cb8058c099bb1e6198713e61102be2a47af3cabae71bb3b9d08b1ee"
+  },
+  {
+    "fold": 2,
+    "train": [
+      "p01",
+      "p05"
+    ],
+    "calibration": [
+      "p03",
+      "p04"
+    ],
+    "test": [
+      "p02"
+    ],
+    "train_good": 333,
+    "calibration_good": 330,
+    "test_reps": 333,
+    "model_sha256": "5329ecba204b46851fe8604b26ffda2cdf30c75001a78b36b05e31150b1919af"
+  },
+  {
+    "fold": 3,
+    "train": [
+      "p01",
+      "p02"
+    ],
+    "calibration": [
+      "p04",
+      "p05"
+    ],
+    "test": [
+      "p03"
+    ],
+    "train_good": 330,
+    "calibration_good": 333,
+    "test_reps": 330,
+    "model_sha256": "92c3bf56b1abc5462e9e0a051fcf0df15e6cd73c61cff28ad49ccb1ecb6ce749"
+  },
+  {
+    "fold": 4,
+    "train": [
+      "p02",
+      "p03"
+    ],
+    "calibration": [
+      "p01",
+      "p05"
+    ],
+    "test": [
+      "p04"
+    ],
+    "train_good": 330,
+    "calibration_good": 333,
+    "test_reps": 330,
+    "model_sha256": "c2aa5c5f9f9b6223230db66ca26435a420c2e7bab198492206cf00b825c5f1ee"
+  },
+  {
+    "fold": 5,
+    "train": [
+      "p03",
+      "p04"
+    ],
+    "calibration": [
+      "p01",
+      "p02"
+    ],
+    "test": [
+      "p05"
+    ],
+    "train_good": 330,
+    "calibration_good": 330,
+    "test_reps": 339,
+    "model_sha256": "00b5edf65efd6c8982ba89f2d87d337b5716bfc40a8e68f7f5bc9f70878fc9da"
+  }
+]

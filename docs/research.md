@@ -203,3 +203,9 @@ The dataset labels exercise-level instructions, not manual per-joint error groun
 REHAB24-6 is **CC BY-NC 4.0 / noncommercial research**, and the combined exported bundle inherits the noncommercial restriction. Attribution is adjacent to both model copies. Mendeley v3 is CC BY 4.0. EC3D dataset licensing was not established; it is used only for local external validation and no pickle/raw data is redistributed. See [dataset provenance](training/datasets.md).
 
 Commands are in the [root README](../README.md#좋은-자세-기준선과-어긋남-점수). Full counts, splits, exclusions and numeric metrics are in docs/training/deviation-*.json. Exactly one scientific baseline round was evaluated; numeric missing-joint/JSON bugs were repaired before final scoring and were not changes selected from bad outcomes. No bad-test-driven improvement loop or B comparison was run. No Pod operation was performed.
+
+## 2026-11-29: 무료 REHAB26 / 푸시업 기준선 실험
+
+REHAB26 correct-only 5-fold와 Mendeley good-only median 템플릿을 학습했다. 신규 평가에서 스쿼트 AUROC 0.4314→0.4683, 정상 점수>100 74.64%→41.79%; 푸시업 AUROC 0.6369→0.6360, 정상 점수>100 1.54%→24.62%. 실사용 교체를 권하지 않아 기본 앱 모델은 보존했다.
+
+[전체 데이터·분할·시점별 지표·실패 분석·실행법](training/rehab26/results.md). EgoExo 승인은 받지 않았으며 사용하지 않았다. 무료 공개 데이터만 학습했다. 합쳐진 실험 모델은 CC BY-NC 4.0 비상업 연구용이다.

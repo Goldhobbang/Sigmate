@@ -163,3 +163,8 @@ export XDG_CONFIG_HOME=/workspace/training/config MPLCONFIGDIR=/workspace/traini
 ZIP/원본 영상은 처리 후 삭제하며 데이터·체크포인트는 커밋하지 않습니다.
 Fit3D는 기존 디렉터리가 없으면 건너뜁니다.
 예전 Mendeley 분류기 지표 문서는 과거 실험 기록으로만 보존합니다.
+
+### 무료 공개 데이터 후속 학습 결과
+
+REHAB26 스쿼트와 Mendeley 푸시업 추가 실험은 완료했으나 오탐·일반화 문제가 남아 기본 모델을 교체하지 않았습니다.
+실험 JSON과 [실측 비교·재현 명령](docs/training/rehab26/results.md)을 별도로 보존했습니다. EgoExo-Fitness·Fit3D는 접근 승인이 없어 사용하지 않았습니다.
