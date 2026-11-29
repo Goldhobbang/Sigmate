@@ -1,0 +1,333 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "q95_phase": 3.0378923439046823,
+      "q95_dtw": 109.68690125921242,
+      "q95_blend": 1.005938581966157
+    }
+  ],
+  "methods": {
+    "phase_envelope": {
+      "overall": {
+        "n": 220,
+        "good": 130,
+        "bad": 90,
+        "auroc": 0.7164102564102565,
+        "good_cue_rate": 0.12307692307692308,
+        "bad_cue_rate": 0.24444444444444444,
+        "heldout_tpr_at_max_10pct_fpr": 0.16666666666666666,
+        "partial_auroc_fpr_le_10pct": 0.4988753936122357
+      },
+      "by_view": {
+        "front": {
+          "n": 17,
+          "good": 14,
+          "bad": 3,
+          "auroc": 0.880952380952381,
+          "good_cue_rate": 0.07142857142857142,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.3333333333333333,
+          "partial_auroc_fpr_le_10pct": 0.5238095238095238
+        },
+        "diagonal": {
+          "n": 92,
+          "good": 48,
+          "bad": 44,
+          "auroc": 0.6150568181818181,
+          "good_cue_rate": 0.2708333333333333,
+          "bad_cue_rate": 0.4318181818181818,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "side": {
+          "n": 111,
+          "good": 68,
+          "bad": 43,
+          "auroc": 0.7722298221614227,
+          "good_cue_rate": 0.029411764705882353,
+          "bad_cue_rate": 0.06976744186046512,
+          "heldout_tpr_at_max_10pct_fpr": 0.27906976744186046,
+          "partial_auroc_fpr_le_10pct": 0.5629634962920297
+        }
+      },
+      "by_person": {
+        "1": {
+          "n": 42,
+          "good": 13,
+          "bad": 29,
+          "auroc": 0.6153846153846154,
+          "good_cue_rate": 0.15384615384615385,
+          "bad_cue_rate": 0.06896551724137931,
+          "heldout_tpr_at_max_10pct_fpr": 0.034482758620689655,
+          "partial_auroc_fpr_le_10pct": 0.4778723998324724
+        },
+        "8": {
+          "n": 42,
+          "good": 24,
+          "bad": 18,
+          "auroc": 0.5462962962962963,
+          "good_cue_rate": 0.20833333333333334,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "15": {
+          "n": 36,
+          "good": 28,
+          "bad": 8,
+          "auroc": 0.8660714285714286,
+          "good_cue_rate": 0.03571428571428571,
+          "bad_cue_rate": 0.125,
+          "heldout_tpr_at_max_10pct_fpr": 0.125,
+          "partial_auroc_fpr_le_10pct": 0.5394736842105263
+        },
+        "16": {
+          "n": 50,
+          "good": 31,
+          "bad": 19,
+          "auroc": 0.9949066213921901,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.8947368421052632,
+          "heldout_tpr_at_max_10pct_fpr": 1.0,
+          "partial_auroc_fpr_le_10pct": 0.9731927441694218
+        },
+        "22": {
+          "n": 50,
+          "good": 34,
+          "bad": 16,
+          "auroc": 0.5680147058823529,
+          "good_cue_rate": 0.23529411764705882,
+          "bad_cue_rate": 0.125,
+          "heldout_tpr_at_max_10pct_fpr": 0.125,
+          "partial_auroc_fpr_le_10pct": 0.5201238390092879
+        }
+      },
+      "mean_participant_auroc": 0.7181347335053767,
+      "clip_mean": {
+        "n": 26,
+        "good": 13,
+        "bad": 13,
+        "auroc": 0.7159763313609467,
+        "good_cue_rate": 0.15384615384615385,
+        "bad_cue_rate": 0.15384615384615385,
+        "heldout_tpr_at_max_10pct_fpr": 0.07692307692307693,
+        "partial_auroc_fpr_le_10pct": 0.5141700404858299
+      }
+    },
+    "phase_mean_dtw": {
+      "overall": {
+        "n": 220,
+        "good": 130,
+        "bad": 90,
+        "auroc": 0.7211965811965811,
+        "good_cue_rate": 0.007692307692307693,
+        "bad_cue_rate": 0.03333333333333333,
+        "heldout_tpr_at_max_10pct_fpr": 0.28888888888888886,
+        "partial_auroc_fpr_le_10pct": 0.5551057130004499
+      },
+      "by_view": {
+        "front": {
+          "n": 17,
+          "good": 14,
+          "bad": 3,
+          "auroc": 0.2857142857142857,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "diagonal": {
+          "n": 92,
+          "good": 48,
+          "bad": 44,
+          "auroc": 0.6770833333333334,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.022727272727272728,
+          "heldout_tpr_at_max_10pct_fpr": 0.1590909090909091,
+          "partial_auroc_fpr_le_10pct": 0.527511961722488
+        },
+        "side": {
+          "n": 111,
+          "good": 68,
+          "bad": 43,
+          "auroc": 0.7739398084815321,
+          "good_cue_rate": 0.014705882352941176,
+          "bad_cue_rate": 0.046511627906976744,
+          "heldout_tpr_at_max_10pct_fpr": 0.3023255813953488,
+          "partial_auroc_fpr_le_10pct": 0.5410036719706243
+        }
+      },
+      "by_person": {
+        "1": {
+          "n": 42,
+          "good": 13,
+          "bad": 29,
+          "auroc": 0.559681697612732,
+          "good_cue_rate": 0.07692307692307693,
+          "bad_cue_rate": 0.034482758620689655,
+          "heldout_tpr_at_max_10pct_fpr": 0.06896551724137931,
+          "partial_auroc_fpr_le_10pct": 0.48206058913862904
+        },
+        "8": {
+          "n": 42,
+          "good": 24,
+          "bad": 18,
+          "auroc": 0.42361111111111105,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "15": {
+          "n": 36,
+          "good": 28,
+          "bad": 8,
+          "auroc": 0.9017857142857143,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.125,
+          "heldout_tpr_at_max_10pct_fpr": 0.625,
+          "partial_auroc_fpr_le_10pct": 0.6146616541353384
+        },
+        "16": {
+          "n": 50,
+          "good": 31,
+          "bad": 19,
+          "auroc": 0.9694397283531409,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.9473684210526315,
+          "partial_auroc_fpr_le_10pct": 0.9722991689750693
+        },
+        "22": {
+          "n": 50,
+          "good": 34,
+          "bad": 16,
+          "auroc": 0.6378676470588235,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0625,
+          "heldout_tpr_at_max_10pct_fpr": 0.1875,
+          "partial_auroc_fpr_le_10pct": 0.5530185758513931
+        }
+      },
+      "mean_participant_auroc": 0.6984771796843043,
+      "clip_mean": {
+        "n": 26,
+        "good": 13,
+        "bad": 13,
+        "auroc": 0.6627218934911242,
+        "good_cue_rate": 0.0,
+        "bad_cue_rate": 0.0,
+        "heldout_tpr_at_max_10pct_fpr": 0.3076923076923077,
+        "partial_auroc_fpr_le_10pct": 0.6356275303643725
+      }
+    },
+    "phase_mean_dtw_view_q95": {
+      "overall": {
+        "n": 220,
+        "good": 130,
+        "bad": 90,
+        "auroc": 0.7199145299145299,
+        "good_cue_rate": 0.015384615384615385,
+        "bad_cue_rate": 0.07777777777777778,
+        "heldout_tpr_at_max_10pct_fpr": 0.28888888888888886,
+        "partial_auroc_fpr_le_10pct": 0.5672514619883041
+      },
+      "by_view": {
+        "front": {
+          "n": 17,
+          "good": 14,
+          "bad": 3,
+          "auroc": 0.2857142857142857,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "diagonal": {
+          "n": 92,
+          "good": 48,
+          "bad": 44,
+          "auroc": 0.6770833333333334,
+          "good_cue_rate": 0.020833333333333332,
+          "bad_cue_rate": 0.11363636363636363,
+          "heldout_tpr_at_max_10pct_fpr": 0.1590909090909091,
+          "partial_auroc_fpr_le_10pct": 0.527511961722488
+        },
+        "side": {
+          "n": 111,
+          "good": 68,
+          "bad": 43,
+          "auroc": 0.7739398084815321,
+          "good_cue_rate": 0.014705882352941176,
+          "bad_cue_rate": 0.046511627906976744,
+          "heldout_tpr_at_max_10pct_fpr": 0.3023255813953488,
+          "partial_auroc_fpr_le_10pct": 0.5410036719706243
+        }
+      },
+      "by_person": {
+        "1": {
+          "n": 42,
+          "good": 13,
+          "bad": 29,
+          "auroc": 0.6100795755968169,
+          "good_cue_rate": 0.07692307692307693,
+          "bad_cue_rate": 0.034482758620689655,
+          "heldout_tpr_at_max_10pct_fpr": 0.13793103448275862,
+          "partial_auroc_fpr_le_10pct": 0.49043696775094237
+        },
+        "8": {
+          "n": 42,
+          "good": 24,
+          "bad": 18,
+          "auroc": 0.4212962962962963,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "15": {
+          "n": 36,
+          "good": 28,
+          "bad": 8,
+          "auroc": 0.9017857142857143,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.125,
+          "heldout_tpr_at_max_10pct_fpr": 0.5,
+          "partial_auroc_fpr_le_10pct": 0.5958646616541353
+        },
+        "16": {
+          "n": 50,
+          "good": 31,
+          "bad": 19,
+          "auroc": 0.9694397283531409,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.10526315789473684,
+          "heldout_tpr_at_max_10pct_fpr": 0.9473684210526315,
+          "partial_auroc_fpr_le_10pct": 0.9722991689750693
+        },
+        "22": {
+          "n": 50,
+          "good": 34,
+          "bad": 16,
+          "auroc": 0.59375,
+          "good_cue_rate": 0.029411764705882353,
+          "bad_cue_rate": 0.1875,
+          "heldout_tpr_at_max_10pct_fpr": 0.1875,
+          "partial_auroc_fpr_le_10pct": 0.5433436532507739
+        }
+      },
+      "mean_participant_auroc": 0.6992702629063936,
+      "clip_mean": {
+        "n": 26,
+        "good": 13,
+        "bad": 13,
+        "auroc": 0.6568047337278107,
+        "good_cue_rate": 0.0,
+        "bad_cue_rate": 0.0,
+        "heldout_tpr_at_max_10pct_fpr": 0.3076923076923077,
+        "partial_auroc_fpr_le_10pct": 0.6356275303643725
+      }
+    }
+  }
+}

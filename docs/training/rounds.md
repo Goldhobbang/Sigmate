@@ -48,3 +48,7 @@ No B/autoencoder comparison; no further model/threshold changes made after seein
 | 푸시업 | mean→median 템플릿 집계 | .6369→.6360 | 1.54%→24.62% | 회귀, 기본 모델 보존 |
 
 잘 나온 fold 선택이나 bad/test로 임계값 재조정은 하지 않았다. [상세 결과](rehab26/results.md).
+
+## 정상 기준 자세 점수 후속 개선
+
+방향성 기하, MediaPipe 월드 좌표, 참가자 교차 보정, 구간 잔차와 DTW 결합, 정상 공분산의 다섯 실험을 진행했다. 같은 평가셋에서 최고 AUROC는 REHAB26 스쿼트 0.553에서 0.804, Mendeley 바닥 푸시업 0.646에서 0.721로 올랐다. 임계값과 재현 명령은 [스쿼트·푸시업 정상 기준 점수 개선](rehab26/biomechanics/results.md)에 있다.

@@ -1,0 +1,460 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "test": 220,
+      "normal_pool": 459,
+      "inner": [
+        {
+          "n_good_train": 344,
+          "n_good_calibration": 115
+        },
+        {
+          "n_good_train": 331,
+          "n_good_calibration": 128
+        },
+        {
+          "n_good_train": 304,
+          "n_good_calibration": 155
+        },
+        {
+          "n_good_train": 398,
+          "n_good_calibration": 61
+        }
+      ],
+      "pooled_normal_q95": 5.050767079457521,
+      "pooled_normal_q99": 10.914669855488048
+    }
+  ],
+  "methods": {
+    "p90_tail": {
+      "overall": {
+        "n": 220,
+        "good": 130,
+        "bad": 90,
+        "auroc": 0.655042735042735,
+        "good_cue_rate": 0.1076923076923077,
+        "bad_cue_rate": 0.13333333333333333,
+        "heldout_tpr_at_max_10pct_fpr": 0.13333333333333333,
+        "partial_auroc_fpr_le_10pct": 0.4813315339631129
+      },
+      "by_view": {
+        "front": {
+          "n": 17,
+          "good": 14,
+          "bad": 3,
+          "auroc": 0.5238095238095237,
+          "good_cue_rate": 0.07142857142857142,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.3333333333333333,
+          "partial_auroc_fpr_le_10pct": 0.5238095238095238
+        },
+        "diagonal": {
+          "n": 92,
+          "good": 48,
+          "bad": 44,
+          "auroc": 0.5710227272727273,
+          "good_cue_rate": 0.20833333333333334,
+          "bad_cue_rate": 0.25,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "side": {
+          "n": 111,
+          "good": 68,
+          "bad": 43,
+          "auroc": 0.7544459644322845,
+          "good_cue_rate": 0.04411764705882353,
+          "bad_cue_rate": 0.023255813953488372,
+          "heldout_tpr_at_max_10pct_fpr": 0.2558139534883721,
+          "partial_auroc_fpr_le_10pct": 0.5255237958096335
+        }
+      },
+      "by_person": {
+        "1": {
+          "n": 42,
+          "good": 13,
+          "bad": 29,
+          "auroc": 0.4058355437665782,
+          "good_cue_rate": 0.23076923076923078,
+          "bad_cue_rate": 0.034482758620689655,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "8": {
+          "n": 42,
+          "good": 24,
+          "bad": 18,
+          "auroc": 0.6064814814814815,
+          "good_cue_rate": 0.20833333333333334,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "15": {
+          "n": 36,
+          "good": 28,
+          "bad": 8,
+          "auroc": 0.7678571428571428,
+          "good_cue_rate": 0.03571428571428571,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.125,
+          "partial_auroc_fpr_le_10pct": 0.4924812030075188
+        },
+        "16": {
+          "n": 50,
+          "good": 31,
+          "bad": 19,
+          "auroc": 1.0,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.5789473684210527,
+          "heldout_tpr_at_max_10pct_fpr": 1.0,
+          "partial_auroc_fpr_le_10pct": 1.0
+        },
+        "22": {
+          "n": 50,
+          "good": 34,
+          "bad": 16,
+          "auroc": 0.5036764705882353,
+          "good_cue_rate": 0.14705882352941177,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        }
+      },
+      "mean_participant_auroc": 0.6567701277386876,
+      "clip_mean": {
+        "n": 26,
+        "good": 13,
+        "bad": 13,
+        "auroc": 0.6035502958579881,
+        "good_cue_rate": 0.07692307692307693,
+        "bad_cue_rate": 0.15384615384615385,
+        "heldout_tpr_at_max_10pct_fpr": 0.23076923076923078,
+        "partial_auroc_fpr_le_10pct": 0.5639987542821551
+      }
+    },
+    "crossfit_global": {
+      "overall": {
+        "n": 220,
+        "good": 130,
+        "bad": 90,
+        "auroc": 0.688034188034188,
+        "good_cue_rate": 0.038461538461538464,
+        "bad_cue_rate": 0.011111111111111112,
+        "heldout_tpr_at_max_10pct_fpr": 0.044444444444444446,
+        "partial_auroc_fpr_le_10pct": 0.4817813765182186
+      },
+      "by_view": {
+        "front": {
+          "n": 17,
+          "good": 14,
+          "bad": 3,
+          "auroc": 0.5,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "diagonal": {
+          "n": 92,
+          "good": 48,
+          "bad": 44,
+          "auroc": 0.6055871212121212,
+          "good_cue_rate": 0.0625,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "side": {
+          "n": 111,
+          "good": 68,
+          "bad": 43,
+          "auroc": 0.7520519835841313,
+          "good_cue_rate": 0.029411764705882353,
+          "bad_cue_rate": 0.023255813953488372,
+          "heldout_tpr_at_max_10pct_fpr": 0.2558139534883721,
+          "partial_auroc_fpr_le_10pct": 0.5453236374109007
+        }
+      },
+      "by_person": {
+        "1": {
+          "n": 42,
+          "good": 13,
+          "bad": 29,
+          "auroc": 0.42175066312997345,
+          "good_cue_rate": 0.15384615384615385,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "8": {
+          "n": 42,
+          "good": 24,
+          "bad": 18,
+          "auroc": 0.7013888888888888,
+          "good_cue_rate": 0.125,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "15": {
+          "n": 36,
+          "good": 28,
+          "bad": 8,
+          "auroc": 0.7767857142857142,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.375,
+          "partial_auroc_fpr_le_10pct": 0.5300751879699248
+        },
+        "16": {
+          "n": 50,
+          "good": 31,
+          "bad": 19,
+          "auroc": 0.99830220713073,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.05263157894736842,
+          "heldout_tpr_at_max_10pct_fpr": 1.0,
+          "partial_auroc_fpr_le_10pct": 0.991064248056474
+        },
+        "22": {
+          "n": 50,
+          "good": 34,
+          "bad": 16,
+          "auroc": 0.5716911764705882,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        }
+      },
+      "mean_participant_auroc": 0.693983729981179,
+      "clip_mean": {
+        "n": 26,
+        "good": 13,
+        "bad": 13,
+        "auroc": 0.6213017751479291,
+        "good_cue_rate": 0.0,
+        "bad_cue_rate": 0.07692307692307693,
+        "heldout_tpr_at_max_10pct_fpr": 0.07692307692307693,
+        "partial_auroc_fpr_le_10pct": 0.5141700404858299
+      }
+    },
+    "crossfit_view": {
+      "overall": {
+        "n": 220,
+        "good": 130,
+        "bad": 90,
+        "auroc": 0.6846153846153846,
+        "good_cue_rate": 0.038461538461538464,
+        "bad_cue_rate": 0.0,
+        "heldout_tpr_at_max_10pct_fpr": 0.044444444444444446,
+        "partial_auroc_fpr_le_10pct": 0.4813315339631129
+      },
+      "by_view": {
+        "front": {
+          "n": 17,
+          "good": 14,
+          "bad": 3,
+          "auroc": 0.5,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "diagonal": {
+          "n": 92,
+          "good": 48,
+          "bad": 44,
+          "auroc": 0.6055871212121212,
+          "good_cue_rate": 0.0625,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "side": {
+          "n": 111,
+          "good": 68,
+          "bad": 43,
+          "auroc": 0.7520519835841313,
+          "good_cue_rate": 0.029411764705882353,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.2558139534883721,
+          "partial_auroc_fpr_le_10pct": 0.5453236374109007
+        }
+      },
+      "by_person": {
+        "1": {
+          "n": 42,
+          "good": 13,
+          "bad": 29,
+          "auroc": 0.4297082228116711,
+          "good_cue_rate": 0.15384615384615385,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "8": {
+          "n": 42,
+          "good": 24,
+          "bad": 18,
+          "auroc": 0.6921296296296295,
+          "good_cue_rate": 0.125,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "15": {
+          "n": 36,
+          "good": 28,
+          "bad": 8,
+          "auroc": 0.78125,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.375,
+          "partial_auroc_fpr_le_10pct": 0.5300751879699248
+        },
+        "16": {
+          "n": 50,
+          "good": 31,
+          "bad": 19,
+          "auroc": 0.9966044142614602,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 1.0,
+          "partial_auroc_fpr_le_10pct": 0.982128496112948
+        },
+        "22": {
+          "n": 50,
+          "good": 34,
+          "bad": 16,
+          "auroc": 0.5533088235294118,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        }
+      },
+      "mean_participant_auroc": 0.6906002180464345,
+      "clip_mean": {
+        "n": 26,
+        "good": 13,
+        "bad": 13,
+        "auroc": 0.6213017751479291,
+        "good_cue_rate": 0.0,
+        "bad_cue_rate": 0.0,
+        "heldout_tpr_at_max_10pct_fpr": 0.07692307692307693,
+        "partial_auroc_fpr_le_10pct": 0.5141700404858299
+      }
+    },
+    "crossfit_participant_max": {
+      "overall": {
+        "n": 220,
+        "good": 130,
+        "bad": 90,
+        "auroc": 0.688034188034188,
+        "good_cue_rate": 0.0,
+        "bad_cue_rate": 0.0,
+        "heldout_tpr_at_max_10pct_fpr": 0.044444444444444446,
+        "partial_auroc_fpr_le_10pct": 0.4817813765182186
+      },
+      "by_view": {
+        "front": {
+          "n": 17,
+          "good": 14,
+          "bad": 3,
+          "auroc": 0.5,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "diagonal": {
+          "n": 92,
+          "good": 48,
+          "bad": 44,
+          "auroc": 0.6055871212121212,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "side": {
+          "n": 111,
+          "good": 68,
+          "bad": 43,
+          "auroc": 0.7520519835841313,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.2558139534883721,
+          "partial_auroc_fpr_le_10pct": 0.5453236374109007
+        }
+      },
+      "by_person": {
+        "1": {
+          "n": 42,
+          "good": 13,
+          "bad": 29,
+          "auroc": 0.42175066312997345,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "8": {
+          "n": 42,
+          "good": 24,
+          "bad": 18,
+          "auroc": 0.7013888888888888,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        },
+        "15": {
+          "n": 36,
+          "good": 28,
+          "bad": 8,
+          "auroc": 0.7767857142857142,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.375,
+          "partial_auroc_fpr_le_10pct": 0.5300751879699248
+        },
+        "16": {
+          "n": 50,
+          "good": 31,
+          "bad": 19,
+          "auroc": 0.99830220713073,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 1.0,
+          "partial_auroc_fpr_le_10pct": 0.991064248056474
+        },
+        "22": {
+          "n": 50,
+          "good": 34,
+          "bad": 16,
+          "auroc": 0.5716911764705882,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.0,
+          "heldout_tpr_at_max_10pct_fpr": 0.0,
+          "partial_auroc_fpr_le_10pct": 0.47368421052631576
+        }
+      },
+      "mean_participant_auroc": 0.693983729981179,
+      "clip_mean": {
+        "n": 26,
+        "good": 13,
+        "bad": 13,
+        "auroc": 0.6213017751479291,
+        "good_cue_rate": 0.0,
+        "bad_cue_rate": 0.0,
+        "heldout_tpr_at_max_10pct_fpr": 0.07692307692307693,
+        "partial_auroc_fpr_le_10pct": 0.5141700404858299
+      }
+    }
+  },
+  "external_fold_one_crossfit_view": {}
+}

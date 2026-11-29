@@ -1,0 +1,552 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "q95_phase": 2.1231349828066803,
+      "q95_dtw": 178.97072466920042,
+      "q95_blend": 0.8110835728821627
+    },
+    {
+      "fold": 2,
+      "q95_phase": 3.4914171179426834,
+      "q95_dtw": 128.81857341318906,
+      "q95_blend": 0.9384740866951701
+    },
+    {
+      "fold": 3,
+      "q95_phase": 2.780111470362682,
+      "q95_dtw": 110.10293000733206,
+      "q95_blend": 0.7638493490352953
+    },
+    {
+      "fold": 4,
+      "q95_phase": 2.6227784955931384,
+      "q95_dtw": 99.49617534608075,
+      "q95_blend": 0.9242304904728732
+    },
+    {
+      "fold": 5,
+      "q95_phase": 2.4557212694337065,
+      "q95_dtw": 165.60924390298635,
+      "q95_blend": 0.9187486109976594
+    }
+  ],
+  "methods": {
+    "phase_envelope": {
+      "overall": {
+        "n": 1662,
+        "good": 828,
+        "bad": 834,
+        "auroc": 0.7141706924315618,
+        "good_cue_rate": 0.0966183574879227,
+        "bad_cue_rate": 0.37410071942446044,
+        "heldout_tpr_at_max_10pct_fpr": 0.3764988009592326,
+        "partial_auroc_fpr_le_10pct": 0.6111272690467001
+      },
+      "by_view": {
+        "front": {
+          "n": 554,
+          "good": 276,
+          "bad": 278,
+          "auroc": 0.6797518506933584,
+          "good_cue_rate": 0.10144927536231885,
+          "bad_cue_rate": 0.29136690647482016,
+          "heldout_tpr_at_max_10pct_fpr": 0.29136690647482016,
+          "partial_auroc_fpr_le_10pct": 0.5495228531133903
+        },
+        "diagonal": {
+          "n": 805,
+          "good": 401,
+          "bad": 404,
+          "auroc": 0.7552220932816474,
+          "good_cue_rate": 0.07481296758104738,
+          "bad_cue_rate": 0.4381188118811881,
+          "heldout_tpr_at_max_10pct_fpr": 0.48514851485148514,
+          "partial_auroc_fpr_le_10pct": 0.671457105022748
+        },
+        "side": {
+          "n": 303,
+          "good": 151,
+          "bad": 152,
+          "auroc": 0.7202858138724294,
+          "good_cue_rate": 0.1456953642384106,
+          "bad_cue_rate": 0.35526315789473684,
+          "heldout_tpr_at_max_10pct_fpr": 0.3157894736842105,
+          "partial_auroc_fpr_le_10pct": 0.5960906972904552
+        }
+      },
+      "by_person": {
+        "p01": {
+          "n": 330,
+          "good": 165,
+          "bad": 165,
+          "auroc": 0.7338108356290174,
+          "good_cue_rate": 0.15757575757575756,
+          "bad_cue_rate": 0.49696969696969695,
+          "heldout_tpr_at_max_10pct_fpr": 0.24242424242424243,
+          "partial_auroc_fpr_le_10pct": 0.5707312358030061
+        },
+        "p02": {
+          "n": 333,
+          "good": 165,
+          "bad": 168,
+          "auroc": 0.6749278499278499,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.011904761904761904,
+          "heldout_tpr_at_max_10pct_fpr": 0.36904761904761907,
+          "partial_auroc_fpr_le_10pct": 0.6208323839902787
+        },
+        "p03": {
+          "n": 330,
+          "good": 165,
+          "bad": 165,
+          "auroc": 0.7942699724517907,
+          "good_cue_rate": 0.12727272727272726,
+          "bad_cue_rate": 0.45454545454545453,
+          "heldout_tpr_at_max_10pct_fpr": 0.37575757575757573,
+          "partial_auroc_fpr_le_10pct": 0.596636218645788
+        },
+        "p04": {
+          "n": 330,
+          "good": 165,
+          "bad": 165,
+          "auroc": 0.8445913682277318,
+          "good_cue_rate": 0.024242424242424242,
+          "bad_cue_rate": 0.36363636363636365,
+          "heldout_tpr_at_max_10pct_fpr": 0.6424242424242425,
+          "partial_auroc_fpr_le_10pct": 0.7143685660432072
+        },
+        "p05": {
+          "n": 339,
+          "good": 168,
+          "bad": 171,
+          "auroc": 0.6551796157059315,
+          "good_cue_rate": 0.17261904761904762,
+          "bad_cue_rate": 0.543859649122807,
+          "heldout_tpr_at_max_10pct_fpr": 0.49122807017543857,
+          "partial_auroc_fpr_le_10pct": 0.6974160547567749
+        }
+      },
+      "mean_participant_auroc": 0.7405559283884642,
+      "by_error": {
+        "ERR_SHALLOW_SQUAT": {
+          "n": 996,
+          "good": 828,
+          "bad": 168,
+          "auroc": 0.6921943294225903,
+          "good_cue_rate": 0.0966183574879227,
+          "bad_cue_rate": 0.27380952380952384,
+          "heldout_tpr_at_max_10pct_fpr": 0.27976190476190477,
+          "partial_auroc_fpr_le_10pct": 0.549303512404199,
+          "exact_rule_top1": 0.7559523809523809
+        },
+        "ERR_KNEES_INSIDE": {
+          "n": 996,
+          "good": 828,
+          "bad": 168,
+          "auroc": 0.5919024614676789,
+          "good_cue_rate": 0.0966183574879227,
+          "bad_cue_rate": 0.2261904761904762,
+          "heldout_tpr_at_max_10pct_fpr": 0.2261904761904762,
+          "partial_auroc_fpr_le_10pct": 0.5515661133510104,
+          "exact_rule_top1": 0.22023809523809523
+        },
+        "ERR_TORSO_TO_SIDE": {
+          "n": 993,
+          "good": 828,
+          "bad": 165,
+          "auroc": 0.6549553506075245,
+          "good_cue_rate": 0.0966183574879227,
+          "bad_cue_rate": 0.2727272727272727,
+          "heldout_tpr_at_max_10pct_fpr": 0.2727272727272727,
+          "partial_auroc_fpr_le_10pct": 0.5651788672383637,
+          "exact_rule_top1": 0.10909090909090909
+        },
+        "ERR_KNEES_FORWARD": {
+          "n": 993,
+          "good": 828,
+          "bad": 165,
+          "auroc": 0.7427902210510905,
+          "good_cue_rate": 0.0966183574879227,
+          "bad_cue_rate": 0.4484848484848485,
+          "heldout_tpr_at_max_10pct_fpr": 0.4484848484848485,
+          "partial_auroc_fpr_le_10pct": 0.644122383252818,
+          "exact_rule_top1": 0.49696969696969695
+        },
+        "ERR_LIFTED_HEELS": {
+          "n": 996,
+          "good": 828,
+          "bad": 168,
+          "auroc": 0.8884647458017023,
+          "good_cue_rate": 0.0966183574879227,
+          "bad_cue_rate": 0.6488095238095238,
+          "heldout_tpr_at_max_10pct_fpr": 0.6547619047619048,
+          "partial_auroc_fpr_le_10pct": 0.7452341602799268,
+          "exact_rule_top1": 0.43452380952380953
+        }
+      },
+      "error_type_hit": {
+        "top1": 0.4040767386091127,
+        "top2": 0.6402877697841727
+      },
+      "localization": {
+        "top1": 0.7841726618705036,
+        "top2": 0.9424460431654677
+      },
+      "physical_rep_view_averaged": {
+        "n": 554,
+        "good": 276,
+        "bad": 278,
+        "auroc": 0.7743978730059431,
+        "good_cue_rate": 0.0,
+        "bad_cue_rate": 0.3669064748201439,
+        "heldout_tpr_at_max_10pct_fpr": 0.5503597122302158,
+        "partial_auroc_fpr_le_10pct": 0.7333026027690434
+      }
+    },
+    "phase_mean_dtw": {
+      "overall": {
+        "n": 1662,
+        "good": 828,
+        "bad": 834,
+        "auroc": 0.6126692848619655,
+        "good_cue_rate": 0.20531400966183574,
+        "bad_cue_rate": 0.28776978417266186,
+        "heldout_tpr_at_max_10pct_fpr": 0.22182254196642687,
+        "partial_auroc_fpr_le_10pct": 0.5628424796394769
+      },
+      "by_view": {
+        "front": {
+          "n": 554,
+          "good": 276,
+          "bad": 278,
+          "auroc": 0.6350484829527683,
+          "good_cue_rate": 0.05434782608695652,
+          "bad_cue_rate": 0.10431654676258993,
+          "heldout_tpr_at_max_10pct_fpr": 0.17985611510791366,
+          "partial_auroc_fpr_le_10pct": 0.5300693083976754
+        },
+        "diagonal": {
+          "n": 805,
+          "good": 401,
+          "bad": 404,
+          "auroc": 0.6090898990148391,
+          "good_cue_rate": 0.341645885286783,
+          "bad_cue_rate": 0.42326732673267325,
+          "heldout_tpr_at_max_10pct_fpr": 0.30198019801980197,
+          "partial_auroc_fpr_le_10pct": 0.599516061331819
+        },
+        "side": {
+          "n": 303,
+          "good": 151,
+          "bad": 152,
+          "auroc": 0.662643778319972,
+          "good_cue_rate": 0.11920529801324503,
+          "bad_cue_rate": 0.2631578947368421,
+          "heldout_tpr_at_max_10pct_fpr": 0.21710526315789475,
+          "partial_auroc_fpr_le_10pct": 0.5443809506338171
+        }
+      },
+      "by_person": {
+        "p01": {
+          "n": 330,
+          "good": 165,
+          "bad": 165,
+          "auroc": 0.6707438016528925,
+          "good_cue_rate": 0.3393939393939394,
+          "bad_cue_rate": 0.42424242424242425,
+          "heldout_tpr_at_max_10pct_fpr": 0.37575757575757573,
+          "partial_auroc_fpr_le_10pct": 0.645933014354067
+        },
+        "p02": {
+          "n": 333,
+          "good": 165,
+          "bad": 168,
+          "auroc": 0.5014069264069264,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.005952380952380952,
+          "heldout_tpr_at_max_10pct_fpr": 0.19642857142857142,
+          "partial_auroc_fpr_le_10pct": 0.5294106478317004
+        },
+        "p03": {
+          "n": 330,
+          "good": 165,
+          "bad": 165,
+          "auroc": 0.6001101928374656,
+          "good_cue_rate": 0.26666666666666666,
+          "bad_cue_rate": 0.3212121212121212,
+          "heldout_tpr_at_max_10pct_fpr": 0.09696969696969697,
+          "partial_auroc_fpr_le_10pct": 0.4964960610893625
+        },
+        "p04": {
+          "n": 330,
+          "good": 165,
+          "bad": 165,
+          "auroc": 0.8262258953168045,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.13333333333333333,
+          "heldout_tpr_at_max_10pct_fpr": 0.5696969696969697,
+          "partial_auroc_fpr_le_10pct": 0.7047025276690349
+        },
+        "p05": {
+          "n": 339,
+          "good": 168,
+          "bad": 171,
+          "auroc": 0.5880673906989696,
+          "good_cue_rate": 0.4166666666666667,
+          "bad_cue_rate": 0.5497076023391813,
+          "heldout_tpr_at_max_10pct_fpr": 0.38596491228070173,
+          "partial_auroc_fpr_le_10pct": 0.6586861891571033
+        }
+      },
+      "mean_participant_auroc": 0.6373108413826116,
+      "by_error": {
+        "ERR_SHALLOW_SQUAT": {
+          "n": 996,
+          "good": 828,
+          "bad": 168,
+          "auroc": 0.5507821486082356,
+          "good_cue_rate": 0.20531400966183574,
+          "bad_cue_rate": 0.13095238095238096,
+          "heldout_tpr_at_max_10pct_fpr": 0.07738095238095238,
+          "partial_auroc_fpr_le_10pct": 0.5025683169275846,
+          "exact_rule_top1": 0.7559523809523809
+        },
+        "ERR_KNEES_INSIDE": {
+          "n": 996,
+          "good": 828,
+          "bad": 168,
+          "auroc": 0.5211999654934438,
+          "good_cue_rate": 0.20531400966183574,
+          "bad_cue_rate": 0.2261904761904762,
+          "heldout_tpr_at_max_10pct_fpr": 0.18452380952380953,
+          "partial_auroc_fpr_le_10pct": 0.536219776494376,
+          "exact_rule_top1": 0.22023809523809523
+        },
+        "ERR_TORSO_TO_SIDE": {
+          "n": 993,
+          "good": 828,
+          "bad": 165,
+          "auroc": 0.6045308154003806,
+          "good_cue_rate": 0.20531400966183574,
+          "bad_cue_rate": 0.23636363636363636,
+          "heldout_tpr_at_max_10pct_fpr": 0.18787878787878787,
+          "partial_auroc_fpr_le_10pct": 0.5481820493262141,
+          "exact_rule_top1": 0.10909090909090909
+        },
+        "ERR_KNEES_FORWARD": {
+          "n": 993,
+          "good": 828,
+          "bad": 165,
+          "auroc": 0.6235104669887278,
+          "good_cue_rate": 0.20531400966183574,
+          "bad_cue_rate": 0.3212121212121212,
+          "heldout_tpr_at_max_10pct_fpr": 0.21212121212121213,
+          "partial_auroc_fpr_le_10pct": 0.5669894983396128,
+          "exact_rule_top1": 0.49696969696969695
+        },
+        "ERR_LIFTED_HEELS": {
+          "n": 996,
+          "good": 828,
+          "bad": 168,
+          "auroc": 0.7633712905452035,
+          "good_cue_rate": 0.20531400966183574,
+          "bad_cue_rate": 0.5238095238095238,
+          "heldout_tpr_at_max_10pct_fpr": 0.44642857142857145,
+          "partial_auroc_fpr_le_10pct": 0.660065017616505,
+          "exact_rule_top1": 0.43452380952380953
+        }
+      },
+      "error_type_hit": {
+        "top1": 0.4040767386091127,
+        "top2": 0.6402877697841727
+      },
+      "localization": {
+        "top1": 0.7841726618705036,
+        "top2": 0.9424460431654677
+      },
+      "physical_rep_view_averaged": {
+        "n": 554,
+        "good": 276,
+        "bad": 278,
+        "auroc": 0.6421123970388907,
+        "good_cue_rate": 0.06159420289855073,
+        "bad_cue_rate": 0.26618705035971224,
+        "heldout_tpr_at_max_10pct_fpr": 0.28776978417266186,
+        "partial_auroc_fpr_le_10pct": 0.5996246481076009
+      }
+    },
+    "phase_mean_dtw_view_q95": {
+      "overall": {
+        "n": 1662,
+        "good": 828,
+        "bad": 834,
+        "auroc": 0.6117873816888518,
+        "good_cue_rate": 0.18478260869565216,
+        "bad_cue_rate": 0.2745803357314149,
+        "heldout_tpr_at_max_10pct_fpr": 0.2290167865707434,
+        "partial_auroc_fpr_le_10pct": 0.5557604259841554
+      },
+      "by_view": {
+        "front": {
+          "n": 554,
+          "good": 276,
+          "bad": 278,
+          "auroc": 0.6135048482952769,
+          "good_cue_rate": 0.09782608695652174,
+          "bad_cue_rate": 0.12949640287769784,
+          "heldout_tpr_at_max_10pct_fpr": 0.12949640287769784,
+          "partial_auroc_fpr_le_10pct": 0.5098749375785413
+        },
+        "diagonal": {
+          "n": 805,
+          "good": 401,
+          "bad": 404,
+          "auroc": 0.6103306091207624,
+          "good_cue_rate": 0.2543640897755611,
+          "bad_cue_rate": 0.37376237623762376,
+          "heldout_tpr_at_max_10pct_fpr": 0.30198019801980197,
+          "partial_auroc_fpr_le_10pct": 0.5946103994833136
+        },
+        "side": {
+          "n": 303,
+          "good": 151,
+          "bad": 152,
+          "auroc": 0.6650400836528407,
+          "good_cue_rate": 0.15894039735099338,
+          "bad_cue_rate": 0.27631578947368424,
+          "heldout_tpr_at_max_10pct_fpr": 0.21052631578947367,
+          "partial_auroc_fpr_le_10pct": 0.5526132340261598
+        }
+      },
+      "by_person": {
+        "p01": {
+          "n": 330,
+          "good": 165,
+          "bad": 165,
+          "auroc": 0.6984756657483931,
+          "good_cue_rate": 0.19393939393939394,
+          "bad_cue_rate": 0.42424242424242425,
+          "heldout_tpr_at_max_10pct_fpr": 0.4121212121212121,
+          "partial_auroc_fpr_le_10pct": 0.6532792035184379
+        },
+        "p02": {
+          "n": 333,
+          "good": 165,
+          "bad": 168,
+          "auroc": 0.4923520923520923,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.005952380952380952,
+          "heldout_tpr_at_max_10pct_fpr": 0.11904761904761904,
+          "partial_auroc_fpr_le_10pct": 0.5152654363180679
+        },
+        "p03": {
+          "n": 330,
+          "good": 165,
+          "bad": 165,
+          "auroc": 0.6137006427915519,
+          "good_cue_rate": 0.23030303030303031,
+          "bad_cue_rate": 0.2545454545454545,
+          "heldout_tpr_at_max_10pct_fpr": 0.10303030303030303,
+          "partial_auroc_fpr_le_10pct": 0.4992992122178725
+        },
+        "p04": {
+          "n": 330,
+          "good": 165,
+          "bad": 165,
+          "auroc": 0.8383103764921946,
+          "good_cue_rate": 0.0,
+          "bad_cue_rate": 0.11515151515151516,
+          "heldout_tpr_at_max_10pct_fpr": 0.5272727272727272,
+          "partial_auroc_fpr_le_10pct": 0.7086656034024456
+        },
+        "p05": {
+          "n": 339,
+          "good": 168,
+          "bad": 171,
+          "auroc": 0.5645015316067947,
+          "good_cue_rate": 0.49404761904761907,
+          "bad_cue_rate": 0.5672514619883041,
+          "heldout_tpr_at_max_10pct_fpr": 0.3391812865497076,
+          "partial_auroc_fpr_le_10pct": 0.6164753990238755
+        }
+      },
+      "mean_participant_auroc": 0.6414680617982054,
+      "by_error": {
+        "ERR_SHALLOW_SQUAT": {
+          "n": 996,
+          "good": 828,
+          "bad": 168,
+          "auroc": 0.5295678053830227,
+          "good_cue_rate": 0.18478260869565216,
+          "bad_cue_rate": 0.10714285714285714,
+          "heldout_tpr_at_max_10pct_fpr": 0.07142857142857142,
+          "partial_auroc_fpr_le_10pct": 0.49190609373675737,
+          "exact_rule_top1": 0.7559523809523809
+        },
+        "ERR_KNEES_INSIDE": {
+          "n": 996,
+          "good": 828,
+          "bad": 168,
+          "auroc": 0.5227958937198068,
+          "good_cue_rate": 0.18478260869565216,
+          "bad_cue_rate": 0.20833333333333334,
+          "heldout_tpr_at_max_10pct_fpr": 0.17261904761904762,
+          "partial_auroc_fpr_le_10pct": 0.5289325366556488,
+          "exact_rule_top1": 0.22023809523809523
+        },
+        "ERR_TORSO_TO_SIDE": {
+          "n": 993,
+          "good": 828,
+          "bad": 165,
+          "auroc": 0.6185843946713511,
+          "good_cue_rate": 0.18478260869565216,
+          "bad_cue_rate": 0.2727272727272727,
+          "heldout_tpr_at_max_10pct_fpr": 0.21212121212121213,
+          "partial_auroc_fpr_le_10pct": 0.5472266524898104,
+          "exact_rule_top1": 0.10909090909090909
+        },
+        "ERR_KNEES_FORWARD": {
+          "n": 993,
+          "good": 828,
+          "bad": 165,
+          "auroc": 0.6167105841018885,
+          "good_cue_rate": 0.18478260869565216,
+          "bad_cue_rate": 0.26666666666666666,
+          "heldout_tpr_at_max_10pct_fpr": 0.22424242424242424,
+          "partial_auroc_fpr_le_10pct": 0.5580750294709105,
+          "exact_rule_top1": 0.49696969696969695
+        },
+        "ERR_LIFTED_HEELS": {
+          "n": 996,
+          "good": 828,
+          "bad": 168,
+          "auroc": 0.7714875201288245,
+          "good_cue_rate": 0.18478260869565216,
+          "bad_cue_rate": 0.5178571428571429,
+          "heldout_tpr_at_max_10pct_fpr": 0.4642857142857143,
+          "partial_auroc_fpr_le_10pct": 0.652550760960372,
+          "exact_rule_top1": 0.43452380952380953
+        }
+      },
+      "error_type_hit": {
+        "top1": 0.4040767386091127,
+        "top2": 0.6402877697841727
+      },
+      "localization": {
+        "top1": 0.7841726618705036,
+        "top2": 0.9424460431654677
+      },
+      "physical_rep_view_averaged": {
+        "n": 554,
+        "good": 276,
+        "bad": 278,
+        "auroc": 0.637746324679387,
+        "good_cue_rate": 0.07246376811594203,
+        "bad_cue_rate": 0.2733812949640288,
+        "heldout_tpr_at_max_10pct_fpr": 0.28776978417266186,
+        "partial_auroc_fpr_le_10pct": 0.5745874696124107
+      }
+    }
+  }
+}
