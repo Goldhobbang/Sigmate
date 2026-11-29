@@ -20,10 +20,8 @@ def add_arguments(parser, demo_root):
     parser.add_argument("--max-frames",type=int,default=None)
     parser.add_argument("--max-seconds",type=float,default=600)
     parser.add_argument("--font",type=Path,help="Korean TTF/TTC font for saved overlay")
-    parser.add_argument("--quality-model",type=Path,default=demo_root/"artifacts"/"quality"/"quality-bundle.json")
-    parser.add_argument("--experimental-view-templates",action="store_true",
-        help="Opt into view templates; current synthetic-cue regression is worse than MM-Fit baseline")
-    parser.add_argument("--no-quality",action="store_true",help="MM-Fit baseline without classifier/view templates")
+    parser.add_argument("--deviation-model",type=Path,default=demo_root/"artifacts"/"deviation"/"normal-bundle.json")
+    parser.add_argument("--profile",choices=["squat","push_up","table_push_up"],help="Table push-ups use a separate reference profile")
     parser.add_argument("--pose-replay",type=Path,help="MM-Fit/synthetic Nx17x2 replay for deterministic E2E")
 
 def draw_skeleton(frame,pose,highlight=()):
@@ -53,10 +51,10 @@ class SessionWriter:
         save_json(self.root/"summary.json",dict(self.meta,reps=self.events,
             elapsed_seconds=time.perf_counter()-self.started))
         with (self.root/"repetitions.csv").open("w",newline="",encoding="utf-8-sig") as f:
-            fields=["rep","start_frame","end_frame","dtw_distance","error_types","joints","cues"]
+            fields=["rep","start_frame","end_frame","dtw_distance","deviation_score","error_types","joints","cues"]
             writer=csv.DictWriter(f,fieldnames=fields);writer.writeheader()
             for e in self.events:
-                writer.writerow({k:e.get(k) for k in fields[:4]}|{
+                writer.writerow({k:e.get(k) for k in fields[:5]}|{
                     "error_types":";".join(x["type"] for x in e["errors"]),
                     "joints":";".join(sorted({j for x in e["errors"] for j in x["joints"]})),
                     "cues":";".join(x["cue"] for x in e["errors"])})
@@ -93,17 +91,13 @@ def run(args):
     fps=float(capture.get(cv2.CAP_PROP_FPS))
     if not np.isfinite(fps) or not 1<=fps<=240:fps=30.
     replay=None;landmarker=None;writer=None;status="failed"
-    predictor=None;view_references={}
-    if not args.no_quality and args.quality_model.is_file():
-        from sigmate_ai.quality.inference import QualityPredictor,VIEWS
-        predictor=QualityPredictor(args.quality_model)
-        for view in VIEWS:
-            file=args.quality_model.parent/f"reference-{args.exercise}-{view}.json"
-            if file.is_file():view_references[view]=load_reference(file)
-    options=dict(ref.get("counter",{}))
-    if predictor is not None:options["min_range"]=predictor.bundle.get("counter_min_range",18)
-    coach=LiveCoach(ref,fps=fps,counter_options=options,
-                    quality_predictor=predictor,view_references=view_references,use_view_templates=args.experimental_view_templates)
+    from sigmate_ai.deviation.model import DeviationPredictor
+    if not args.deviation_model.is_file():raise FileNotFoundError(args.deviation_model)
+    profile=args.profile or args.exercise
+    if profile=="squat" and args.exercise!="squat" or profile!="squat" and args.exercise=="squat":raise ValueError("profile/exercise mismatch")
+    predictor=DeviationPredictor(args.deviation_model,profile)
+    options=dict(ref.get("counter",{}));options["min_range"]=12
+    coach=LiveCoach(ref,fps=fps,counter_options=options,deviation_predictor=predictor)
     try:
         if args.pose_replay:
             if not args.source:raise ValueError("--pose-replay requires --source video")
@@ -144,9 +138,9 @@ def run(args):
             lines=[f'운동 {args.exercise}  DTW 모범 대조',
                    f'반복 {result["count"]}  구간 {result["phase"]}  FPS {display_fps:.1f}']
             lines+=result["cues"] or (["관절 검출을 기다립니다."] if not result["stable"] else ["동작을 이어가세요."])
-            q=result.get("quality")
-            if q and q.get("available",True):
-                lines.append(f'최근 회차 good {q["good_probability"]:.0%} / bad {q["bad_probability"]:.0%} / {q["view"]}')
+            deviation=result.get("deviation")
+            if deviation and deviation.get("available"):
+                lines.append(f'어긋남 점수 {deviation["deviation_score"]:.1f} / {deviation["view"]}')
             draw_status(frame,lines,region)
             writer.write(frame,result,index,source_ms);index+=1
             if not args.headless:

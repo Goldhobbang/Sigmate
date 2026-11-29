@@ -1,0 +1,20 @@
+{
+  "disk_used_bytes": 10180497408,
+  "disk_cap_bytes": 15000000000,
+  "initial_cleanup_headroom_bytes": 8004100000,
+  "model_sha256": "f4e73f013967f014aed6394eaefa2d4c1263cbc0cc7ab8fa5843ed2cfbef06b0",
+  "fit_roles": {
+    "mendeley/test/bad_unused_or_eval": 268,
+    "mendeley/test/good": 314,
+    "mendeley/train/bad_unused_or_eval": 814,
+    "mendeley/train/good": 856,
+    "mendeley/validation/bad_unused_or_eval": 285,
+    "mendeley/validation/good": 299,
+    "rehab/train/good": 236,
+    "rehab/train/bad_unused_or_eval": 148,
+    "rehab/test/good": 52,
+    "rehab/test/bad_unused_or_eval": 26,
+    "rehab/validation/good": 74,
+    "rehab/validation/bad_unused_or_eval": 48
+  }
+}

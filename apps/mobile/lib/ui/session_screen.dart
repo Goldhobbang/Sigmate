@@ -11,7 +11,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:sigmate/core/format.dart';
 import 'package:sigmate/data/models.dart';
 import 'package:sigmate/pose/coach_engine.dart';
-import 'package:sigmate/pose/quality_model.dart';
+import 'package:sigmate/pose/deviation_model.dart';
 import 'package:sigmate/pose/pose_capture.dart';
 import 'package:sigmate/ui/pose_assessment_card.dart';
 import 'package:sigmate/ui/session_result_screen.dart';
@@ -39,7 +39,7 @@ class _SessionScreenState extends State<SessionScreen>
   Timer? _ticker;
   final _notes = TextEditingController();
   int _runGeneration = 0, _videoMs = 0;
-  bool _experimentalViewTemplates = false;
+  bool _tablePushUp = false;
 
   @override
   void initState() {
@@ -109,37 +109,20 @@ class _SessionScreenState extends State<SessionScreen>
         final baseReference = CoachReference(
           jsonDecode(json) as Map<String, dynamic>,
         );
-        final qualityJson = await rootBundle.loadString(
-          'assets/quality/quality-bundle.json',
+        final modelJson = await rootBundle.loadString(
+          'assets/deviation/normal-bundle.json',
         );
-        final quality = QualityRuntime(
-          jsonDecode(qualityJson) as Map<String, dynamic>,
+        final model = DeviationRuntime(
+          jsonDecode(modelJson) as Map<String, dynamic>,
         );
-        final references = <String, CoachReference>{};
-        for (final view in QualityRuntime.views) {
-          final text = await rootBundle.loadString(
-            'assets/quality/reference-$exercise-$view.json',
-          );
-          references[view] = CoachReference(
-            jsonDecode(text) as Map<String, dynamic>,
-          );
-        }
+        final profile = exercise == 'push_up' && _tablePushUp
+            ? 'table_push_up'
+            : exercise;
         _coach = PoseCoach(
           baseReference,
-          counterMinRange: (quality.bundle['counter_min_range'] as num? ?? 18)
-              .toDouble(),
-          qualityAssessor: (poses) => quality.predict(poses, exercise),
-          referenceSelector: (poses) {
-            final prediction = quality.predict(poses, exercise);
-            if ((prediction['view_confidence'] as num) < .60) return null;
-            final candidate = references[prediction['view']];
-            if (candidate == null) return null;
-            if (_experimentalViewTemplates) return candidate;
-            baseReference.cuePriority
-              ..clear()
-              ..addAll(candidate.cuePriority);
-            return null;
-          },
+          counterMinRange: 12,
+          deviationAssessor: (poses) =>
+              model.predict(poses, exercise, profile: profile),
         );
         _startedAt = DateTime.now().toUtc();
         _clock.start();
@@ -324,16 +307,16 @@ class _SessionScreenState extends State<SessionScreen>
                 ),
               if (_running)
                 OutlinedButton(onPressed: _pause, child: const Text('일시정지')),
-              if (kDebugMode && _startedAt == null)
+              if (['pushup', 'push_up'].contains(widget.exercise) &&
+                  _startedAt == null)
                 CheckboxListTile(
-                  value: _experimentalViewTemplates,
+                  value: _tablePushUp,
                   onChanged: _starting
                       ? null
-                      : (value) => setState(
-                          () => _experimentalViewTemplates = value ?? false,
-                        ),
-                  title: const Text('시점별 모범 실험'),
-                  subtitle: const Text('기존 모범보다 오탐이 늘 수 있어 기본으로 사용하지 않습니다.'),
+                      : (value) =>
+                            setState(() => _tablePushUp = value ?? false),
+                  title: const Text('탁자 푸시업'),
+                  subtitle: const Text('손을 탁자에 짚는 동작은 별도 기준으로 대조합니다.'),
                 ),
               if (kDebugMode && _startedAt == null)
                 TextButton.icon(

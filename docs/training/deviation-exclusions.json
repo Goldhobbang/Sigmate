@@ -1,0 +1,102 @@
+[
+  {
+    "dataset": "rehab",
+    "id": "PM_010-Camera17-30fps-rep5",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_029-Camera17-30fps-rep5",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_031-Camera17-30fps-rep6",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_031-Camera17-30fps-rep7",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_031-Camera17-30fps-rep8",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_031-Camera17-30fps-rep10",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_038-Camera17-30fps-rep6",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_044-Camera17-30fps-rep6",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_044-Camera17-30fps-rep8",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_045-Camera17-30fps-rep6",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_107-Camera17-30fps-rep1",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_108-Camera17-30fps-rep10",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_119-Camera17-30fps-rep1",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_119-Camera17-30fps-rep2",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_119-Camera17-30fps-rep3",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_119-Camera17-30fps-rep4",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_119-Camera17-30fps-rep11",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_121-Camera17-30fps-rep1",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_121-Camera17-30fps-rep4",
+    "reason": "large_extra_person"
+  },
+  {
+    "dataset": "rehab",
+    "id": "PM_121-Camera17-30fps-rep11",
+    "reason": "large_extra_person"
+  }
+]

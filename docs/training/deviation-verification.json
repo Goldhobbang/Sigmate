@@ -1,0 +1,11 @@
+{
+  "python": "19 passed",
+  "flutter": "11 passed",
+  "flutter_analyze": "No issues found",
+  "python_dart_parity_cases": 9,
+  "includes_feedback_sentence_parity": true,
+  "e2e": "144 frames / 3 reps, Korean overlay + deviation JSON/CSV, synthetic video + cached pose replay",
+  "physical_phone_latency": "not measured",
+  "apk_build": "not run in this task",
+  "public_fixture_source": "hand-defined synthetic kinematics only; no recorded or dataset-derived pose sequence"
+}

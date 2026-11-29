@@ -88,19 +88,16 @@ class _SessionResultScreenState extends State<SessionResultScreen> {
                 Card(
                   child: ListTile(
                     title: Text(
-                      '${rep["rep"]}회 · DTW ${(rep["dtw_distance"] as num).toStringAsFixed(3)}',
+                      '${rep["rep"]}회 · DTW ${(rep["dtw_distance"] as num? ?? 0).toStringAsFixed(3)}',
                     ),
-                    trailing:
-                        rep['quality'] == null ||
-                            (rep['quality'] as Map)['available'] == false
+                    trailing: rep['deviation_score'] == null
                         ? null
                         : Text(
-                            'good ${(((rep["quality"] as Map)["good_probability"] as num) * 100).toStringAsFixed(0)}%\n'
-                            'bad ${(((rep["quality"] as Map)["bad_probability"] as num) * 100).toStringAsFixed(0)}%',
+                            '어긋남 점수\n${(rep['deviation_score'] as num).toStringAsFixed(1)}',
                           ),
                     subtitle: Text(
                       (rep['errors'] as List).isEmpty
-                          ? '검출된 오류 없음'
+                          ? '95백분위 범위를 넘는 관절 차이 없음'
                           : (rep['errors'] as List)
                                 .map((e) => e['cue'])
                                 .join('\n'),

@@ -21,7 +21,8 @@ class HomeScreen extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
           children: [
             const NoticeBanner(
-              message: '카메라로 횟수와 자세를 기기에서 분석합니다. 회차가 끝나면 실험적 good/bad 추정과 관절 피드백을 확인하세요.',
+              message:
+                  '카메라로 횟수와 자세를 기기에서 분석합니다. 회차가 끝나면 어긋남 점수와 관절·구간별 피드백을 확인하세요.',
             ),
             const SizedBox(height: 16),
             SectionCard(

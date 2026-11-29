@@ -6,7 +6,7 @@ import 'package:sigmate/data/models.dart';
 import 'package:sigmate/ui/session_result_screen.dart';
 
 void main() {
-  qualityProbabilityUiTests();
+  deviationUiTests();
   testWidgets('held tracking and Korean cues are readable on a narrow screen', (
     tester,
   ) async {
@@ -62,8 +62,8 @@ void main() {
   });
 }
 
-void qualityProbabilityUiTests() {
-  testWidgets('shows learned probability and abstains for unobservable reps', (
+void deviationUiTests() {
+  testWidgets('shows deviation score without class probabilities', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -77,10 +77,9 @@ void qualityProbabilityUiTests() {
               tracking: 'observed',
               cues: [],
               joints: {},
-              quality: {
+              deviation: {
                 'available': true,
-                'good_probability': .3,
-                'bad_probability': .7,
+                'deviation_score': 72.5,
                 'view': 'side',
               },
             ),
@@ -88,9 +87,8 @@ void qualityProbabilityUiTests() {
         ),
       ),
     );
-    expect(find.textContaining('good 30%'), findsOneWidget);
-    expect(find.textContaining('bad 70%'), findsOneWidget);
-    expect(find.textContaining('촬영 각도'), findsOneWidget);
+    expect(find.textContaining('어긋남 점수 72.5'), findsOneWidget);
+    expect(find.textContaining('확률이 아닙니다'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

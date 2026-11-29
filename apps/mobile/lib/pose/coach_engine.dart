@@ -292,7 +292,7 @@ class CoachFrame {
     required this.cues,
     required this.joints,
     this.summary,
-    this.quality,
+    this.deviation,
   });
   final int count;
   final String phase, tracking;
@@ -300,7 +300,7 @@ class CoachFrame {
   final List<String> cues;
   final Set<int> joints;
   final Map<String, dynamic>? summary;
-  final Map<String, dynamic>? quality;
+  final Map<String, dynamic>? deviation;
 }
 
 List<List<PosePoint>> resamplePose(List<List<PosePoint>> poses, int n) {
@@ -390,13 +390,11 @@ List<double> alignmentFeatures(List<PosePoint> pose) {
 class PoseCoach {
   PoseCoach(
     this.reference, {
-    this.qualityAssessor,
-    this.referenceSelector,
+    this.deviationAssessor,
     double counterMinRange = 18,
   }) : counter = AdaptivePoseCounter(minRange: counterMinRange);
-  final Map<String, dynamic> Function(List<List<PosePoint>>)? qualityAssessor;
-  final CoachReference? Function(List<List<PosePoint>>)? referenceSelector;
-  Map<String, dynamic>? lastQuality;
+  final Map<String, dynamic> Function(List<List<PosePoint>>)? deviationAssessor;
+  Map<String, dynamic>? lastDeviation;
   CoachReference reference;
   final AdaptivePoseCounter counter;
   final List<Map<String, dynamic>> repetitions = [];
@@ -431,9 +429,31 @@ class PoseCoach {
   }
 
   Map<String, dynamic> _summarize(int ms) {
-    final selected = referenceSelector?.call(_buffer);
-    if (selected != null) reference = selected;
-    lastQuality = qualityAssessor?.call(_buffer);
+    lastDeviation = deviationAssessor?.call(_buffer);
+    if (deviationAssessor != null) {
+      final result = lastDeviation!;
+      final errors = (result['joint_phase_feedback'] as List)
+          .cast<Map<String, dynamic>>();
+      _heldCues = errors
+          .map(
+            (e) => CueRule(
+              'deviation',
+              const [],
+              0,
+              (e['joint_indices'] as List).cast<int>(),
+              e['cue'] as String,
+            ),
+          )
+          .toList();
+      return {
+        ...result,
+        'rep': counter.count,
+        'start_ms': _startMs,
+        'end_ms': ms,
+        'errors': errors,
+      };
+    }
+
     final sampled = resamplePose(_buffer, 48),
         alignment = alignDtw(sampled, reference.poses);
     final fs = sampled.map(poseFeatures).toList();
@@ -488,20 +508,7 @@ class PoseCoach {
         });
       }
     }
-    if ((lastQuality?['bad_probability'] as num? ?? 0) >= .5) {
-      errors.sort(
-        (a, b) => (reference.cuePriority[b['type']] as num? ?? 1).compareTo(
-          reference.cuePriority[a['type']] as num? ?? 1,
-        ),
-      );
-      _heldCues.sort(
-        (a, b) => (reference.cuePriority[b.type] as num? ?? 1).compareTo(
-          reference.cuePriority[a.type] as num? ?? 1,
-        ),
-      );
-    }
     return {
-      'quality': lastQuality,
       'rep': counter.count,
       'start_ms': _startMs,
       'end_ms': ms,
@@ -534,10 +541,6 @@ class PoseCoach {
     if (_buffer.isEmpty) _startMs = ms;
     _buffer.add(pose);
     if (_buffer.length > 360) _buffer.removeAt(0);
-    if (_buffer.length >= 12 && _buffer.length % 12 == 0) {
-      final selected = referenceSelector?.call(_buffer);
-      if (selected != null) reference = selected;
-    }
     _recent.add(value);
     if (_recent.length > 5) _recent.removeAt(0);
     final a = reference.mean.map(reference.primary).toList();
@@ -564,13 +567,13 @@ class PoseCoach {
       _pending[r.type] = flags.contains(r.type)
           ? (_pending[r.type] ?? 0) + 1
           : 0;
-      if (_pending[r.type]! >= 4) cues.add(r);
+      if (deviationAssessor == null && _pending[r.type]! >= 4) cues.add(r);
     }
     Map<String, dynamic>? summary;
     if (completed && _buffer.length >= 6) {
       summary = _summarize(ms);
       repetitions.add(summary);
-      _cueUntil = ms + 800;
+      _cueUntil = ms + 3000;
       final tail = _buffer.sublist(math.max(0, _buffer.length - 3));
       _buffer
         ..clear()
@@ -587,7 +590,7 @@ class PoseCoach {
       cues: cues.map((r) => r.cue).toSet().toList(),
       joints: cues.expand((r) => r.joints).toSet(),
       summary: summary,
-      quality: lastQuality,
+      deviation: lastDeviation,
     );
   }
 }

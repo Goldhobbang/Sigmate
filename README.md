@@ -125,17 +125,41 @@ Android 영상 파일 입력도 선택할 수 있다. Python 코치는 짧은 �
 검증 범위·남은 오탐·실기기 및 APK 상태는
 [2차 작업 기록](docs/training/phase2/README.md)을 따른다.
 
-## Mendeley good/bad 실험 모델
+## 좋은 자세 기준선과 어긋남 점수
 
-Mendeley v3의 푸시업·스쿼트 270개 유효 클립에서 2,836회차를 추출하고
-참가자 홀드아웃으로 평가했다. 작은 CNN도 비교했으나 3라운드까지 개선이
-없어 LogReg 기준선을 선택했다. **푸시업 분류 성능은 낮아 실험적 참고용이다.**
+이진 good/bad 분류기를 제거했습니다. 좋은 반복으로만 구간별 관절·각도
+DTW 템플릿과 정상 범위를 학습합니다. 참가자가 겹치지 않는 good 검증셋의
+95/99백분위로 임계값을 정하며, bad/incorrect와 EC3D는 최종 검증에만 씁니다.
 
-Flutter와 Python에서 동일한 경량 JSON 모델로 회차별 good/bad 확률과 시점을
-표시한다. 기존 MM-Fit 관절 규칙은 기본값으로 보존하며, 합성 평가가 나빠진
-시점별 새 템플릿은 명시적인 실험 옵션으로만 제공한다. 모델 확률은 관절별
-오류 정답이나 의학적 판단이 아니다.
+Flutter와 Python은 같은 JSON 기준선을 기기 안에서 계산합니다. 회차별
+`deviation_score`는 확률이 아니며 100은 good 검증셋의 95백분위입니다.
+가장 크게 어긋난 관절 1~2개에 내려감/바닥/올라감/정점과 방향을 붙입니다.
+탁자 푸시업은 바닥 푸시업과 분리한 `table_push_up` 프로필입니다.
+기존 MM-Fit 카운터와 참조 파일은 유지했습니다.
 
-[결과와 한계](docs/training/mendeley-results.md),
-[방법·재현 계약](docs/training/mendeley-method.md),
-[데이터·라이선스](docs/training/datasets.md)를 참고한다.
+REHAB24-6 기반 산출물은 **비상업 연구용(CC BY-NC 4.0)**입니다.
+[데이터·라이선스](docs/training/datasets.md),
+[현재 지표·한계](docs/research.md)를 확인하세요.
+
+서버에서 재현:
+
+```bash
+cd /workspace/training/Sigmate
+export PYTHONPATH=/workspace/training/Sigmate/ai/sigmate-ai-demo/src
+export TMPDIR=/workspace/training/tmp XDG_CACHE_HOME=/workspace/training/cache
+export XDG_CONFIG_HOME=/workspace/training/config MPLCONFIGDIR=/workspace/training/cache/matplotlib
+/workspace/training/.venv/bin/python -m sigmate_ai.deviation.download
+/workspace/training/.venv/bin/python -m sigmate_ai.deviation.rehab
+/workspace/training/.venv/bin/python -m sigmate_ai.deviation.download --ec3d-only
+/workspace/training/.venv/bin/python -m sigmate_ai.deviation.train
+/workspace/training/.venv/bin/python -m sigmate_ai.deviation.evaluate
+/workspace/training/.venv/bin/python ai/sigmate-ai-demo/webcam_demo.py \
+  --exercise push_up --profile push_up --source /workspace/training/example.mp4 \
+  --font /workspace/training/cache/fonts/NotoSansKR.ttf --headless --output-dir /workspace/training/sessions/new-session
+```
+
+실행 전에 전용 venv에 requirements-deviation.txt를 설치합니다.
+추출은 한 번에 영상 한 개·프레임 한 개이며 NPZ 캐시를 재사용합니다.
+ZIP/원본 영상은 처리 후 삭제하며 데이터·체크포인트는 커밋하지 않습니다.
+Fit3D는 기존 디렉터리가 없으면 건너뜁니다.
+예전 Mendeley 분류기 지표 문서는 과거 실험 기록으로만 보존합니다.

@@ -31,3 +31,11 @@ Participant holdout and automatic-view validation F1 select the round. Original 
 Selected round: 1. Test mean auto-view F1: 0.5737.
 OOF flags are suspicion, not corrected ground truth; original labels remain intact.
 MM-Fit 3D projections are unlabelled consistency pairs, never assigned good/bad truth.
+
+
+## Good-only deviation baseline (2026-11-29)
+| Round | Change | Calibration policy | Frozen held-out results |
+|---|---|---|---|
+| 1 / A | Replace binary classifier with phase/joint good-only DTW normal envelopes; same JSON in Dart/Python | train good only; participant-disjoint good q95/q99 only | REHAB squat AUROC .6944, table push-up .8438; Mendeley squat .5164, push-up .6369; EC3D region proxy top1 .4945/top2 .6044; count MAE .066667 unchanged |
+
+No B/autoencoder comparison; no further model/threshold changes made after seeing bad validation. Numerical missingness fixes are implementation repairs, not scientific tuning rounds. Weak Mendeley separation remains an explicitly reported limitation. See ../research.md.

@@ -1,0 +1,16 @@
+{
+  "exercise": "push_up",
+  "input_mode": "pose_replay",
+  "fps": 30.0,
+  "image_size": [
+    640,
+    480
+  ],
+  "status": "completed",
+  "frames": 144,
+  "repetitions": 3,
+  "processing_fps": 30.249421967840618,
+  "elapsed_seconds": 4.760440133046359,
+  "korean_font": "NotoSansKR.ttf",
+  "mode": "synthetic skeleton video + cached-pose replay, not real-camera inference"
+}

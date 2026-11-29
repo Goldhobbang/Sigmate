@@ -1,0 +1,123 @@
+{
+  "policy": "participant disjoint; Mendeley allocation reused; REHAB 1-6 train / 7-8 calibration / 9-10 test",
+  "subjects": {
+    "mendeley": {
+      "train": [
+        "m11",
+        "m14",
+        "m17",
+        "m18",
+        "m19",
+        "m2",
+        "m20",
+        "m21",
+        "m23",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m9"
+      ],
+      "validation": [
+        "m10",
+        "m12",
+        "m13",
+        "m24",
+        "m26"
+      ],
+      "test": [
+        "m1",
+        "m15",
+        "m16",
+        "m22",
+        "m8"
+      ]
+    },
+    "rehab": {
+      "train": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "validation": [
+        "r7",
+        "r8"
+      ],
+      "test": [
+        "r10",
+        "r9"
+      ]
+    }
+  },
+  "strata": {
+    "mendeley/test/push_up/diagonal/bad_eval_only": 44,
+    "mendeley/test/push_up/front/bad_eval_only": 3,
+    "mendeley/test/push_up/side/bad_eval_only": 43,
+    "mendeley/test/push_up/side/good": 68,
+    "mendeley/test/squat/diagonal/bad_eval_only": 70,
+    "mendeley/test/squat/front/bad_eval_only": 68,
+    "mendeley/test/squat/side/bad_eval_only": 40,
+    "mendeley/test/squat/diagonal/good": 70,
+    "mendeley/test/squat/front/good": 68,
+    "mendeley/test/squat/side/good": 46,
+    "mendeley/train/push_up/diagonal/bad_eval_only": 98,
+    "mendeley/train/push_up/front/bad_eval_only": 35,
+    "mendeley/train/push_up/side/bad_eval_only": 131,
+    "mendeley/train/push_up/diagonal/good": 125,
+    "mendeley/train/push_up/front/good": 46,
+    "mendeley/train/push_up/side/good": 151,
+    "mendeley/train/squat/diagonal/bad_eval_only": 215,
+    "mendeley/train/squat/front/bad_eval_only": 200,
+    "mendeley/train/squat/side/bad_eval_only": 135,
+    "mendeley/train/squat/diagonal/good": 203,
+    "mendeley/train/squat/front/good": 204,
+    "mendeley/train/squat/side/good": 127,
+    "mendeley/test/push_up/diagonal/good": 48,
+    "mendeley/test/push_up/front/good": 14,
+    "mendeley/validation/push_up/diagonal/bad_eval_only": 47,
+    "mendeley/validation/push_up/front/bad_eval_only": 17,
+    "mendeley/validation/push_up/side/bad_eval_only": 39,
+    "mendeley/validation/push_up/diagonal/good": 57,
+    "mendeley/validation/push_up/front/good": 11,
+    "mendeley/validation/push_up/side/good": 69,
+    "mendeley/validation/squat/diagonal/bad_eval_only": 72,
+    "mendeley/validation/squat/front/bad_eval_only": 61,
+    "mendeley/validation/squat/side/bad_eval_only": 49,
+    "mendeley/validation/squat/diagonal/good": 65,
+    "mendeley/validation/squat/front/good": 68,
+    "mendeley/validation/squat/side/good": 29,
+    "rehab/train/squat/front/good": 49,
+    "rehab/train/squat/front/bad_eval_only": 16,
+    "rehab/train/squat/diagonal/good": 76,
+    "rehab/train/squat/diagonal/bad_eval_only": 50,
+    "rehab/train/squat/side/good": 51,
+    "rehab/train/squat/side/bad_eval_only": 16,
+    "rehab/train/table_push_up/side/good": 29,
+    "rehab/train/table_push_up/side/bad_eval_only": 30,
+    "rehab/train/table_push_up/front/good": 31,
+    "rehab/train/table_push_up/front/bad_eval_only": 36,
+    "rehab/test/table_push_up/side/good": 6,
+    "rehab/test/table_push_up/side/bad_eval_only": 7,
+    "rehab/test/table_push_up/front/good": 10,
+    "rehab/test/table_push_up/front/bad_eval_only": 9,
+    "rehab/validation/table_push_up/side/good": 9,
+    "rehab/validation/table_push_up/side/bad_eval_only": 8,
+    "rehab/validation/table_push_up/front/good": 11,
+    "rehab/validation/table_push_up/front/bad_eval_only": 10,
+    "rehab/validation/squat/front/good": 10,
+    "rehab/validation/squat/front/bad_eval_only": 10,
+    "rehab/validation/squat/diagonal/good": 34,
+    "rehab/validation/squat/side/good": 10,
+    "rehab/validation/squat/side/bad_eval_only": 10,
+    "rehab/test/squat/front/good": 11,
+    "rehab/test/squat/diagonal/good": 14,
+    "rehab/test/squat/diagonal/bad_eval_only": 10,
+    "rehab/test/squat/side/good": 11,
+    "rehab/validation/squat/diagonal/bad_eval_only": 10
+  },
+  "full_repetition_manifest": "/workspace/training/data/deviation-split.json (local data, not committed)"
+}

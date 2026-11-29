@@ -191,10 +191,9 @@ def synthetic_bad(pose,exercise,kind,severity=1.0):
 
 class LiveCoach:
     """Online monotone reference matching; full DTW runs when a rep completes."""
-    def __init__(self, reference, fps=30, counter_options=None, quality_predictor=None, view_references=None, use_view_templates=False):
+    def __init__(self, reference, fps=30, counter_options=None, deviation_predictor=None):
         from .counter import AdaptiveCounter
-        self.quality_predictor=quality_predictor;self.view_references=view_references or {}
-        self.last_quality=None;self.use_view_templates=use_view_templates
+        self.deviation_predictor=deviation_predictor;self.last_deviation=None
         self.ref=reference;self.counter=AdaptiveCounter(fps=fps,**(counter_options or {}))
         self.fps=fps;self.buffer=[];self.events=[];self.pending={};self.phase=0
         self.frame=0;self.last_summary=None;self.recent=[]
@@ -205,27 +204,10 @@ class LiveCoach:
         self.phase_primary=primary(self.mean,reference["exercise"])
         self.bottom=int(np.argmin(self.phase_primary))
 
-    def _select_view(self):
-        if self.quality_predictor is None:return None
-        prediction=self.quality_predictor.predict(np.asarray(self.buffer),self.ref["exercise"])
-        view=prediction.get("view")
-        if prediction.get("view_confidence",0)>=.60 and view in self.view_references:
-            candidate=self.view_references[view]
-            if self.use_view_templates:
-                self.ref=candidate
-                self.mean=np.asarray(self.ref["feature_mean"])
-                self.template=np.asarray(self.ref["pose_mean"])
-                self.phase_primary=primary(self.mean,self.ref["exercise"])
-                self.bottom=int(np.nanargmin(self.phase_primary))
-            else:
-                # Release guard: rank supported cues without replacing better baseline envelopes.
-                self.ref=dict(self.ref,cue_priority=candidate.get("cue_priority",{}))
-        return prediction
-
     def reset(self):
         self.__init__(self.ref,self.fps,{"min_range":self.counter.min_range,
                                       "fraction":self.counter.fraction,"confirm":self.counter.confirm},
-                      quality_predictor=self.quality_predictor,view_references=self.view_references,use_view_templates=self.use_view_templates)
+                      deviation_predictor=self.deviation_predictor)
 
     def update(self,pose):
         self.frame+=1;f=features(pose);v=float(primary(f,self.ref["exercise"]))
@@ -242,7 +224,6 @@ class LiveCoach:
         self.buffer.append(np.array(pose))
         self.cycle_min=min(self.cycle_min,v)
         if len(self.buffer)>self.fps*12:self.buffer=self.buffer[-int(self.fps*12):]
-        if len(self.buffer)>=12 and len(self.buffer)%12==0:self._select_view()
         # Use the descending/ascending half selected by observed velocity.
         self.recent.append(v);self.recent=self.recent[-5:]
         descending=len(self.recent)<3 or self.recent[-1]<=self.recent[0]
@@ -258,21 +239,20 @@ class LiveCoach:
             if name in {"shallow","short_rom"}:
                 flag=False  # depth is decided from the completed unwarped cycle below
             self.pending[name]=self.pending.get(name,0)+1 if flag else 0
-            if self.pending[name]>=self.ref["persistence_frames"]:
+            if self.deviation_predictor is None and self.pending[name]>=self.ref["persistence_frames"]:
                 cues.append(cue);joints+=js
         summary=None
         if completed and len(self.buffer)>=6:
-            self.last_quality=self._select_view()
-            summary=summarize(np.array(self.buffer),self.ref)
-            summary["quality"]=self.last_quality
-            if self.last_quality and (self.last_quality.get("bad_probability") or 0)>=.5:
-                priority=self.ref.get("cue_priority",{})
-                summary["errors"].sort(key=lambda e:-priority.get(e["type"],1))
+            if self.deviation_predictor is not None:
+                self.last_deviation=self.deviation_predictor.predict(np.array(self.buffer),self.ref["exercise"])
+                summary=dict(self.last_deviation)
+                summary.setdefault("dtw_distance",None)
+            else:summary=summarize(np.array(self.buffer),self.ref)
             summary.update(rep=self.counter.count,end_frame=self.frame,
                            start_frame=self.frame-len(self.buffer)+1)
             self.events.append(summary);self.last_summary=summary
             self.last_cues=[e for e in summary["errors"]]
-            self.cue_until=self.frame+int(self.fps*.8)
+            self.cue_until=self.frame+int(self.fps*3)
             self.cycle_min=180.
             self.buffer=self.buffer[-3:];self.pending.clear();self.phase=0
         if self.frame<=self.cue_until:
@@ -281,7 +261,7 @@ class LiveCoach:
                 joints+=e["joint_indices"]
         return {"count":self.counter.count,"phase":self.counter.phase,"cues":cues,
                 "joints":sorted(set(joints)),"stable":True,
-                "signed_errors":json_safe(delta),"summary":summary,"quality":self.last_quality}
+                "signed_errors":json_safe(delta),"summary":summary,"deviation":self.last_deviation}
 
 def load_reference(path):
     ref=json.loads(Path(path).read_text(encoding="utf-8"))

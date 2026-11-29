@@ -49,3 +49,14 @@ good/bad truth**: they are unlabelled consistency pairs or small candidate-norma
 template anchors. Only the original MM-Fit training participants are used in these
 roles. Do not infer a dataset license from the starter code's MIT license.
 The redundant original ZIP was removed after extraction/hash provenance was recorded.
+
+
+## Good-only deviation model data (2026-11-29)
+- REHAB24-6, DOI 10.5281/zenodo.13305826, Andrej Černek et al., Masaryk University/VisionCraft/4D Fyzioterapie. [Record](https://zenodo.org/records/13305826), CC BY-NC 4.0. Record description restricts academic/non-profit noncommercial research; commercial uses require contacting the provider. Derived combined templates retain this noncommercial restriction. Cite: Černek, Sedmidubsky, Budikova, *REHAB24-6: Physical Therapy Dataset for Analyzing Pose Estimation Methods*, SISAP 2024.
+- Downloaded requested videos.zip, 2d_joints.zip, 3d_joints.zip, Segmentation.csv. Only Ex3/Ex6 retained. Ex3 has hands on a TABLE, so it is the separate table_push_up profile. 30fps annotation indices are matched to original decoded frame IDs despite 10fps MediaPipe sampling.
+- Videos are streamed one by one, MediaPipe Pose 33 landmarks mapped to the shared 17. Cached NPZ is reused; original video removed immediately; archive removed after all selected clips. Existing Mendeley MediaPipe NPZ reused once, without re-downloading videos. Joint visibility .45; reliable frame mean .55; low coverage clips/repetitions excluded and logged.
+- Correct/good repetitions from train participants fit templates and variance only. Correct/good repetitions from separate calibration participants set q95/q99 only. Incorrect/bad repetitions never fit a template, scaler, model, or threshold.
+- EC3D [original repository](https://github.com/Jacoo-Zhao/3D-Pose-Based-Feedback-For-Physical-Exercises), [paper](https://arxiv.org/abs/2208.03257), public data_3D.pickle. Evaluation only; original OpenPose BODY25 mapping, restricted NumPy-only pickle unpickler, no raw pickle redistribution. Explicit dataset license not established from repository; do not assume the code license covers data.
+- EC3D instruction labels are coarse, not per-joint manual annotations. Top-1/top-2 in research.md are explicitly label-to-region proxies, with unmapped label 10 excluded. All EC3D people are external held-out from fitting/calibration.
+- Fit3D directory absent at inspection; skipped, no registration or download.
+- Mendeley kgbb3yn47p v3 license rechecked at download: CC BY 4.0. Binary labels preserved for evaluation only; only good training/calibration records are used by the new normal model.

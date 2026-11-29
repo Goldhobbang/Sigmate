@@ -124,3 +124,82 @@ DOI `10.17632/kgbb3yn47p.3`. 2026-08-10 버전의 설명은 7종이다. 스탠�
 ## 의도적으로 숫자로 적지 않은 것
 
 웹캠 FPS, 모델 정확도, 추론 지연, 자세 점수는 측정하지 않았으므로 이 문서와 README에 없다. `self_check` 출력의 `poses_image=0`은 정확도가 아니다.
+
+## 2026-11-29: good-only phase/joint deviation baseline A
+
+Binary good/bad classifiers and deployed weights were removed. No replacement supervised correctness classifier was trained. A phase/joint DTW normal envelope is exported as the same portable JSON for Python and Flutter. B (autoencoder/flow) was not run; this is the requested interpretable baseline A, not a bad-validation-selected model.
+
+### Data and held-out protocol
+
+- REHAB24-6: 38 Ex3/Ex6 videos, 604 annotated camera/repetition segments, 584 accepted and 20 excluded. Per-segment reasons are in deviation-exclusions.json. Ex3 is a separate table_push_up profile.
+- Mendeley: reused the existing MediaPipe-derived shared-17 NPZ cache, 2,836 repetitions; zero additional exclusions by this run. Original good/bad labels are preserved. Existing participant allocation was reused (15 train / 5 calibration / 5 test).
+- REHAB participants 1–6 train, 7–8 calibration, 9–10 test, both camera views of a person always stay together. Views are stratified within model groups, with all-view fallback when a view lacks >=5 good calibration repetitions from >=2 people.
+- Only train good/correct repetitions fit means/variances. Only held-out calibration good/correct repetitions set q95/q99. Bad/incorrect train records are never used, and test bad/incorrect only evaluate the frozen export. No OOF bad-label reweighting, supervised fitting or threshold tuning remains.
+- 120 usable correct-train REHAB 3D yaw-rotation augmentation candidates (uniform +/-90 degrees around vertical Y, then 2D projection); capped at 24 per profile/view template. 3D augmentation is separate from actual video extraction, which uses MediaPipe Pose 33 -> shared 17. Missing head landmarks in mocap are not fabricated.
+- Fit3D path absent: skipped; no signup or download. EC3D is entirely external evaluation, never fitting/calibration.
+
+| Profile | Good fit samples in all-view template (incl. augmentation) | Good calibration | View templates |
+|---|---:|---:|---|
+| squat | 729 | 216 | all, front, side, diagonal |
+| push_up | 322 | 137 | all, front, side, diagonal |
+| table_push_up | 84 | 20 | all, front, side |
+
+### Model and score contract
+
+Frames are decoded singly and sampled at 10fps for REHAB; MP landmark visibility >=.45. Unreliable frames remain missing on the original timeline, short gaps interpolate, and reliable coverage must meet the documented filter. Hip-center/torso-scale/anatomical-x normalization is shared by both runtimes. Repetitions are resampled to 48 steps. REHAB uses the supplied original-30fps segment indices; Mendeley reuses existing extrema segmentation.
+
+A single DTW barycenter update aligns normal training samples. Phase masks use the learned minimum primary angle, bottom +/-3 samples and top 4 samples at each end. Per-phase/per-joint RMS residuals combine standardized coordinates and attached joint angles, retaining signed x/y and angle residuals. Training std floors prevent near-zero variance explosions; thresholds are separately calibrated good q95/q99. Mean of the two largest phase/joint residuals divided by good calibration q95 times 100 gives deviation_score. It is unbounded and is NOT a bad probability; 100 denotes the good calibration 95th percentile.
+
+Runtime view routing uses normalized shoulder width (front >=.65, side <.30, otherwise diagonal); it is geometric and label-free. Side-view lateral-knee claims are suppressed. Only the two distinct joints with the largest q95-normalized exceedances get a Korean phase+direction cue. Signed differences express reference-relative geometry, not clinical causal diagnosis. Summary JSON contains deviation_score, joint_phase_feedback, joint_phase_scores, signed residuals, profile, view and q99 score. No good_probability/bad_probability is emitted by the deployed coach.
+
+### Frozen-model held-out AUROC
+
+Views below use the dataset camera annotations, while actual inference still automatically routes templates. Two cameras are not counted as independent people. Null means only one label was present, so AUROC is undefined.
+
+| Dataset | Exercise/profile | View | N (good / bad) | AUROC |
+|---|---|---|---:|---:|
+| mendeley | squat | all | 362 (184 / 178) | 0.5164 |
+| mendeley | squat | front | 136 (68 / 68) | 0.6869 |
+| mendeley | squat | side | 86 (46 / 40) | 0.3929 |
+| mendeley | squat | diagonal | 140 (70 / 70) | 0.4394 |
+| mendeley | push_up | all | 220 (130 / 90) | 0.6369 |
+| mendeley | push_up | front | 17 (14 / 3) | 0.0000 |
+| mendeley | push_up | side | 111 (68 / 43) | 0.6908 |
+| mendeley | push_up | diagonal | 92 (48 / 44) | 0.6998 |
+| rehab | squat | all | 46 (36 / 10) | 0.6944 |
+| rehab | squat | front | 11 (11 / 0) | N/A |
+| rehab | squat | side | 11 (11 / 0) | N/A |
+| rehab | squat | diagonal | 24 (14 / 10) | 0.6071 |
+| rehab | table_push_up | all | 32 (16 / 16) | 0.8438 |
+| rehab | table_push_up | front | 19 (10 / 9) | 0.7778 |
+| rehab | table_push_up | side | 13 (6 / 7) | 1.0000 |
+
+Mendeley squat is close to chance overall and below chance for side/diagonal. Front floor push-ups have only 3 bad held-out repetitions and AUROC 0.0. These are weak/unstable results, not evidence of reliable correctness detection. REHAB front/side squat test subsets have no incorrect examples. No result above was used to retrain, select thresholds or tune view routing.
+
+### EC3D localization reference metric
+
+The dataset labels exercise-level instructions, not manual per-joint error ground truth. This table is a **coarse label-to-region proxy**, not literal joint-label accuracy. Original BODY25 is mapped explicitly to shared17. Instructions 2/3/4/5 correspond to feet too wide / knees inward / not low enough / front bent, with allowed region sets [ankles] / [knees] / [hips,knees] / [shoulders,hips]. Label 10 is unmapped and excluded if present. All EC3D people are disjoint from normal fitting/calibration. Gravity sign/axis is derived from median head-to-ankle geometry without instruction labels; this is a cross-dataset 3D projection test, not a MediaPipe-video test.
+
+| Held-out person | Error repetitions | Top-1 region proxy | Top-2 region proxy |
+|---|---:|---:|---:|
+| Hugues | 21 | 0.5238 | 0.5238 |
+| Isinsu | 28 | 0.3214 | 0.4643 |
+| Sena | 21 | 0.6667 | 0.9048 |
+| Vidit | 21 | 0.5238 | 0.5714 |
+| All | 91 | 0.4945 | 0.6044 |
+
+### Runtime and regression checks
+
+- MM-Fit participant-held-out counting: 30 sets, MAE **0.066667**, identical to parent bd45b6b (0.066667). Counter implementation preserved; min_range=12 retained in app/default demo.
+- Python suite: 19 passed. Flutter suite and final analyze status are recorded in deviation-verification.json. Nine dataset-independent, hand-defined synthetic kinematic cases cover all profiles, directional feedback and short detector gaps; score/DTW tolerance 1e-5 and exact Korean-cue parity. Captured/derived individual pose sequences stay in server data; only synthetic specifications and expected model outputs are committed.
+- Dart x64 server VM: mean 2.993ms, p95 3.583ms per completed repetition. Includes normalization/resampling/view/DTW/joint feedback. **Not a physical-phone latency measurement.**
+- Synthetic skeleton video + cached pose replay completed 144 frames / 3 push-ups, saved Korean overlay MP4 and deviation-only rep JSON/CSV. Real-camera and physical-device end-to-end behavior was not measured on this server.
+- Flutter coach counts live, highlights selected joints, renders Korean phase/direction cues, and writes per-rep device-local JSON. Table-push-up profile can be selected before a session. Video debug source remains available. Existing video-recording capability/limitations are unchanged.
+- Baseline A consumes small pose sequences; no neural minibatches or OOM occurred. Decoded image frames are never accumulated in memory; NPZ pose cache is reused.
+- Working tree disk usage at recording: 10.180 GB; below 15 GB. Initial cleanup left >8GB budget headroom before downloads. Original REHAB/Mendeley videos and REHAB archives are not retained after pose caching.
+
+### Licensing and execution
+
+REHAB24-6 is **CC BY-NC 4.0 / noncommercial research**, and the combined exported bundle inherits the noncommercial restriction. Attribution is adjacent to both model copies. Mendeley v3 is CC BY 4.0. EC3D dataset licensing was not established; it is used only for local external validation and no pickle/raw data is redistributed. See [dataset provenance](training/datasets.md).
+
+Commands are in the [root README](../README.md#좋은-자세-기준선과-어긋남-점수). Full counts, splits, exclusions and numeric metrics are in docs/training/deviation-*.json. Exactly one scientific baseline round was evaluated; numeric missing-joint/JSON bugs were repaired before final scoring and were not changes selected from bad outcomes. No bad-test-driven improvement loop or B comparison was run. No Pod operation was performed.

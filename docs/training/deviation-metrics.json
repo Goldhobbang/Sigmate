@@ -1,0 +1,147 @@
+{
+  "metrics": [
+    {
+      "dataset": "mendeley",
+      "profile": "squat",
+      "view": "all",
+      "n": 362,
+      "good": 184,
+      "bad": 178,
+      "auroc": 0.5164264777723497
+    },
+    {
+      "dataset": "mendeley",
+      "profile": "squat",
+      "view": "front",
+      "n": 136,
+      "good": 68,
+      "bad": 68,
+      "auroc": 0.6868512110726643
+    },
+    {
+      "dataset": "mendeley",
+      "profile": "squat",
+      "view": "side",
+      "n": 86,
+      "good": 46,
+      "bad": 40,
+      "auroc": 0.39293478260869563
+    },
+    {
+      "dataset": "mendeley",
+      "profile": "squat",
+      "view": "diagonal",
+      "n": 140,
+      "good": 70,
+      "bad": 70,
+      "auroc": 0.43938775510204076
+    },
+    {
+      "dataset": "mendeley",
+      "profile": "push_up",
+      "view": "all",
+      "n": 220,
+      "good": 130,
+      "bad": 90,
+      "auroc": 0.6369230769230769
+    },
+    {
+      "dataset": "mendeley",
+      "profile": "push_up",
+      "view": "front",
+      "n": 17,
+      "good": 14,
+      "bad": 3,
+      "auroc": 0.0
+    },
+    {
+      "dataset": "mendeley",
+      "profile": "push_up",
+      "view": "side",
+      "n": 111,
+      "good": 68,
+      "bad": 43,
+      "auroc": 0.6908344733242134
+    },
+    {
+      "dataset": "mendeley",
+      "profile": "push_up",
+      "view": "diagonal",
+      "n": 92,
+      "good": 48,
+      "bad": 44,
+      "auroc": 0.6998106060606062
+    },
+    {
+      "dataset": "rehab",
+      "profile": "squat",
+      "view": "all",
+      "n": 46,
+      "good": 36,
+      "bad": 10,
+      "auroc": 0.6944444444444444
+    },
+    {
+      "dataset": "rehab",
+      "profile": "squat",
+      "view": "front",
+      "n": 11,
+      "good": 11,
+      "bad": 0,
+      "auroc": null
+    },
+    {
+      "dataset": "rehab",
+      "profile": "squat",
+      "view": "side",
+      "n": 11,
+      "good": 11,
+      "bad": 0,
+      "auroc": null
+    },
+    {
+      "dataset": "rehab",
+      "profile": "squat",
+      "view": "diagonal",
+      "n": 24,
+      "good": 14,
+      "bad": 10,
+      "auroc": 0.6071428571428572
+    },
+    {
+      "dataset": "rehab",
+      "profile": "table_push_up",
+      "view": "all",
+      "n": 32,
+      "good": 16,
+      "bad": 16,
+      "auroc": 0.84375
+    },
+    {
+      "dataset": "rehab",
+      "profile": "table_push_up",
+      "view": "front",
+      "n": 19,
+      "good": 10,
+      "bad": 9,
+      "auroc": 0.7777777777777778
+    },
+    {
+      "dataset": "rehab",
+      "profile": "table_push_up",
+      "view": "side",
+      "n": 13,
+      "good": 6,
+      "bad": 7,
+      "auroc": 1.0
+    }
+  ],
+  "exclusion_count": 20,
+  "used": {
+    "mendeley": 2836,
+    "rehab": 584
+  },
+  "augmentation_train_good": 120,
+  "fit3d": "absent/skipped",
+  "view_strata": "dataset annotations; automatic routing remains the actual runtime input"
+}

@@ -42,3 +42,16 @@ training-cache/
 *.avi
 *.partial
 .venv/
+
+# Raw data and large training artifacts (never commit secrets)
+data/
+*.pickle
+*.pkl
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.ckpt
+*.pt
+*.pth

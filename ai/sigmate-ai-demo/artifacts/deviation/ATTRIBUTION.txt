@@ -1,0 +1,11 @@
+Good-only DTW derived reference templates, research/non-commercial use.
+REHAB24-6 (10.5281/zenodo.13305826), Černek, Sedmidubsky, Budikova et al.,
+CC BY-NC 4.0. Record additionally specifies academic/non-profit noncommercial research.
+Cite: REHAB24-6: Physical Therapy Dataset for Analyzing Pose Estimation Methods, SISAP 2024.
+https://zenodo.org/records/13305826
+Mendeley kgbb3yn47p v3, Prashanth, Kamath, Bhandary et al., CC BY 4.0.
+https://data.mendeley.com/datasets/kgbb3yn47p/3
+Changes: MediaPipe shared-17 extraction, hip/torso normalization, yaw augmentation,
+participant-held-out good-only phase DTW means/variances and good calibration quantiles.
+Combined bundle is noncommercial because it contains REHAB-derived templates.
+EC3D is evaluation only and is not included in this template bundle.
