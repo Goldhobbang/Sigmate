@@ -28,6 +28,22 @@ class PoseAssessmentCard extends StatelessWidget {
                   ? '동작을 이어가세요.'
                   : f.cues.join('\n'),
             ),
+            if (f?.quality != null && f!.quality!["available"] != false) ...[
+              const SizedBox(height: 6),
+              const Text('실험적 good/bad 추정'),
+              if (f.quality!['warning'] is String)
+                Text(f.quality!['warning'] as String),
+              Text(
+                '최근 회차 good ${((f.quality!["good_probability"] as num) * 100).toStringAsFixed(0)}% · '
+                'bad ${((f.quality!["bad_probability"] as num) * 100).toStringAsFixed(0)}% · '
+                '${f.quality!["view"]}',
+              ),
+              if ((f.quality!["bad_probability"] as num) >= .5 &&
+                  f.cues.isEmpty)
+                const Text('모범 동작과 차이가 있습니다. 촬영 각도와 동작을 확인해 주세요.'),
+            ],
+            if (f?.quality?['available'] == false)
+              const Text('가시성 부족으로 이번 회차의 good/bad 추정을 보류했습니다.'),
             const SizedBox(height: 4),
             const Text('관절이 보이는 구간에서만 자세 피드백을 제공합니다.'),
           ],

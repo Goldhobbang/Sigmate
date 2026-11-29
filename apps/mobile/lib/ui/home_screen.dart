@@ -11,7 +11,9 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final controller = context.watch<AppController>();
-    final latest = controller.sessions.isEmpty ? null : controller.sessions.first;
+    final latest = controller.sessions.isEmpty
+        ? null
+        : controller.sessions.first;
     return Scaffold(
       appBar: const SigmateAppBar(title: 'Sigmate'),
       body: MobileFrame(
@@ -19,7 +21,7 @@ class HomeScreen extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
           children: [
             const NoticeBanner(
-              message: '온디바이스 자세 분석은 이 빌드에 연결되어 있지 않습니다. 운동 횟수는 직접 입력한 값만 저장합니다.',
+              message: '카메라로 횟수와 자세를 기기에서 분석합니다. 회차가 끝나면 실험적 good/bad 추정과 관절 피드백을 확인하세요.',
             ),
             const SizedBox(height: 16),
             SectionCard(
@@ -28,9 +30,16 @@ class HomeScreen extends StatelessWidget {
                 children: [
                   Text('서버', style: Theme.of(context).textTheme.titleMedium),
                   const SizedBox(height: 8),
-                  Text(controller.checkingApi ? '연결을 확인하는 중입니다.' : (controller.apiMessage ?? '아직 확인하지 않았습니다.')),
+                  Text(
+                    controller.checkingApi
+                        ? '연결을 확인하는 중입니다.'
+                        : (controller.apiMessage ?? '아직 확인하지 않았습니다.'),
+                  ),
                   const SizedBox(height: 8),
-                  Text('인증: 구현되지 않음', style: Theme.of(context).textTheme.bodySmall),
+                  Text(
+                    '인증: 구현되지 않음',
+                    style: Theme.of(context).textTheme.bodySmall,
+                  ),
                 ],
               ),
             ),
@@ -51,11 +60,19 @@ class HomeScreen extends StatelessWidget {
                   : Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text('최근 세션', style: Theme.of(context).textTheme.titleMedium),
+                        Text(
+                          '최근 세션',
+                          style: Theme.of(context).textTheme.titleMedium,
+                        ),
                         const SizedBox(height: 8),
-                        Text('${exerciseLabel(latest.exercise)} · ${latest.repetitionCount ?? '-'}회 · ${sourceLabel(latest.repetitionCountSource)}'),
+                        Text(
+                          '${exerciseLabel(latest.exercise)} · ${latest.repetitionCount ?? '-'}회 · ${sourceLabel(latest.repetitionCountSource)}',
+                        ),
                         const SizedBox(height: 4),
-                        Text(formatLocal(latest.startedAt), style: Theme.of(context).textTheme.bodySmall),
+                        Text(
+                          formatLocal(latest.startedAt),
+                          style: Theme.of(context).textTheme.bodySmall,
+                        ),
                       ],
                     ),
             ),
@@ -66,6 +83,10 @@ class HomeScreen extends StatelessWidget {
   }
 
   void _openSession(BuildContext context, String exercise) {
-    Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => SessionScreen(exercise: exercise)));
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => SessionScreen(exercise: exercise),
+      ),
+    );
   }
 }

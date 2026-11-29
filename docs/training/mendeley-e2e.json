@@ -1,0 +1,68 @@
+[
+  {
+    "exercise": "push_up",
+    "source": "subject_001_push_up_bad_side.mp4",
+    "original_clip_label": "bad",
+    "frames": 378,
+    "completed_reps": 17,
+    "quality_events": 17,
+    "views": [
+      "side"
+    ],
+    "bad_probabilities": [
+      0.8729568110956337,
+      0.32048334517400917,
+      0.5422041529504936,
+      0.34005496741293495,
+      0.3595483278530244,
+      0.36131760861644635,
+      0.35463970245737664,
+      0.3409113769724933,
+      0.34595130592187456,
+      0.35716960058721126,
+      0.5797682526090704,
+      0.3625002113940655,
+      0.39529938322666575,
+      0.3841765524202909,
+      0.12823991982545258,
+      0.13363072028636958,
+      0.13521790710851142
+    ],
+    "processing_fps": 9.607343816521304,
+    "session": "/workspace/training/sessions/quality-20261129-063656-push_up",
+    "interpretation": "E2E plumbing only; not a new held-out accuracy estimate"
+  },
+  {
+    "exercise": "squat",
+    "source": "subject_001_squat_good_front.mp4",
+    "original_clip_label": "good",
+    "frames": 476,
+    "completed_reps": 17,
+    "quality_events": 17,
+    "views": [
+      "front"
+    ],
+    "bad_probabilities": [
+      0.32729617776519226,
+      0.35312189232789426,
+      0.2729755204895438,
+      0.2689440756498436,
+      0.29395902580717403,
+      0.2716748770228388,
+      0.26822015705886487,
+      0.28260694996286184,
+      0.2203365622117997,
+      0.2941220519445798,
+      0.21686504044298824,
+      0.23413133176061607,
+      0.22425378385113934,
+      0.14981840411882028,
+      0.2179943948414667,
+      0.26585276152942855,
+      0.25615533935090706
+    ],
+    "processing_fps": 9.747161726113225,
+    "session": "/workspace/training/sessions/quality-20261129-063749-squat",
+    "interpretation": "E2E plumbing only; not a new held-out accuracy estimate"
+  }
+]

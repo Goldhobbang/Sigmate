@@ -1,0 +1,305 @@
+{
+  "push_up/front": {
+    "train_good_reps": 38,
+    "oof_suspect_good_not_in_template": 8,
+    "mmfit_3d_anchors": 5,
+    "feature_names": [
+      "left_knee",
+      "right_knee",
+      "left_elbow",
+      "right_elbow",
+      "left_hip",
+      "right_hip",
+      "torso_tilt",
+      "body_line",
+      "knee_width",
+      "elbow_width",
+      "hip_offset"
+    ],
+    "good_abs_standardized_residual": [
+      1.0293586985938117,
+      0.9488286124844133,
+      0.8383193858195498,
+      0.7791845607403407,
+      0.8347764529862174,
+      0.8900450941804299,
+      0.632595725611629,
+      0.8802867129437644,
+      0.8378710726827969,
+      0.5097263113347745,
+      0.9635367657989771
+    ],
+    "bad_abs_standardized_residual": [
+      0.7927067108950175,
+      0.779498207756486,
+      0.855854564998862,
+      0.8440636944504813,
+      0.7866300859276877,
+      0.7694852819981732,
+      0.9314569217063003,
+      0.7194618096030916,
+      1.1945742756394273,
+      0.5737323937505083,
+      1.026598601864579
+    ],
+    "cue_priority": {
+      "short_rom": 1.0509515374381198,
+      "hips_sag": 1.0654482924824464,
+      "hips_high": 1.0654482924824464,
+      "elbows_out": 1.1255695085625987
+    },
+    "interpretation": "difference/ranking only; original good/bad labels do not identify faulty joints or error type"
+  },
+  "push_up/side": {
+    "train_good_reps": 147,
+    "oof_suspect_good_not_in_template": 4,
+    "mmfit_3d_anchors": 5,
+    "feature_names": [
+      "left_knee",
+      "right_knee",
+      "left_elbow",
+      "right_elbow",
+      "left_hip",
+      "right_hip",
+      "torso_tilt",
+      "body_line",
+      "knee_width",
+      "elbow_width",
+      "hip_offset"
+    ],
+    "good_abs_standardized_residual": [
+      0.44950488981017156,
+      0.8253316921290302,
+      0.7627062253491572,
+      0.8436635467739101,
+      0.4562084847764021,
+      0.7567932341067974,
+      0.4917806595430926,
+      0.4008420933783669,
+      1.0598175467572593,
+      0.6626212531392521,
+      0.6604124279890491
+    ],
+    "bad_abs_standardized_residual": [
+      0.6615436533690535,
+      1.6663822672058282,
+      0.9670462336905399,
+      0.8418217370799297,
+      0.5145799657305591,
+      1.2306774639084712,
+      0.7639098394703565,
+      0.43311556961880376,
+      3.065282902088632,
+      0.7606442940174791,
+      0.8640156309652405
+    ],
+    "cue_priority": {
+      "short_rom": 1.1260595176537527,
+      "hips_sag": 1.3082970494606856,
+      "hips_high": 1.3082970494606856,
+      "elbows_out": 1.147932231895416
+    },
+    "interpretation": "difference/ranking only; original good/bad labels do not identify faulty joints or error type"
+  },
+  "push_up/diagonal": {
+    "train_good_reps": 118,
+    "oof_suspect_good_not_in_template": 7,
+    "mmfit_3d_anchors": 5,
+    "feature_names": [
+      "left_knee",
+      "right_knee",
+      "left_elbow",
+      "right_elbow",
+      "left_hip",
+      "right_hip",
+      "torso_tilt",
+      "body_line",
+      "knee_width",
+      "elbow_width",
+      "hip_offset"
+    ],
+    "good_abs_standardized_residual": [
+      0.589896726068149,
+      0.8524143535023478,
+      0.6201499529445027,
+      0.5978364442807568,
+      0.7156941347261435,
+      0.9808525947566115,
+      0.7499046624340333,
+      0.6612228882462102,
+      0.8826124287150887,
+      0.38688059975835887,
+      0.6651976903497462
+    ],
+    "bad_abs_standardized_residual": [
+      1.138598052452505,
+      1.4297522910629767,
+      0.7940882060763756,
+      0.8365529369927356,
+      1.245377406423588,
+      2.022351912875688,
+      0.9549962726890254,
+      1.2233395592792433,
+      1.523380363108754,
+      0.5323220718843628,
+      0.8139729955816731
+    ],
+    "cue_priority": {
+      "short_rom": 1.3388007836408813,
+      "hips_sag": 1.2236557754037063,
+      "hips_high": 1.2236557754037063,
+      "elbows_out": 1.3759337434258656
+    },
+    "interpretation": "difference/ranking only; original good/bad labels do not identify faulty joints or error type"
+  },
+  "squat/front": {
+    "train_good_reps": 192,
+    "oof_suspect_good_not_in_template": 12,
+    "mmfit_3d_anchors": 5,
+    "feature_names": [
+      "left_knee",
+      "right_knee",
+      "left_elbow",
+      "right_elbow",
+      "left_hip",
+      "right_hip",
+      "torso_tilt",
+      "body_line",
+      "knee_width",
+      "elbow_width",
+      "hip_offset"
+    ],
+    "good_abs_standardized_residual": [
+      0.4912087655629444,
+      0.5407077790986993,
+      0.7584060659083531,
+      0.7650406865299509,
+      0.45906094336185416,
+      0.48213915653558637,
+      0.2138915063960066,
+      0.19958864305660254,
+      0.712960485425412,
+      0.7377551860245296,
+      0.041411435869458196
+    ],
+    "bad_abs_standardized_residual": [
+      0.6564338771055972,
+      0.6409127623051544,
+      0.9300584963249349,
+      1.024442467214324,
+      0.7584667112931619,
+      0.7928224565849393,
+      0.21082848883105892,
+      0.32716384045073255,
+      1.0191456201047053,
+      0.5496183552821053,
+      0.046362799349431175
+    ],
+    "cue_priority": {
+      "shallow": 1.257220505012971,
+      "knees_in": 1.42945596696933,
+      "torso_lean": 0.985679573646666
+    },
+    "interpretation": "difference/ranking only; original good/bad labels do not identify faulty joints or error type"
+  },
+  "squat/side": {
+    "train_good_reps": 104,
+    "oof_suspect_good_not_in_template": 23,
+    "mmfit_3d_anchors": 5,
+    "feature_names": [
+      "left_knee",
+      "right_knee",
+      "left_elbow",
+      "right_elbow",
+      "left_hip",
+      "right_hip",
+      "torso_tilt",
+      "body_line",
+      "knee_width",
+      "elbow_width",
+      "hip_offset"
+    ],
+    "good_abs_standardized_residual": [
+      0.9459317424160847,
+      0.9178086684210655,
+      0.8177519637478268,
+      0.927171074313104,
+      0.9055298105702481,
+      0.9048741259844312,
+      0.682457692875976,
+      0.798534234355928,
+      0.7780580051846324,
+      0.6917392745871566,
+      0.5038764178279181
+    ],
+    "bad_abs_standardized_residual": [
+      1.2694910580884875,
+      1.07908565781078,
+      1.0217135726261948,
+      0.9685567992238745,
+      1.2062874857767432,
+      1.0425789771413632,
+      0.8632971896699257,
+      1.0144239023081436,
+      1.0537574155260399,
+      0.6988352609834209,
+      0.5801305718654138
+    ],
+    "cue_priority": {
+      "shallow": 1.2601415423751743,
+      "knees_in": 1.3543430033548518,
+      "torso_lean": 1.2649827215396543
+    },
+    "interpretation": "difference/ranking only; original good/bad labels do not identify faulty joints or error type"
+  },
+  "squat/diagonal": {
+    "train_good_reps": 166,
+    "oof_suspect_good_not_in_template": 37,
+    "mmfit_3d_anchors": 5,
+    "feature_names": [
+      "left_knee",
+      "right_knee",
+      "left_elbow",
+      "right_elbow",
+      "left_hip",
+      "right_hip",
+      "torso_tilt",
+      "body_line",
+      "knee_width",
+      "elbow_width",
+      "hip_offset"
+    ],
+    "good_abs_standardized_residual": [
+      0.6900791235006888,
+      0.8302146005922396,
+      0.9296024910897149,
+      0.8890489902698285,
+      0.7247444976037049,
+      0.7506247301684122,
+      0.6388642056793302,
+      0.6783438442343197,
+      0.5310190553625483,
+      0.5175665557499969,
+      0.48240076158872136
+    ],
+    "bad_abs_standardized_residual": [
+      0.6766638776350751,
+      0.9163214866092335,
+      1.02484871579291,
+      0.9648499568718011,
+      0.6101773967010209,
+      0.8611224598163694,
+      0.5965220986711509,
+      0.5964025301759628,
+      0.5389665055901509,
+      0.3247109878406424,
+      0.3661501878913851
+    ],
+    "cue_priority": {
+      "shallow": 1.0478142078727262,
+      "knees_in": 1.0149664124994093,
+      "torso_lean": 0.933722837135389
+    },
+    "interpretation": "difference/ranking only; original good/bad labels do not identify faulty joints or error type"
+  }
+}

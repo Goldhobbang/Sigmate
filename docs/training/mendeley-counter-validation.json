@@ -1,0 +1,72 @@
+{
+  "18": {
+    "mae": 0.0,
+    "rows": [
+      {
+        "exercise": "squat",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "squat",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "squat",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "push_up",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "push_up",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "push_up",
+        "expected": 7,
+        "predicted": 7
+      }
+    ]
+  },
+  "12": {
+    "mae": 0.0,
+    "rows": [
+      {
+        "exercise": "squat",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "squat",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "squat",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "push_up",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "push_up",
+        "expected": 10,
+        "predicted": 10
+      },
+      {
+        "exercise": "push_up",
+        "expected": 7,
+        "predicted": 7
+      }
+    ]
+  }
+}

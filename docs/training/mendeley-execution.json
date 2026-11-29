@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-11-29T05:49:37+00:00",
+  "checked_utc": "2026-11-29T06:44:59.922337+00:00",
+  "elapsed_seconds": 3315.955120563507,
+  "disk_bytes": 10863937536,
+  "disk_cap_bytes": 15000000000,
+  "rounds_completed": 3,
+  "selected_round": 1,
+  "model": "Logistic Regression",
+  "early_stop": "No >=.005 automatic-view validation F1 gain by round 3",
+  "python_tests_passed": 22,
+  "flutter_tests_passed": 9,
+  "flutter_analyze": "No issues found",
+  "real_video_e2e": "pushup and squat passed; counts are not ground truth",
+  "physical_device_latency": "not measured; host Dart timings reported separately",
+  "view_templates_default": false,
+  "raw_videos_committed": false,
+  "pod_operations": false
+}

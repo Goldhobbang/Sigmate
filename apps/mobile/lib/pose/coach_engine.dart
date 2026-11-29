@@ -100,10 +100,11 @@ List<double> poseFeatures(List<PosePoint> p) {
       a = (p[15] + p[16]) * .5,
       t = s - h,
       line = a - s;
-  final tilt =
-      math.acos((t.y.abs() / math.max(t.length, 1e-6)).clamp(0.0, 1.0)) *
-      180 /
-      math.pi;
+  final tilt = !t.valid
+      ? double.nan
+      : math.acos((t.y.abs() / math.max(t.length, 1e-6)).clamp(0.0, 1.0)) *
+            180 /
+            math.pi;
   final projection = (h - s).dot(line) / math.max(line.dot(line), 1e-6);
   values.addAll([
     tilt,
@@ -182,8 +183,14 @@ class CoachReference {
           )
           .toList(),
       calibration = json['depth_calibration'] as Map<String, dynamic>?,
+      view = json['view'] as String?,
+      cuePriority = Map<String, dynamic>.from(
+        (json['cue_priority'] as Map?) ?? {},
+      ),
       k = (json['k'] as num).toDouble();
   final String exercise;
+  final String? view;
+  final Map<String, dynamic> cuePriority;
   final List<List<double>> mean, std;
   final List<List<PosePoint>> poses;
   final double k;
@@ -201,6 +208,8 @@ class CoachReference {
 }
 
 class AdaptivePoseCounter {
+  AdaptivePoseCounter({this.minRange = 18});
+  final double minRange;
   final List<(int, double)> history = [];
   final List<double> smooth = [];
   int count = 0, gapMs = 0;
@@ -238,7 +247,7 @@ class AdaptivePoseCounter {
     final a = history.map((r) => r.$2).toList(),
         low = percentile(a, .1),
         high = percentile(a, .9);
-    if (high - low < 18) return false;
+    if (high - low < minRange) return false;
     final target = v <= low + (high - low) * .35
         ? 'flexed'
         : v >= high - (high - low) * .35
@@ -283,6 +292,7 @@ class CoachFrame {
     required this.cues,
     required this.joints,
     this.summary,
+    this.quality,
   });
   final int count;
   final String phase, tracking;
@@ -290,6 +300,7 @@ class CoachFrame {
   final List<String> cues;
   final Set<int> joints;
   final Map<String, dynamic>? summary;
+  final Map<String, dynamic>? quality;
 }
 
 List<List<PosePoint>> resamplePose(List<List<PosePoint>> poses, int n) {
@@ -317,7 +328,7 @@ List<double> alignmentFeatures(List<PosePoint> pose) {
       i < 8
           ? f[i] / 180
           : i < 10
-          ? f[i].clamp(0.0, 4.0) / 4
+          ? (f[i].isFinite ? f[i].clamp(0.0, 4.0) / 4 : double.nan)
           : f[i],
   ];
 }
@@ -377,9 +388,17 @@ List<double> alignmentFeatures(List<PosePoint> pose) {
 }
 
 class PoseCoach {
-  PoseCoach(this.reference);
-  final CoachReference reference;
-  final counter = AdaptivePoseCounter();
+  PoseCoach(
+    this.reference, {
+    this.qualityAssessor,
+    this.referenceSelector,
+    double counterMinRange = 18,
+  }) : counter = AdaptivePoseCounter(minRange: counterMinRange);
+  final Map<String, dynamic> Function(List<List<PosePoint>>)? qualityAssessor;
+  final CoachReference? Function(List<List<PosePoint>>)? referenceSelector;
+  Map<String, dynamic>? lastQuality;
+  CoachReference reference;
+  final AdaptivePoseCounter counter;
   final List<Map<String, dynamic>> repetitions = [];
   final List<List<PosePoint>> _buffer = [];
   final Map<String, int> _pending = {};
@@ -387,6 +406,7 @@ class PoseCoach {
   List<CueRule> _heldCues = [];
   int _cueUntil = 0, _startMs = 0;
   List<CueRule> _flags(List<double> f, int phase, bool front) {
+    front = front && reference.view != "side";
     final out = <CueRule>[];
     for (final r in rulesFor(reference.exercise)) {
       if (['shallow', 'short_rom'].contains(r.type)) continue;
@@ -411,6 +431,9 @@ class PoseCoach {
   }
 
   Map<String, dynamic> _summarize(int ms) {
+    final selected = referenceSelector?.call(_buffer);
+    if (selected != null) reference = selected;
+    lastQuality = qualityAssessor?.call(_buffer);
     final sampled = resamplePose(_buffer, 48),
         alignment = alignDtw(sampled, reference.poses);
     final fs = sampled.map(poseFeatures).toList();
@@ -465,7 +488,20 @@ class PoseCoach {
         });
       }
     }
+    if ((lastQuality?['bad_probability'] as num? ?? 0) >= .5) {
+      errors.sort(
+        (a, b) => (reference.cuePriority[b['type']] as num? ?? 1).compareTo(
+          reference.cuePriority[a['type']] as num? ?? 1,
+        ),
+      );
+      _heldCues.sort(
+        (a, b) => (reference.cuePriority[b.type] as num? ?? 1).compareTo(
+          reference.cuePriority[a.type] as num? ?? 1,
+        ),
+      );
+    }
     return {
+      'quality': lastQuality,
       'rep': counter.count,
       'start_ms': _startMs,
       'end_ms': ms,
@@ -498,6 +534,10 @@ class PoseCoach {
     if (_buffer.isEmpty) _startMs = ms;
     _buffer.add(pose);
     if (_buffer.length > 360) _buffer.removeAt(0);
+    if (_buffer.length >= 12 && _buffer.length % 12 == 0) {
+      final selected = referenceSelector?.call(_buffer);
+      if (selected != null) reference = selected;
+    }
     _recent.add(value);
     if (_recent.length > 5) _recent.removeAt(0);
     final a = reference.mean.map(reference.primary).toList();
@@ -527,7 +567,7 @@ class PoseCoach {
       if (_pending[r.type]! >= 4) cues.add(r);
     }
     Map<String, dynamic>? summary;
-    if (completed && _buffer.length >= 12) {
+    if (completed && _buffer.length >= 6) {
       summary = _summarize(ms);
       repetitions.add(summary);
       _cueUntil = ms + 800;
@@ -547,6 +587,7 @@ class PoseCoach {
       cues: cues.map((r) => r.cue).toSet().toList(),
       joints: cues.expand((r) => r.joints).toSet(),
       summary: summary,
+      quality: lastQuality,
     );
   }
 }

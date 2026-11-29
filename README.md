@@ -124,3 +124,18 @@ Android 영상 파일 입력도 선택할 수 있다. Python 코치는 짧은 �
 
 검증 범위·남은 오탐·실기기 및 APK 상태는
 [2차 작업 기록](docs/training/phase2/README.md)을 따른다.
+
+## Mendeley good/bad 실험 모델
+
+Mendeley v3의 푸시업·스쿼트 270개 유효 클립에서 2,836회차를 추출하고
+참가자 홀드아웃으로 평가했다. 작은 CNN도 비교했으나 3라운드까지 개선이
+없어 LogReg 기준선을 선택했다. **푸시업 분류 성능은 낮아 실험적 참고용이다.**
+
+Flutter와 Python에서 동일한 경량 JSON 모델로 회차별 good/bad 확률과 시점을
+표시한다. 기존 MM-Fit 관절 규칙은 기본값으로 보존하며, 합성 평가가 나빠진
+시점별 새 템플릿은 명시적인 실험 옵션으로만 제공한다. 모델 확률은 관절별
+오류 정답이나 의학적 판단이 아니다.
+
+[결과와 한계](docs/training/mendeley-results.md),
+[방법·재현 계약](docs/training/mendeley-method.md),
+[데이터·라이선스](docs/training/datasets.md)를 참고한다.

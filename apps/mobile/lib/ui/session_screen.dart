@@ -11,6 +11,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:sigmate/core/format.dart';
 import 'package:sigmate/data/models.dart';
 import 'package:sigmate/pose/coach_engine.dart';
+import 'package:sigmate/pose/quality_model.dart';
 import 'package:sigmate/pose/pose_capture.dart';
 import 'package:sigmate/ui/pose_assessment_card.dart';
 import 'package:sigmate/ui/session_result_screen.dart';
@@ -38,6 +39,7 @@ class _SessionScreenState extends State<SessionScreen>
   Timer? _ticker;
   final _notes = TextEditingController();
   int _runGeneration = 0, _videoMs = 0;
+  bool _experimentalViewTemplates = false;
 
   @override
   void initState() {
@@ -104,8 +106,40 @@ class _SessionScreenState extends State<SessionScreen>
             ? 'push_up'
             : widget.exercise;
         final json = await rootBundle.loadString('assets/coach/$exercise.json');
+        final baseReference = CoachReference(
+          jsonDecode(json) as Map<String, dynamic>,
+        );
+        final qualityJson = await rootBundle.loadString(
+          'assets/quality/quality-bundle.json',
+        );
+        final quality = QualityRuntime(
+          jsonDecode(qualityJson) as Map<String, dynamic>,
+        );
+        final references = <String, CoachReference>{};
+        for (final view in QualityRuntime.views) {
+          final text = await rootBundle.loadString(
+            'assets/quality/reference-$exercise-$view.json',
+          );
+          references[view] = CoachReference(
+            jsonDecode(text) as Map<String, dynamic>,
+          );
+        }
         _coach = PoseCoach(
-          CoachReference(jsonDecode(json) as Map<String, dynamic>),
+          baseReference,
+          counterMinRange: (quality.bundle['counter_min_range'] as num? ?? 18)
+              .toDouble(),
+          qualityAssessor: (poses) => quality.predict(poses, exercise),
+          referenceSelector: (poses) {
+            final prediction = quality.predict(poses, exercise);
+            if ((prediction['view_confidence'] as num) < .60) return null;
+            final candidate = references[prediction['view']];
+            if (candidate == null) return null;
+            if (_experimentalViewTemplates) return candidate;
+            baseReference.cuePriority
+              ..clear()
+              ..addAll(candidate.cuePriority);
+            return null;
+          },
         );
         _startedAt = DateTime.now().toUtc();
         _clock.start();
@@ -203,117 +237,131 @@ class _SessionScreenState extends State<SessionScreen>
     final capture = _capture?.camera;
     return Scaffold(
       appBar: SigmateAppBar(title: exerciseLabel(widget.exercise)),
-      body: MobileFrame(
-        child: ListView(
-          padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-          children: [
-            Text(
-              formatDuration(_clock.elapsed),
-              textAlign: TextAlign.center,
-              style: Theme.of(context).textTheme.headlineSmall,
-            ),
-            const SizedBox(height: 8),
-            ClipRRect(
-              borderRadius: BorderRadius.circular(16),
-              child: AspectRatio(
-                aspectRatio: _imageSize.width / _imageSize.height,
-                child: ColoredBox(
-                  color: Colors.black,
-                  child: Stack(
-                    fit: StackFit.expand,
-                    children: [
-                      if (_videoImage != null)
-                        Image.memory(
-                          _videoImage!,
-                          fit: BoxFit.contain,
-                          gaplessPlayback: true,
-                        )
-                      else if (capture != null && capture.value.isInitialized)
-                        CameraPreview(capture)
-                      else
-                        const Center(
-                          child: Icon(
-                            Icons.videocam_outlined,
-                            color: Colors.white,
-                            size: 48,
-                          ),
-                        ),
-                      CustomPaint(
-                        painter: PoseOverlayPainter(
-                          _pose,
-                          _frame?.joints ?? {},
-                          _imageSize,
-                        ),
-                      ),
-                      Positioned(
-                        top: 8,
-                        left: 8,
-                        right: 8,
-                        child: Container(
-                          padding: const EdgeInsets.all(10),
-                          decoration: BoxDecoration(
-                            color: Colors.black.withValues(alpha: .72),
-                            borderRadius: BorderRadius.circular(8),
-                          ),
-                          child: Text(
-                            '반복 ${_frame?.count ?? 0}회\n${_frame?.cues.join("\n") ?? "전신이 보이도록 촬영하세요."}',
-                            style: const TextStyle(
+      body: SafeArea(
+        top: false,
+        child: MobileFrame(
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+            children: [
+              Text(
+                formatDuration(_clock.elapsed),
+                textAlign: TextAlign.center,
+                style: Theme.of(context).textTheme.headlineSmall,
+              ),
+              const SizedBox(height: 8),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(16),
+                child: AspectRatio(
+                  aspectRatio: _imageSize.width / _imageSize.height,
+                  child: ColoredBox(
+                    color: Colors.black,
+                    child: Stack(
+                      fit: StackFit.expand,
+                      children: [
+                        if (_videoImage != null)
+                          Image.memory(
+                            _videoImage!,
+                            fit: BoxFit.contain,
+                            gaplessPlayback: true,
+                          )
+                        else if (capture != null && capture.value.isInitialized)
+                          CameraPreview(capture)
+                        else
+                          const Center(
+                            child: Icon(
+                              Icons.videocam_outlined,
                               color: Colors.white,
-                              fontWeight: FontWeight.w600,
+                              size: 48,
+                            ),
+                          ),
+                        CustomPaint(
+                          painter: PoseOverlayPainter(
+                            _pose,
+                            _frame?.joints ?? {},
+                            _imageSize,
+                          ),
+                        ),
+                        Positioned(
+                          top: 8,
+                          left: 8,
+                          right: 8,
+                          child: Container(
+                            padding: const EdgeInsets.all(10),
+                            decoration: BoxDecoration(
+                              color: Colors.black.withValues(alpha: .72),
+                              borderRadius: BorderRadius.circular(8),
+                            ),
+                            child: Text(
+                              '반복 ${_frame?.count ?? 0}회\n${_frame?.cues.join("\n") ?? "전신이 보이도록 촬영하세요."}',
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontWeight: FontWeight.w600,
+                              ),
                             ),
                           ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
               ),
-            ),
-            PoseAssessmentCard(frame: _frame),
-            if (_error != null)
-              Text(
-                _error!,
-                style: TextStyle(color: Theme.of(context).colorScheme.error),
-              ),
-            if (!_running)
-              FilledButton(
-                onPressed: _starting ? null : _start,
-                child: Text(
-                  _starting
-                      ? '준비 중'
-                      : _startedAt == null
-                      ? '시작'
-                      : '카메라 재개',
+              PoseAssessmentCard(frame: _frame),
+              if (_error != null)
+                Text(
+                  _error!,
+                  style: TextStyle(color: Theme.of(context).colorScheme.error),
                 ),
-              ),
-            if (_running)
-              OutlinedButton(onPressed: _pause, child: const Text('일시정지')),
-            if (kDebugMode && _startedAt == null)
-              TextButton.icon(
-                onPressed: _starting ? null : _chooseVideo,
-                icon: const Icon(Icons.video_file),
-                label: Text(
-                  _source == null
-                      ? '영상 파일 테스트 (Android)'
-                      : _source!.split('/').last,
+              if (!_running)
+                FilledButton(
+                  onPressed: _starting ? null : _start,
+                  child: Text(
+                    _starting
+                        ? '준비 중'
+                        : _startedAt == null
+                        ? '시작'
+                        : '카메라 재개',
+                  ),
                 ),
+              if (_running)
+                OutlinedButton(onPressed: _pause, child: const Text('일시정지')),
+              if (kDebugMode && _startedAt == null)
+                CheckboxListTile(
+                  value: _experimentalViewTemplates,
+                  onChanged: _starting
+                      ? null
+                      : (value) => setState(
+                          () => _experimentalViewTemplates = value ?? false,
+                        ),
+                  title: const Text('시점별 모범 실험'),
+                  subtitle: const Text('기존 모범보다 오탐이 늘 수 있어 기본으로 사용하지 않습니다.'),
+                ),
+              if (kDebugMode && _startedAt == null)
+                TextButton.icon(
+                  onPressed: _starting ? null : _chooseVideo,
+                  icon: const Icon(Icons.video_file),
+                  label: Text(
+                    _source == null
+                        ? '영상 파일 테스트 (Android)'
+                        : _source!.split('/').last,
+                  ),
+                ),
+              if (_startedAt == null && _source != null)
+                TextButton(
+                  onPressed: () => setState(() => _source = null),
+                  child: const Text('카메라 입력으로 변경'),
+                ),
+              TextField(
+                controller: _notes,
+                maxLength: 2000,
+                decoration: const InputDecoration(labelText: '메모'),
               ),
-            if (_startedAt == null && _source != null)
-              TextButton(
-                onPressed: () => setState(() => _source = null),
-                child: const Text('카메라 입력으로 변경'),
-              ),
-            TextField(
-              controller: _notes,
-              maxLength: 2000,
-              decoration: const InputDecoration(labelText: '메모'),
-            ),
-            if (_startedAt != null)
-              FilledButton(
-                onPressed: _finishing ? null : _finish,
-                child: Text(_finishing ? '저장 중' : '종료하고 회차별 결과 보기'),
-              ),
-          ],
+              if (_startedAt != null)
+                FilledButton(
+                  onPressed: _finishing ? null : _finish,
+                  child: Text(_finishing ? '저장 중' : '종료하고 회차별 결과 보기'),
+                ),
+            ],
+          ),
         ),
       ),
     );

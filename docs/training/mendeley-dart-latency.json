@@ -1,0 +1,8 @@
+{
+  "platform": "RunPod x64 Dart VM; NOT a physical phone measurement",
+  "includes": "resampling, features, automatic view, quality inference",
+  "cases_with_python_parity": 12,
+  "samples": 120,
+  "mean_ms": 1.1621083333333335,
+  "p95_ms": 1.574
+}

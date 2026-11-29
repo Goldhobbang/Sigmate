@@ -1,0 +1,79 @@
+{
+  "round": 3,
+  "change": "Tiny 1D CNN instead of LogReg only",
+  "validation": {
+    "push_up": {
+      "reps": 240,
+      "macro_f1": 0.5994789970693586,
+      "auto_view_macro_f1": 0.5994789970693586,
+      "confusion_matrix": [
+        [
+          125,
+          12
+        ],
+        [
+          70,
+          33
+        ]
+      ],
+      "views": {
+        "front": {
+          "reps": 28,
+          "macro_f1": 0.5303225806451612,
+          "auto_view_macro_f1": 0.5303225806451612
+        },
+        "side": {
+          "reps": 108,
+          "macro_f1": 0.6618806002375041,
+          "auto_view_macro_f1": 0.6618806002375041
+        },
+        "diagonal": {
+          "reps": 104,
+          "macro_f1": 0.5486111111111112,
+          "auto_view_macro_f1": 0.5486111111111112
+        }
+      },
+      "clip_macro_f1": 0.6459770114942529,
+      "auto_view_clip_macro_f1": 0.6459770114942529,
+      "view_accuracy": 0.9625
+    },
+    "squat": {
+      "reps": 344,
+      "macro_f1": 0.6938334392879848,
+      "auto_view_macro_f1": 0.6910144731044301,
+      "confusion_matrix": [
+        [
+          110,
+          52
+        ],
+        [
+          53,
+          129
+        ]
+      ],
+      "views": {
+        "front": {
+          "reps": 129,
+          "macro_f1": 0.7024040796503157,
+          "auto_view_macro_f1": 0.7024040796503157
+        },
+        "side": {
+          "reps": 78,
+          "macro_f1": 0.5468409586056645,
+          "auto_view_macro_f1": 0.5468409586056645
+        },
+        "diagonal": {
+          "reps": 137,
+          "macro_f1": 0.743651430098904,
+          "auto_view_macro_f1": 0.7365384615384616
+        }
+      },
+      "clip_macro_f1": 0.7238095238095238,
+      "auto_view_clip_macro_f1": 0.7238095238095238,
+      "view_accuracy": 0.9709302325581395
+    },
+    "mean_macro_f1": 0.6466562181786717,
+    "mean_auto_view_f1": 0.6452467350868943
+  },
+  "seconds": 15.144621117040515
+}

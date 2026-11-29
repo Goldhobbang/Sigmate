@@ -28,3 +28,39 @@ Install `requirements-coach.txt` in a dedicated venv. See
 [the training record](../../docs/training/README.md) for full commands,
 participant-disjoint metrics and unresolved depth/ROM detection failures.
 This supersedes earlier statements here that DTW/video recording is unavailable.
+
+## Mendeley quality model
+
+Install requirements-quality.txt inside the dedicated training venv. The current
+artifact uses portable JSON LogReg weights; the training code also evaluates a
+tiny 1D CNN. Torch is only needed for training, not inference.
+
+```bash
+cd /workspace/training/Sigmate
+/workspace/training/.venv/bin/python ai/sigmate-ai-demo/webcam_demo.py \
+  --exercise push_up --source /workspace/training/example.mp4 --headless \
+  --font /workspace/training/cache/fonts/NotoSansKR.ttf \
+  --output-dir /workspace/training/sessions/quality-demo
+```
+
+The default preserves MM-Fit cue envelopes, adds experimental good/bad
+probabilities and predicted view, and ranks supported cues by train-only residual
+differences. Pushup classification is weak. Use --no-quality for the old mode.
+Use --experimental-view-templates only to opt into the six newly learned
+references: their synthetic cue F1 regressed and default activation is blocked.
+
+To reproduce a **new authorized run**, record its original start time before
+download/setup; never reset the time within a run. Then run:
+
+```bash
+export PYTHONPATH=/workspace/training/Sigmate/ai/sigmate-ai-demo/src
+/workspace/training/.venv/bin/python ai/sigmate-ai-demo/scripts/download_mendeley.py
+/workspace/training/.venv/bin/python -m sigmate_ai.quality.data
+/workspace/training/.venv/bin/python -m sigmate_ai.quality.train
+/workspace/training/.venv/bin/python -m sigmate_ai.quality.templates
+/workspace/training/.venv/bin/python -m sigmate_ai.quality.evaluate
+```
+
+After training, copy artifacts/quality/*.json into apps/mobile/assets/quality.
+See ../../docs/training/mendeley-method.md for label scope, budgets and cache paths.
+No raw videos, bulk poses or checkpoints belong in Git.

@@ -6,6 +6,7 @@ import 'package:sigmate/data/models.dart';
 import 'package:sigmate/ui/session_result_screen.dart';
 
 void main() {
+  qualityProbabilityUiTests();
   testWidgets('held tracking and Korean cues are readable on a narrow screen', (
     tester,
   ) async {
@@ -57,6 +58,39 @@ void main() {
     );
     expect(find.textContaining('온디바이스 관절 분석'), findsOneWidget);
     expect(find.text('엉덩이를 더 올려요!'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+}
+
+void qualityProbabilityUiTests() {
+  testWidgets('shows learned probability and abstains for unobservable reps', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: PoseAssessmentCard(
+            frame: CoachFrame(
+              count: 1,
+              phase: 'extended',
+              stable: true,
+              tracking: 'observed',
+              cues: [],
+              joints: {},
+              quality: {
+                'available': true,
+                'good_probability': .3,
+                'bad_probability': .7,
+                'view': 'side',
+              },
+            ),
+          ),
+        ),
+      ),
+    );
+    expect(find.textContaining('good 30%'), findsOneWidget);
+    expect(find.textContaining('bad 70%'), findsOneWidget);
+    expect(find.textContaining('촬영 각도'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

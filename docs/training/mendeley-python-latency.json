@@ -1,0 +1,7 @@
+{
+  "platform": "RunPod CPU NumPy; not a physical phone benchmark",
+  "includes": "resampling, pose features, view detection, quality inference",
+  "mean_ms": 8.350853713636752,
+  "p95_ms": 9.913047385634854,
+  "samples": 240
+}

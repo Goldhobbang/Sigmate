@@ -20,6 +20,10 @@ def add_arguments(parser, demo_root):
     parser.add_argument("--max-frames",type=int,default=None)
     parser.add_argument("--max-seconds",type=float,default=600)
     parser.add_argument("--font",type=Path,help="Korean TTF/TTC font for saved overlay")
+    parser.add_argument("--quality-model",type=Path,default=demo_root/"artifacts"/"quality"/"quality-bundle.json")
+    parser.add_argument("--experimental-view-templates",action="store_true",
+        help="Opt into view templates; current synthetic-cue regression is worse than MM-Fit baseline")
+    parser.add_argument("--no-quality",action="store_true",help="MM-Fit baseline without classifier/view templates")
     parser.add_argument("--pose-replay",type=Path,help="MM-Fit/synthetic Nx17x2 replay for deterministic E2E")
 
 def draw_skeleton(frame,pose,highlight=()):
@@ -89,7 +93,17 @@ def run(args):
     fps=float(capture.get(cv2.CAP_PROP_FPS))
     if not np.isfinite(fps) or not 1<=fps<=240:fps=30.
     replay=None;landmarker=None;writer=None;status="failed"
-    coach=LiveCoach(ref,fps=fps,counter_options=ref.get("counter"))
+    predictor=None;view_references={}
+    if not args.no_quality and args.quality_model.is_file():
+        from sigmate_ai.quality.inference import QualityPredictor,VIEWS
+        predictor=QualityPredictor(args.quality_model)
+        for view in VIEWS:
+            file=args.quality_model.parent/f"reference-{args.exercise}-{view}.json"
+            if file.is_file():view_references[view]=load_reference(file)
+    options=dict(ref.get("counter",{}))
+    if predictor is not None:options["min_range"]=predictor.bundle.get("counter_min_range",18)
+    coach=LiveCoach(ref,fps=fps,counter_options=options,
+                    quality_predictor=predictor,view_references=view_references,use_view_templates=args.experimental_view_templates)
     try:
         if args.pose_replay:
             if not args.source:raise ValueError("--pose-replay requires --source video")
@@ -130,6 +144,9 @@ def run(args):
             lines=[f'운동 {args.exercise}  DTW 모범 대조',
                    f'반복 {result["count"]}  구간 {result["phase"]}  FPS {display_fps:.1f}']
             lines+=result["cues"] or (["관절 검출을 기다립니다."] if not result["stable"] else ["동작을 이어가세요."])
+            q=result.get("quality")
+            if q and q.get("available",True):
+                lines.append(f'최근 회차 good {q["good_probability"]:.0%} / bad {q["bad_probability"]:.0%} / {q["view"]}')
             draw_status(frame,lines,region)
             writer.write(frame,result,index,source_ms);index+=1
             if not args.headless:

@@ -1,0 +1,103 @@
+{
+  "counting_source": "MM-Fit labels.csv; Mendeley has no annotated rep counts",
+  "counting_mae": 0.06666666666666667,
+  "exact_set_accuracy": 0.9666666666666667,
+  "historical_requested_synthetic_macro_f1": 0.638,
+  "parent_00e8f29_synthetic_macro_f1": 0.7697112663513039,
+  "preserved_mmfit_mode": {
+    "macro_f1": 0.7697112663513039,
+    "by_type": {
+      "shallow": {
+        "tp": 49,
+        "fp": 29,
+        "fn": 1,
+        "f1": 0.765625
+      },
+      "knees_in": {
+        "tp": 40,
+        "fp": 0,
+        "fn": 10,
+        "f1": 0.8888888888888888
+      },
+      "torso_lean": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      },
+      "short_rom": {
+        "tp": 42,
+        "fp": 3,
+        "fn": 8,
+        "f1": 0.8842105263157894
+      },
+      "hips_sag": {
+        "tp": 50,
+        "fp": 35,
+        "fn": 0,
+        "f1": 0.7407407407407407
+      },
+      "hips_high": {
+        "tp": 47,
+        "fp": 13,
+        "fn": 3,
+        "f1": 0.8545454545454545
+      },
+      "elbows_out": {
+        "tp": 16,
+        "fp": 60,
+        "fn": 34,
+        "f1": 0.25396825396825395
+      }
+    },
+    "candidate_normal_false_positive_rate": 0.2
+  },
+  "auto_view_templates": {
+    "macro_f1": 0.6108349349107123,
+    "by_type": {
+      "shallow": {
+        "tp": 50,
+        "fp": 34,
+        "fn": 0,
+        "f1": 0.746268656716418
+      },
+      "knees_in": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 29,
+        "f1": 0.5915492957746479
+      },
+      "torso_lean": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 42,
+        "f1": 0.27586206896551724
+      },
+      "short_rom": {
+        "tp": 36,
+        "fp": 4,
+        "fn": 14,
+        "f1": 0.8
+      },
+      "hips_sag": {
+        "tp": 48,
+        "fp": 23,
+        "fn": 2,
+        "f1": 0.7933884297520661
+      },
+      "hips_high": {
+        "tp": 32,
+        "fp": 0,
+        "fn": 18,
+        "f1": 0.7804878048780488
+      },
+      "elbows_out": {
+        "tp": 16,
+        "fp": 45,
+        "fn": 34,
+        "f1": 0.2882882882882883
+      }
+    },
+    "candidate_normal_false_positive_rate": 0.2
+  }
+}
