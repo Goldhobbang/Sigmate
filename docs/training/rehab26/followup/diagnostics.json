@@ -1,0 +1,58 @@
+{
+  "squat": {
+    "dtw": {
+      "original": {
+        "n": 1662,
+        "good": 828,
+        "bad": 834,
+        "auroc": 0.46830361797518505,
+        "good_cue_rate": 0.8840579710144928,
+        "bad_cue_rate": 0.8741007194244604
+      },
+      "overall_gate": {
+        "n": 1662,
+        "good": 828,
+        "bad": 834,
+        "auroc": 0.46830361797518505,
+        "good_cue_rate": 0.4178743961352657,
+        "bad_cue_rate": 0.3597122302158273
+      }
+    },
+    "reconstruction": {
+      "n": 1662,
+      "good": 828,
+      "bad": 834,
+      "auroc": 0.5395886189599046,
+      "good_cue_rate": 0.0821256038647343,
+      "bad_cue_rate": 0.0803357314148681
+    }
+  },
+  "push_up": {
+    "dtw": {
+      "original": {
+        "n": 220,
+        "good": 130,
+        "bad": 90,
+        "auroc": 0.6369230769230769,
+        "good_cue_rate": 0.676923076923077,
+        "bad_cue_rate": 0.8
+      },
+      "overall_gate": {
+        "n": 220,
+        "good": 130,
+        "bad": 90,
+        "auroc": 0.6369230769230769,
+        "good_cue_rate": 0.015384615384615385,
+        "bad_cue_rate": 0.03333333333333333
+      }
+    },
+    "reconstruction": {
+      "n": 220,
+      "good": 130,
+      "bad": 90,
+      "auroc": 0.5417094017094017,
+      "good_cue_rate": 0.08461538461538462,
+      "bad_cue_rate": 0.03333333333333333
+    }
+  }
+}
