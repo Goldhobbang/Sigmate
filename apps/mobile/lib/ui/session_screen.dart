@@ -114,6 +114,7 @@ class _SessionScreenState extends State<SessionScreen>
         );
         final model = DeviationRuntime(
           jsonDecode(modelJson) as Map<String, dynamic>,
+          enableRangeOfMotion: true,
         );
         final profile = exercise == 'push_up' && _tablePushUp
             ? 'table_push_up'

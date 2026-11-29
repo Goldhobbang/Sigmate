@@ -79,12 +79,38 @@ List<List<PosePoint>> _gaps(List<List<PosePoint>> a) {
 }
 
 class DeviationRuntime {
-  DeviationRuntime(this.bundle) {
+  DeviationRuntime(this.bundle, {this.enableRangeOfMotion = false}) {
     if (bundle['method'] != 'good_only_dtw' || bundle['schema_version'] != 1) {
       throw ArgumentError('Unsupported deviation schema');
     }
   }
   final Map<String, dynamic> bundle;
+  final bool enableRangeOfMotion;
+  double? _rangeOfMotionScore(
+    List<List<double>> features,
+    String profile,
+    String view,
+  ) {
+    final calibration = (bundle['range_of_motion'] as Map?)?[profile] as Map?;
+    final reference = (calibration?[view] ?? calibration?['all']) as Map?;
+    if (reference == null) return null;
+    final first = profile == 'squat' ? 0 : 2;
+    final trace = features
+        .map((r) => finiteMean([r[first], r[first + 1]]))
+        .toList();
+    final bottom = trace.sublist(6, 42).where((v) => v.isFinite).toList()
+      ..sort();
+    final top = [...trace.take(6), ...trace.skip(42)].where((v) => v.isFinite);
+    if (bottom.length < 12 || top.length < 6) return null;
+    final deficit = finiteMean(bottom.take(5)) - finiteMean(top);
+    final q95 = _num(reference['q95']);
+    final center = _num(reference['center']);
+    return math.max(
+      0.0,
+      100 + 100 * (deficit - q95) / math.max(1.0, q95 - center),
+    );
+  }
+
   Map<String, dynamic> predict(
     List<List<PosePoint>> raw,
     String exercise, {
@@ -242,6 +268,27 @@ class DeviationRuntime {
       used.add(k);
       if (selected.length == 2) break;
     }
+    final rangeScore = enableRangeOfMotion
+        ? _rangeOfMotionScore(f, name, view)
+        : null;
+    if (rangeScore != null && rangeScore > 100) {
+      final squat = name == 'squat';
+      final joints = squat ? [13, 14] : [7, 8];
+      selected.insert(0, {
+        'joint': coachJointNames[joints.first],
+        'phase': 'bottom',
+        'direction': 'less_flexion',
+        'cue': squat ? '바닥 구간에서 더 깊이 앉아요' : '바닥 구간에서 가슴을 더 내려요',
+        'joint_indices': joints,
+        'joints': joints.map((j) => coachJointNames[j]).toList(),
+        'type': 'deviation',
+        'signed_xy': [null, null],
+        'signed_angle': null,
+        'score': rangeScore,
+        'threshold_q95': 100.0,
+      });
+      if (selected.length > 2) selected.removeLast();
+    }
     final ranking = [for (int k = 0; k < 12; k++) k]
       ..sort(
         (a, b) => s
@@ -260,8 +307,13 @@ class DeviationRuntime {
       'profile': name,
       'view': view,
       'template_view': key,
-      'deviation_score': 100 * rawScore / _num(m['overall_q95']),
-      'score_q99': 100 * _num(m['overall_q99']) / _num(m['overall_q95']),
+      'deviation_score': math.max(
+        100 * rawScore / _num(m['overall_q95']),
+        rangeScore ?? 0.0,
+      ),
+      if (rangeScore != null) 'range_of_motion_score': rangeScore,
+      if (rangeScore == null)
+        'score_q99': 100 * _num(m['overall_q99']) / _num(m['overall_q95']),
       'dtw_distance': alignment.$1,
       'joint_phase_scores': s
           .map((r) => r.map((x) => x.isFinite ? x : null).toList())
@@ -269,7 +321,9 @@ class DeviationRuntime {
       'joint_phase_feedback': selected,
       'errors': selected,
       'joint_ranking': ranking.map((k) => k + 5).toList(),
-      'score_meaning': '100 = good calibration q95; not a probability',
+      'score_meaning': rangeScore == null
+          ? '100 = good calibration q95; not a probability'
+          : '100 = per-signal normal q95 (DTW or range of motion)',
     };
   }
 }
